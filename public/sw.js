@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v2';
+const CACHE_NAME = 'farra-v3';
 
 const APP_SHELL_URLS = [
   './',
@@ -8,7 +8,7 @@ const APP_SHELL_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './data/manifest.json?groups=2',
+  './data/manifest.json?groups=3',
   /* VITE_SHELL_ASSETS */
 ];
 

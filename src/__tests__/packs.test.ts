@@ -28,7 +28,7 @@ describe('28-Category Content Packs & Zod Schema Validation', () => {
       const pack = CategoryPackSchema.parse(packRaw);
 
       expect(pack.category.id).toBe(entry.id);
-      expect(pack.questions.length).toBeGreaterThanOrEqual(12);
+      expect(pack.questions.length).toBeGreaterThanOrEqual(15);
 
       const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
@@ -41,6 +41,15 @@ describe('28-Category Content Packs & Zod Schema Validation', () => {
 
         expect(seenSlugs.has(q.slug), `Duplicate slug ${q.slug}`).toBe(false);
         seenSlugs.add(q.slug);
+
+        if (entry.groupId === 'letters') {
+          expect(q.letter, `Missing letter field in ${q.slug}`).toBeTruthy();
+        }
+        if (entry.groupId === 'charades') {
+          expect(q.mode, `Charades group question must have mode charades: ${q.slug}`).toBe(
+            'charades',
+          );
+        }
 
         if (q.mode === 'charades') continue;
         const normChoices = q.choicesAr.map((c) => normalizeArabicForMatch(c));
@@ -56,6 +65,7 @@ describe('28-Category Content Packs & Zod Schema Validation', () => {
         }
       }
 
+      expect(diffCounts[200]).toBeGreaterThanOrEqual(5);
       expect(diffCounts[200]).toBe(diffCounts[400]);
       expect(diffCounts[400]).toBe(diffCounts[600]);
     }

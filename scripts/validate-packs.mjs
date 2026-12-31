@@ -25,7 +25,8 @@ function normalizeArabic(input) {
     .toLowerCase();
 }
 
-const FORBIDDEN_MUSIC_REGEX = /(أغنية|أغاني|موسيقى|مطرب|مطربة|مغني|مغنية|ألحان|ملحن|ألبوم غنائي)/;
+const FORBIDDEN_MUSIC_REGEX =
+  /(أغنية|أغاني|موسيقى|مطرب|مطربة|ألحان|ملحن|ألبوم غنائي|(?<!\p{L})مغني(?!\p{L})|(?<!\p{L})مغنية(?!\p{L}))/u;
 
 function validateMediaSrc(src, label, errors) {
   if (/^https:\/\//i.test(src)) {
@@ -105,7 +106,9 @@ function main() {
     ) {
       errors.push('Inconsistent group metadata in ' + entry.id);
     }
-    if (pack.questions.length < 12) errors.push('Expected at least 12 questions in ' + entry.id);
+    if (pack.questions.length < 15) {
+      errors.push(`Expected at least 15 questions in ${entry.id}, got ${pack.questions.length}`);
+    }
     const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
     for (const q of pack.questions) {
@@ -122,6 +125,14 @@ function main() {
         errors.push(`Duplicate slug "${q.slug}" in ${entry.id}`);
       }
       seenSlugs.add(q.slug);
+
+      if (entry.groupId === 'letters' && !q.letter) {
+        errors.push(`${entry.id}/${q.slug}: letters group question missing required 'letter' field`);
+      }
+
+      if (entry.groupId === 'charades' && q.mode !== 'charades') {
+        errors.push(`${entry.id}/${q.slug}: charades group question must have mode === 'charades'`);
+      }
 
       if (q.mode !== 'charades') {
         // Choices must be 4 distinct normalized entries and contain the answer
@@ -156,12 +167,21 @@ function main() {
             `${entry.id}/${q.slug}: silhouette effect declared without isTransparent: true`,
           );
         }
+        if (q.media.src.includes('s4.anilist.co') && (q.media.effect === 'silhouette' || q.media.isTransparent)) {
+          errors.push(
+            `${entry.id}/${q.slug}: AniList portrait must use isTransparent: false and non-silhouette effect`,
+          );
+        }
       }
     }
 
-    if (diffCounts[200] !== diffCounts[400] || diffCounts[400] !== diffCounts[600]) {
+    if (
+      diffCounts[200] < 5 ||
+      diffCounts[200] !== diffCounts[400] ||
+      diffCounts[400] !== diffCounts[600]
+    ) {
       errors.push(
-        `${entry.id}: unbalanced difficulties (200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]})`,
+        `${entry.id}: unbalanced or under-sized difficulties (200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]}, require equal >= 5)`,
       );
     }
 

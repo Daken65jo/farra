@@ -1,0 +1,875 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "dragon-ball",
+    "groupId": "anime",
+    "groupTitleAr": "أنمي وكرتون",
+    "titleAr": "دراغون بول",
+    "descriptionAr": "كرات التنين والساجات والتحولات ومعارك السايان",
+    "icon": "Sparkles",
+    "accentColor": "#EAB308"
+  },
+  "questions": [
+    {
+      "uid": 451,
+      "slug": "dragon-ball-visual-goku",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو بطل سلسلة «دراغون بول» الأسطوري الظاهر في هذه الصورة؟",
+      "answerAr": "غوكو",
+      "acceptedAnswers": [
+        "غوكو",
+        "سون غوكو",
+        "جوكو",
+        "كاكاروت",
+        "Goku",
+        "Son Goku",
+        "Gokuu Son"
+      ],
+      "choicesAr": [
+        "غوهان",
+        "غوكو",
+        "باردوك",
+        "غوتين"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "محارب سايان تربّى على كوكب الأرض ويشتهر ببذلته القتالية البرتقالية وشعره الأسود الشائك.",
+        "أول من أيقظ تحوّل السوبر سايان في ساجا فريزا على كوكب ناميك."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 452,
+      "slug": "dragon-ball-visual-vegeta",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على أمير شعب السايان الظاهر في هذه الصورة من «دراغون بول»:",
+      "answerAr": "فيجيتا",
+      "acceptedAnswers": [
+        "فيجيتا",
+        "بيجيتا",
+        "Vegeta"
+      ],
+      "choicesAr": [
+        "راديتز",
+        "نابا",
+        "فيجيتا",
+        "ترانكس"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "بدأ خصماً لغوكو في بداية «دراغون بول Z» ثم أصبح أقرب حلفائه ومنافسه الدائم.",
+        "يشتهر بدرع السايان القتالي واعتزازه الشديد بنسبه الملكي وتقنية «فاينل فلاش»."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 453,
+      "slug": "dragon-ball-visual-piccolo",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو هذا المحارب الناميكي الشهير الظاهر في الصورة؟",
+      "answerAr": "بيكولو",
+      "acceptedAnswers": [
+        "بيكولو",
+        "بيكولا",
+        "Piccolo"
+      ],
+      "choicesAr": [
+        "ديندي",
+        "نيل",
+        "كامي",
+        "بيكولو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "يتميز ببشرته الخضراء وعمامته البيضاء وعباءته الثقيلة، وكان المعلم الأول لـ«غوهان».",
+        "مبتكر هجمة الشعاع الحلزوني الخارق «ماكانكوسابو»."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 454,
+      "slug": "dragon-ball-kamehameha",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الهجمة الطاقية الزرقاء الأشهر في عالم «دراغون بول» التي تعلّمها غوكو بعد مشاهدتها من المعلم روشي؟",
+      "answerAr": "كاميهاميها",
+      "acceptedAnswers": [
+        "كاميهاميها",
+        "الكاميهاميها",
+        "كامي هامي ها",
+        "Kamehameha"
+      ],
+      "choicesAr": [
+        "كاميهاميها",
+        "غاليك غان",
+        "فاينل فلاش",
+        "ماسينكو"
+      ],
+      "hintsAr": [
+        "يجمع المقاتل الطاقة بين كفّيه المضمومتين إلى جانبه ثم يطلقها للأمام بشعاع هائل.",
+        "تُعد التقنية الرئيسية لمدرسة السلحفاة القتالية."
+      ],
+      "source": "Dragon Ball Encyclopedia"
+    },
+    {
+      "uid": 455,
+      "slug": "dragon-ball-shenron",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم التنين الأخضر الأسطوري الذي يظهر في سماء الأرض عند جمع كرات التنين السبع لتحقيق الأمنيات؟",
+      "answerAr": "شينرون",
+      "acceptedAnswers": [
+        "شينرون",
+        "شينلونغ",
+        "التنين شينرون",
+        "Shenron",
+        "Shenlong"
+      ],
+      "choicesAr": [
+        "بورونغا",
+        "شينرون",
+        "زالمة",
+        "أوميغا شينرون"
+      ],
+      "hintsAr": [
+        "يحوّل السماء إلى ظلام دامس فور استدعائه وتلمع عيناه باللون الأحمر.",
+        "صنعه حامي الأرض «كامي» ليكون مكافأة لمن يتمكن من جمع الكرات السبع."
+      ],
+      "source": "Dragon Ball Manga"
+    },
+    {
+      "uid": 456,
+      "slug": "dragon-ball-saiyan-race",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم العرق الفضائي المحارب الذي ينتمي إليه غوكو وفيجيتا وتزداد قوته بعد التعافي من المعارك الشرسة؟",
+      "answerAr": "السايان",
+      "acceptedAnswers": [
+        "السايان",
+        "سايان",
+        "السياجين",
+        "Saiyan",
+        "Saiyans"
+      ],
+      "choicesAr": [
+        "الناميكيون",
+        "التسوفل",
+        "السايان",
+        "الكايوشين"
+      ],
+      "hintsAr": [
+        "يولد أفراده بذيل يشبه ذيل القرد يتحولون بسببه إلى عملاق عند النظر إلى البدر المكتمل.",
+        "تُشتق أسماؤهم في اليابانية غالباً من أسماء الخضروات، مثل الجزر والكرنب والفجل."
+      ],
+      "source": "Dragon Ball Z"
+    },
+    {
+      "uid": 457,
+      "slug": "dragon-ball-senzu-beans",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الحبوب السحرية التي يزرعها «كورين» وتُشفي الجراح وتعيد كامل الطاقة البدنية فور أكل حبة واحدة منها؟",
+      "answerAr": "حبوب السينزو",
+      "acceptedAnswers": [
+        "حبوب السينزو",
+        "السينزو",
+        "سينزو",
+        "فاصوليا السينزو",
+        "Senzu Beans",
+        "Senzu"
+      ],
+      "choicesAr": [
+        "ثمار شجرة القوة",
+        "أعشاب ناميك",
+        "حبات الكاي",
+        "حبوب السينزو"
+      ],
+      "hintsAr": [
+        "حبة خضراء صغيرة واحدة منها تكفي لإشباع المقاتل لمدة عشرة أيام كاملة.",
+        "كثيراً ما ينقلها «ياجيروبي» إلى أبطال القصة في أحلك لحظات المعارك."
+      ],
+      "source": "Dragon Ball Z"
+    },
+    {
+      "uid": 458,
+      "slug": "dragon-ball-flying-nimbus",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الوسيلة السحرية الصفراء التي أهداها المعلم روشي لغوكو في طفولته ولا يستطيع ركوبها إلا أصحاب القلوب النقية؟",
+      "answerAr": "الغيمة الطائرة",
+      "acceptedAnswers": [
+        "الغيمة الطائرة",
+        "كانتون",
+        "نيمبوس",
+        "Flying Nimbus",
+        "Kinto-un"
+      ],
+      "choicesAr": [
+        "الغيمة الطائرة",
+        "العصا السحرية",
+        "البساط الطائر",
+        "كبسولة النجم"
+      ],
+      "hintsAr": [
+        "يستدعيها غوكو بالنداء عليها فتحلّق به بسرعة فائقة في السماء.",
+        "يسقط من يحاول ركوبها إن لم يكن نقيّ السريرة، وقد ورثها غوهان وغوتين لاحقاً."
+      ],
+      "source": "Dragon Ball Manga Vol. 1"
+    },
+    {
+      "uid": 459,
+      "slug": "dragon-ball-bulma-radar",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "من هي المخترعة العبقرية التي ابتكرت «رادار التنين» وكانت أول صديقة يلتقي بها غوكو عند انطلاق رحلته؟",
+      "answerAr": "بولما",
+      "acceptedAnswers": [
+        "بولما",
+        "بالما",
+        "Bulma"
+      ],
+      "choicesAr": [
+        "تشي تشي",
+        "بولما",
+        "فيديل",
+        "بان"
+      ],
+      "hintsAr": [
+        "ابنة مؤسس شركة كابسول وتُعد أذكى عالمة في مجال الهندسة والتقنية على كوكب الأرض.",
+        "تزوجت لاحقاً من أمير السايان وأنجبت منه «ترانكس»."
+      ],
+      "source": "Dragon Ball Manga Vol. 1"
+    },
+    {
+      "uid": 460,
+      "slug": "dragon-ball-kakarot-name",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما هو الاسم الأصلي لغوكو الذي أُطلق عليه عند ولادته بين شعب السايان؟",
+      "answerAr": "كاكاروت",
+      "acceptedAnswers": [
+        "كاكاروت",
+        "كاكاروتو",
+        "Kakarot",
+        "Kakarotto"
+      ],
+      "choicesAr": [
+        "برولي",
+        "تورليس",
+        "كاكاروت",
+        "باردوك"
+      ],
+      "hintsAr": [
+        "كشفه شقيقه الأكبر «راديتز» عند وصوله إلى الأرض في بداية «دراغون بول Z».",
+        "يُصرّ فيجيتا دائماً على مناداته بهذا الاسم اعتزازاً بأصولهما المشتركة."
+      ],
+      "source": "Dragon Ball Z (Saiyan Saga)"
+    },
+    {
+      "uid": 461,
+      "slug": "dragon-ball-visual-gohan",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو هذا المقاتل الهجين بين السايان والبشر الظاهر في هذه الصورة من «دراغون بول Z»؟",
+      "answerAr": "غوهان",
+      "acceptedAnswers": [
+        "غوهان",
+        "سون غوهان",
+        "جوهان",
+        "Gohan",
+        "Son Gohan",
+        "Gohan Son"
+      ],
+      "choicesAr": [
+        "غوتين",
+        "غوكو",
+        "ترانكس",
+        "غوهان"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "الابن الأكبر لغوكو، سُمّي تيمناً بجده بالتبني، ويجمع بين التفوق العلمي والقوة القتالية الكامنة.",
+        "أول من بلغ تحوّل السوبر سايان 2 وهزم «سيل» في ألعاب سيل الشهيرة."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 462,
+      "slug": "dragon-ball-visual-frieza",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا الطاغية المجري الشهير في «دراغون بول Z» من خلال الصورة:",
+      "answerAr": "فريزا",
+      "acceptedAnswers": [
+        "فريزا",
+        "فريزر",
+        "Freeza",
+        "Frieza"
+      ],
+      "choicesAr": [
+        "فريزا",
+        "كولر",
+        "سيل",
+        "ماجين بو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b3694-bDfOdSSdFfPv.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "المسؤول عن تدمير كوكب فيجيتا والخصم الرئيسي في ملحمة كوكب ناميك.",
+        "يمتلك عدة تحولات متتالية وصولاً إلى هيئته البيضاء البنفسجية الأيقونية ثم هيئته الذهبية."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 463,
+      "slug": "dragon-ball-visual-trunks",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو هذا المحارب المسافر عبر الزمن الظاهر في الصورة من «دراغون بول Z»؟",
+      "answerAr": "ترانكس",
+      "acceptedAnswers": [
+        "ترانكس",
+        "ترانكس المستقبلي",
+        "Trunks",
+        "Future Trunks"
+      ],
+      "choicesAr": [
+        "غوهان",
+        "ترانكس",
+        "غوتين",
+        "الأندرويد 17"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "ابن فيجيتا وبولما، عاد بآلة زمن من مستقبل مدمر لتحذير الأبطال من خطر الأندرويد.",
+        "يشتهر بسيفه الطويل الذي قضى به على ميكا فريزا فور ظهوره الأول."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 464,
+      "slug": "dragon-ball-planet-namek",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الكوكب ذي السماء الخضراء الذي ينتمي إليه بيكولو ودارت عليه معركة غوكو الأسطورية ضد فريزا؟",
+      "answerAr": "كوكب ناميك",
+      "acceptedAnswers": [
+        "كوكب ناميك",
+        "ناميك",
+        "Planet Namek",
+        "Namek"
+      ],
+      "choicesAr": [
+        "كوكب فيجيتا",
+        "كوكب ياردرات",
+        "كوكب ناميك",
+        "كوكب سادالا"
+      ],
+      "hintsAr": [
+        "يُضاء بثلاث شموس فلا يعرف الليل أبداً، وتنتشر على سطحه أشجار زرقاء مميزة.",
+        "تُعد كرات التنين فيه أكبر حجماً من كرات الأرض وتستدعي تنيناً أقوى."
+      ],
+      "source": "Dragon Ball Z (Namek Saga)"
+    },
+    {
+      "uid": 465,
+      "slug": "dragon-ball-kaioken-technique",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم التقنية التي تعلّمها غوكو من الملك كاي وتضاعف قوته وسرعته مؤقتاً مع إحاطته بهالة قرمزية متوهجة؟",
+      "answerAr": "كايوكين",
+      "acceptedAnswers": [
+        "كايوكين",
+        "الكايوكين",
+        "Kaio-ken",
+        "Kaioken"
+      ],
+      "choicesAr": [
+        "فاينل فلاش",
+        "بيغ بانغ أتاك",
+        "كايوكين",
+        "سولار فلير"
+      ],
+      "hintsAr": [
+        "تُرهق الجسد بشدة عند رفع مضاعفاتها مثل 3 أضعاف أو 20 ضعفاً.",
+        "استخدمها غوكو لأول مرة ضد نابا وفيجيتا، ودمجها لاحقاً مع السوبر سايان الأزرق في «سوبر»."
+      ],
+      "source": "Dragon Ball Z (Saiyan Saga)"
+    },
+    {
+      "uid": 466,
+      "slug": "dragon-ball-genki-dama",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم التقنية التي تعلّمها غوكو من الملك كاي ويجمع فيها طاقة الكائنات الحية في كرة عملاقة فوق رأسه للقضاء على الأشرار؟",
+      "answerAr": "غينكي داما",
+      "acceptedAnswers": [
+        "غينكي داما",
+        "كرة الطاقة",
+        "سبيريت بومب",
+        "Genki Dama",
+        "Spirit Bomb"
+      ],
+      "choicesAr": [
+        "كايوكين",
+        "غينكي داما",
+        "كاميهاميها",
+        "ماكانكوسابو"
+      ],
+      "hintsAr": [
+        "يرفع غوكو كلتا يديه نحو السماء ويطلب من سكان الكوكب مشاركته جزءاً من طاقتهم.",
+        "استُخدمت لتوجيه الضربة الحاسمة إلى «كيد بو» في ختام «دراغون بول Z»."
+      ],
+      "source": "Dragon Ball Z (Buu Saga)"
+    },
+    {
+      "uid": 467,
+      "slug": "dragon-ball-vegito-potara",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم المقاتل الخارق الناتج عن اندماج غوكو وفيجيتا باستخدام أقراط «البوتارا» الخاصة بالكايوشين؟",
+      "answerAr": "فيجيتو",
+      "acceptedAnswers": [
+        "فيجيتو",
+        "بيجيتو",
+        "Vegito",
+        "Vegetto"
+      ],
+      "choicesAr": [
+        "فيجيتو",
+        "غوجيتا",
+        "غوتينكس",
+        "زاماسو"
+      ],
+      "hintsAr": [
+        "ظهر للمرة الأولى خلال ساجا «ماجين بو» لمواجهة سوبر بو بعد امتصاصه غوهان.",
+        "يجمع اسمه بين بداية اسم أمير السايان ونهاية الاسم الساياني لغوكو."
+      ],
+      "source": "Dragon Ball Z (Buu Saga)"
+    },
+    {
+      "uid": 468,
+      "slug": "dragon-ball-hyperbolic-time-chamber",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الغرفة البيضاء الشاسعة داخل معبد كامي التي يعادل اليوم الواحد خارجها سنة كاملة من التدريب بداخلها؟",
+      "answerAr": "غرفة الروح والزمان",
+      "acceptedAnswers": [
+        "غرفة الروح والزمان",
+        "غرفة الزمن",
+        "غرفة الروح والزمن",
+        "Hyperbolic Time Chamber",
+        "Room of Spirit and Time"
+      ],
+      "choicesAr": [
+        "غرفة الجاذبية",
+        "قصر زينو",
+        "برج كورين",
+        "غرفة الروح والزمان"
+      ],
+      "hintsAr": [
+        "تتميز بجاذبية تساوي عشرة أضعاف جاذبية الأرض وتقلبات حرارة قاسية.",
+        "تدرّب فيها غوكو وغوهان وفيجيتا وترانكس استعداداً لمواجهة «سيل»."
+      ],
+      "source": "Dragon Ball Z (Cell Saga)"
+    },
+    {
+      "uid": 469,
+      "slug": "dragon-ball-capsule-corp",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الشركة التقنية العملاقة التي أسسها الدكتور بريف والد بولما وتشتهر بكبسولات «هوي-بوي»؟",
+      "answerAr": "شركة كابسول",
+      "acceptedAnswers": [
+        "شركة كابسول",
+        "كابسول كورب",
+        "كابسول",
+        "Capsule Corp",
+        "Capsule Corporation"
+      ],
+      "choicesAr": [
+        "شركة الشريط الأحمر",
+        "شركة كابسول",
+        "شركة ساتان",
+        "شركة بريف"
+      ],
+      "hintsAr": [
+        "يقع مقرها في المدينة الغربية وتُنتج مركبات ومنازل ومعدات تُضغط داخل كبسولات جيب صغيرة.",
+        "صنعت المركبة الفضائية التي سافر بها غوكو إلى كوكب ناميك وآلة الزمن الخاصة بترانكس."
+      ],
+      "source": "Dragon Ball Encyclopedia"
+    },
+    {
+      "uid": 470,
+      "slug": "dragon-ball-porunga",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم التنين العضلي الضخم الخاص بكرات التنين في كوكب ناميك والذي يحقق ثلاث أمنيات في الاستدعاء الواحد؟",
+      "answerAr": "بورونغا",
+      "acceptedAnswers": [
+        "بورونغا",
+        "برونغا",
+        "Porunga"
+      ],
+      "choicesAr": [
+        "شينرون",
+        "سوبر شينرون",
+        "بورونغا",
+        "تورونبو"
+      ],
+      "hintsAr": [
+        "لا يستجيب إلا للأمنيات المنطوقة باللغة الناميكية، ويعني اسمه «تنين الأحلام».",
+        "استعان به الأبطال لإعادة إحياء الضحايا وتجديد طاقة غوكو ضد كيد بو."
+      ],
+      "source": "Dragon Ball Z (Namek Saga)"
+    },
+    {
+      "uid": 471,
+      "slug": "dragon-ball-visual-cell",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو هذا الكائن الحيوي المصنّع وخصم غوهان الأبرز الظاهر في الصورة؟",
+      "answerAr": "سيل",
+      "acceptedAnswers": [
+        "سيل",
+        "سيل المثالي",
+        "Cell",
+        "Perfect Cell"
+      ],
+      "choicesAr": [
+        "فريزا",
+        "الدكتور جيرو",
+        "سيل",
+        "ماجين بو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/3908.jpg",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "ابتكره الحاسوب السري للدكتور جيرو من خلايا أقوى مقاتلي الكون مثل غوكو وفيجيتا وبيكولو وفريزا.",
+        "نظّم بطولة قتالية عالمية كبرى وبلغ هيئته المثالية بعد امتصاص الأندرويد 17 و18."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 472,
+      "slug": "dragon-ball-visual-android18",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذه المقاتلة القوية من «دراغون بول Z» الظاهرة في الصورة:",
+      "answerAr": "الأندرويد 18",
+      "acceptedAnswers": [
+        "الأندرويد 18",
+        "أندرويد 18",
+        "رقم 18",
+        "لازولي",
+        "Android 18",
+        "18"
+      ],
+      "choicesAr": [
+        "بولما",
+        "فيديل",
+        "تشي تشي",
+        "الأندرويد 18"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b4318-HfIy9rOIOZXM.png",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "الشقيقة التوأم للأندرويد 17 وتمتلك طاقة لا نهائية ولا تتعب في القتال.",
+        "أصبحت حليفة لأبطال الأرض وتزوجت من كريلين وشاركت ضمن فريق الكون السابع في بطولة القوة."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 473,
+      "slug": "dragon-ball-visual-krillin",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو هذا المحارب البشري وصديق طفولة غوكو الظاهر في الصورة؟",
+      "answerAr": "كريلين",
+      "acceptedAnswers": [
+        "كريلين",
+        "كوريرين",
+        "هوشي",
+        "Krillin",
+        "Kuririn"
+      ],
+      "choicesAr": [
+        "كريلين",
+        "تيان شينهان",
+        "يامتشا",
+        "تشاوتسو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b2159-qtEuMYyOUkwY.jpg",
+        "altAr": "شخصية من أنمي دراغون بول",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "تدرّب مع غوكو في صغره على يد المعلم روشي ويُعد أقوى محارب بشري خالص على الأرض.",
+        "مبتكر تقنية القرص القاطع الحاد «كينزان» (Destructo Disc)."
+      ],
+      "source": "AniList / Dragon Ball Z"
+    },
+    {
+      "uid": 474,
+      "slug": "dragon-ball-akira-toriyama",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو مؤلف ورسام مانغا «دراغون بول» الراحل الذي ابتكر السلسلة عام 1984 وألهم أجيالاً من المبدعين؟",
+      "answerAr": "أكيرا تورياما",
+      "acceptedAnswers": [
+        "أكيرا تورياما",
+        "تورياما",
+        "Akira Toriyama"
+      ],
+      "choicesAr": [
+        "تويوتارو",
+        "أكيرا تورياما",
+        "يوشيهيرو توغاشي",
+        "ماساشي كيشيموتو"
+      ],
+      "hintsAr": [
+        "ابتكر أيضاً مانغا «دكتور سلامب» وصمّم شخصيات سلسلة الألعاب الشهيرة «دراغون كويست».",
+        "استلهم بداية قصة غوكو من الرواية الصينية الكلاسيكية «رحلة إلى الغرب»."
+      ],
+      "source": "Shueisha Official Archive"
+    },
+    {
+      "uid": 475,
+      "slug": "dragon-ball-dr-gero",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم العالم العبقري من بقايا جيش «الشريط الأحمر» الذي صنع الأندرويد وسيل للانتقام من غوكو؟",
+      "answerAr": "الدكتور جيرو",
+      "acceptedAnswers": [
+        "الدكتور جيرو",
+        "دكتور جيرو",
+        "جيرو",
+        "الأندرويد 20",
+        "Dr. Gero",
+        "Gero"
+      ],
+      "choicesAr": [
+        "الدكتور بريف",
+        "الدكتور ماي",
+        "الدكتور جيرو",
+        "الدكتور هيدو"
+      ],
+      "hintsAr": [
+        "حوّل نفسه إلى الأندرويد رقم 20 القادر على امتصاص الطاقة عبر راحتي يديه.",
+        "عمل في مختبر جبلي سري طوال سنوات لمراقبة معارك غوكو وجمع بيانات مقاتلي الأرض."
+      ],
+      "source": "Dragon Ball Z (Androids Saga)"
+    },
+    {
+      "uid": 476,
+      "slug": "dragon-ball-gogeta-fusion",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم المقاتل الناتج عن اندماج غوكو وفيجيتا عبر «رقصة الاندماج» الميتامورية التي تدوم 30 دقيقة؟",
+      "answerAr": "غوجيتا",
+      "acceptedAnswers": [
+        "غوجيتا",
+        "جوجيتا",
+        "Gogeta"
+      ],
+      "choicesAr": [
+        "فيجيتو",
+        "غوتينكس",
+        "كيفلا",
+        "غوجيتا"
+      ],
+      "hintsAr": [
+        "يرتدي سترة شعب الميتامور الشهيرة ودخل القصة الرسمية بقوة في فيلم «دراغون بول سوبر: برولي».",
+        "تتطلب طريقته تطابق مستوى الطاقة بدقة وتنفيذ حركات متناظرة متزامنة."
+      ],
+      "source": "Dragon Ball Super: Broly"
+    },
+    {
+      "uid": 477,
+      "slug": "dragon-ball-yardrat-planet",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم الكوكب الذي هبط عليه غوكو بعد انفجار كوكب ناميك وتعلّم من سكانه تقنية «الانتقال الآني»؟",
+      "answerAr": "كوكب ياردرات",
+      "acceptedAnswers": [
+        "كوكب ياردرات",
+        "ياردرات",
+        "Planet Yardrat",
+        "Yardrat"
+      ],
+      "choicesAr": [
+        "كوكب ياردرات",
+        "كوكب كاي",
+        "كوكب سيريل",
+        "كوكب فامبا"
+      ],
+      "hintsAr": [
+        "وصل إليه غوكو هارباً في إحدى كبسولات فرقة «غينيو» قبل انفجار ناميك بثوانٍ.",
+        "عاد منه مرتدياً زي سكانه التقليدي قبل أن يعود إليه فيجيتا للتدرب في مانغا «دراغون بول سوبر»."
+      ],
+      "source": "Dragon Ball Z (Trunks Saga)"
+    },
+    {
+      "uid": 478,
+      "slug": "dragon-ball-ultra-instinct",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم التقنية الإلهية التي أتقنها غوكو في «بطولة القوة» بـ«دراغون بول سوبر» وتسمح لجسده بالتصرف وتفادي الهجمات تلقائياً؟",
+      "answerAr": "الغريزة الفائقة",
+      "acceptedAnswers": [
+        "الغريزة الفائقة",
+        "الغريزة القصوى",
+        "ألترا إنستينكت",
+        "Ultra Instinct",
+        "Migatte no Gokui"
+      ],
+      "choicesAr": [
+        "الأنا الفائقة",
+        "الغريزة الفائقة",
+        "سوبر سايان بلو",
+        "غريزة الوحش"
+      ],
+      "hintsAr": [
+        "تتحول فيها خصلات شعر غوكو إلى اللون الفضي المتوهج عند إتقانها الكامل ضد جيرين.",
+        "يصعب حتى على حكام الدمار بلوغها ويمتلكها الملائكة مثل «ويس» بشكل فطري دائم."
+      ],
+      "source": "Dragon Ball Super (Universe Survival Arc)"
+    },
+    {
+      "uid": 479,
+      "slug": "dragon-ball-universe-seven",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "أي كون ينتمي إليه كل من غوكو وفيجيتا وحاكم الدمار «بيروس» ضمن الأكوان الاثني عشر في «دراغون بول سوبر»؟",
+      "answerAr": "الكون السابع",
+      "acceptedAnswers": [
+        "الكون السابع",
+        "كون 7",
+        "7",
+        "السابع",
+        "Universe 7"
+      ],
+      "choicesAr": [
+        "الكون السادس",
+        "الكون الحادي عشر",
+        "الكون السابع",
+        "الكون التاسع"
+      ],
+      "hintsAr": [
+        "توأمه المباشر هو الكون السادس الذي يحكمه «تشامبا» ويضم سايان كوكب سادالا.",
+        "فاز فريقه في بطولة القوة ببقاء الأندرويد 17 آخر مقاتل على الحلبة."
+      ],
+      "source": "Dragon Ball Super"
+    },
+    {
+      "uid": 480,
+      "slug": "dragon-ball-bardock-father",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم والد غوكو الحقيقي من محاربي السايان الذي أرسل ابنه إلى الأرض وحاول وحده التصدي لفريزا؟",
+      "answerAr": "باردوك",
+      "acceptedAnswers": [
+        "باردوك",
+        "Bardock"
+      ],
+      "choicesAr": [
+        "الملك فيجيتا",
+        "راديتز",
+        "تورليس",
+        "باردوك"
+      ],
+      "hintsAr": [
+        "يشبه ابنه كثيراً في ملامحه وتسريحة شعره مع وجود ندبة بارزة على خده.",
+        "ظهر في قصة تدمير كوكب فيجيتا وفي بداية فيلم «دراغون بول سوبر: برولي»."
+      ],
+      "source": "Dragon Ball Minus / Dragon Ball Super: Broly"
+    }
+  ]
+}

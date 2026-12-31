@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "pokemon",
+    "groupId": "anime",
+    "groupTitleAr": "أنمي وكرتون",
+    "titleAr": "بوكيمون",
+    "descriptionAr": "تحديات الظل الأسود الشفاف وأنواع البوكيمون والتطورات والأساطير",
+    "icon": "Sparkles",
+    "accentColor": "#FACC15",
+    "isVisual": true,
+    "liveSource": "pokeapi"
+  },
+  "questions": [
+    {
+      "uid": 631,
+      "slug": "pokemon-pikachu-sil",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو هذا البوكيمون الكهربائي الأشهر عالمياً الظاهر بظلّه الأسود؟",
+      "answerAr": "بيكاتشو",
+      "acceptedAnswers": [
+        "بيكاتشو",
+        "Pikachu"
+      ],
+      "choicesAr": [
+        "بيكاتشو",
+        "رايتشو",
+        "بيتشو",
+        "إيفي"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+        "altAr": "ظل بوكيمون بيكاتشو",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "الرفيق الوفي لآش كيتشام الذي يرفض البقاء داخل كرة البوكيمون.",
+        "يمتلك أذنين طويلتين بطرفين سوداوين وذيلاً على شكل صاعقة برق."
+      ],
+      "source": "PokéAPI Official Artwork (#25)"
+    },
+    {
+      "uid": 632,
+      "slug": "pokemon-charizard-sil",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا البوكيمون المجنّح الناري من ظله الشفاف فقط:",
+      "answerAr": "تشاريزارد",
+      "acceptedAnswers": [
+        "تشاريزارد",
+        "شاريزارد",
+        "Charizard"
+      ],
+      "choicesAr": [
+        "دراغونايت",
+        "تشاريزارد",
+        "تشارميليون",
+        "مولتريس"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+        "altAr": "ظل بوكيمون تشاريزارد",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "التطور النهائي لبوكيمون البداية الناري «تشارماندر» في إقليم كانتو.",
+        "يجمع بين النوعين الناري والطائر وتشتعل شعلة قوية في طرف ذيله."
+      ],
+      "source": "PokéAPI Official Artwork (#6)"
+    },
+    {
+      "uid": 633,
+      "slug": "pokemon-bulbasaur-sil",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون الذي يحمل الرقم 1 في موسوعة البوكيمون الوطنية والظاهر بظلّه؟",
+      "answerAr": "بولباسور",
+      "acceptedAnswers": [
+        "بولباسور",
+        "بالباسور",
+        "Bulbasaur"
+      ],
+      "choicesAr": [
+        "أوديش",
+        "تشيكوريتا",
+        "بولباسور",
+        "فينوسور"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+        "altAr": "ظل بوكيمون بولباسور",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "أحد بوكيمونات البداية الثلاثة في كانتو ويجمع بين النوع العشبي والسام.",
+        "تنمو على ظهره بصلة نباتية منذ ولادته تمتص ضوء الشمس لتنمو معه."
+      ],
+      "source": "PokéAPI Official Artwork (#1)"
+    },
+    {
+      "uid": 634,
+      "slug": "pokemon-squirtle-sil",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على بوكيمون البداية المائي الشهير من الجيل الأول الظاهر بظلّه:",
+      "answerAr": "سكويرتل",
+      "acceptedAnswers": [
+        "سكويرتل",
+        "سكويرتيل",
+        "Squirtle"
+      ],
+      "choicesAr": [
+        "سايداك",
+        "توتودايل",
+        "بلاستويس",
+        "سكويرتل"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+        "altAr": "ظل بوكيمون سكويرتل",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "يشبه سلحفاة صغيرة ذات ذيل ملتفّ ويستخدم صدفته للحماية والسباحة السريعة.",
+        "يتطور إلى «وارتورتل» ثم إلى العملاق المدرّع «بلاستويس»."
+      ],
+      "source": "PokéAPI Official Artwork (#7)"
+    },
+    {
+      "uid": 635,
+      "slug": "pokemon-eevee-sil",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون الشهير بكثرة مسارات تطوره والظاهر بظلّه في الصورة؟",
+      "answerAr": "إيفي",
+      "acceptedAnswers": [
+        "إيفي",
+        "ايفي",
+        "Eevee"
+      ],
+      "choicesAr": [
+        "إيفي",
+        "فولبيكس",
+        "بيكاتشو",
+        "فابوريون"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+        "altAr": "ظل بوكيمون إيفي",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من النوع العادي يتميز بأذنين طويلتين وفراء كثيف حول عنقه وذيله.",
+        "يمتلك تركيبة جينية غير مستقرة تمنحه القدرة على التطور إلى عدة أنواع عنصرية مختلفة."
+      ],
+      "source": "PokéAPI Official Artwork (#133)"
+    },
+    {
+      "uid": 636,
+      "slug": "pokemon-kanto-region",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الإقليم الأول في عالم بوكيمون الذي تقع فيه بلدة باليت تاون ويضم أول 151 بوكيمون؟",
+      "answerAr": "كانتو",
+      "acceptedAnswers": [
+        "كانتو",
+        "إقليم كانتو",
+        "Kanto"
+      ],
+      "choicesAr": [
+        "جوتو",
+        "كانتو",
+        "سينو",
+        "كالوس"
+      ],
+      "hintsAr": [
+        "بدأت فيه رحلة آش كيتشام وحصل فيه على أول ثمانية أوسمة دوري.",
+        "استُلهم اسمه وجغرافيته من منطقة حقيقية في اليابان تضم العاصمة طوكيو."
+      ],
+      "source": "Pokémon Red & Blue / Bulbapedia"
+    },
+    {
+      "uid": 637,
+      "slug": "pokemon-professor-oak",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "من هو عالم البوكيمون الشهير في بلدة باليت تاون الذي أهدى آش كيتشام بوكيمونه بيكاتشو وجهاز البوكيدكس؟",
+      "answerAr": "البروفيسور أوك",
+      "acceptedAnswers": [
+        "البروفيسور أوك",
+        "أوك",
+        "صموئيل أوك",
+        "الدكتور أوك",
+        "Professor Oak",
+        "Oak"
+      ],
+      "choicesAr": [
+        "البروفيسور إلم",
+        "البروفيسور بيرتش",
+        "البروفيسور أوك",
+        "البروفيسور روان"
+      ],
+      "hintsAr": [
+        "جدّ منافس آش الأول «غاري» ومرجع أساسي لأبحاث البوكيمون في إقليم كانتو.",
+        "يقدّم للمدربين الجدد الاختيار بين بولباسور وتشارماندر وسكويرتل."
+      ],
+      "source": "Pokémon Animated Series / Red & Blue"
+    },
+    {
+      "uid": 638,
+      "slug": "pokemon-raichu-evolution",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "إلى أي بوكيمون يتطور بيكاتشو عند تعريضه لحجر الرعد (Thunder Stone)؟",
+      "answerAr": "رايتشو",
+      "acceptedAnswers": [
+        "رايتشو",
+        "Raichu"
+      ],
+      "choicesAr": [
+        "بيتشو",
+        "جولتيون",
+        "إليكتروود",
+        "رايتشو"
+      ],
+      "hintsAr": [
+        "يملك ذيلاً طويلاً ورفيعاً ينتهي بشفرة برق برتقالية يستخدمها لتفريغ الشحنات في الأرض.",
+        "واجه بيكاتشو نسخةً منه بقيادة قائد القاعة الرياضية «الملازم سيرج»."
+      ],
+      "source": "PokéAPI / Pokémon Pokédex (#26)"
+    },
+    {
+      "uid": 639,
+      "slug": "pokemon-electric-vs-water",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "إلى جانب النوع العشبي، أي نوع آخر يُعد فائق الفعالية (ضعف الضرر) ضد بوكيمونات النوع المائي؟",
+      "answerAr": "الكهربائي",
+      "acceptedAnswers": [
+        "الكهربائي",
+        "كهربائي",
+        "النوع الكهربائي",
+        "Electric"
+      ],
+      "choicesAr": [
+        "الكهربائي",
+        "الناري",
+        "الجليدي",
+        "الصخري"
+      ],
+      "hintsAr": [
+        "يعتمد هذا التأثير على خاصية فيزيائية معروفة لتوصيل المياه للتيار.",
+        "يمتلكه بيكاتشو وزابدوس وإليكتراباظ."
+      ],
+      "source": "Pokémon Type Chart Official Rules"
+    },
+    {
+      "uid": 640,
+      "slug": "pokemon-pokeball-device",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الأداة الكروية الحمراء والبيضاء التي يستخدمها المدربون للإمساك بالبوكيمون البرية وحملها معهم؟",
+      "answerAr": "كرة البوكيمون",
+      "acceptedAnswers": [
+        "كرة البوكيمون",
+        "بوكي بول",
+        "بوكيبول",
+        "Poké Ball",
+        "Poke Ball"
+      ],
+      "choicesAr": [
+        "البوكيدكس",
+        "كرة البوكيمون",
+        "حجر التطور",
+        "جهاز البوكيغير"
+      ],
+      "hintsAr": [
+        "تتوسطها كبسة دائرية بيضاء تفتح الكرة وتومض أثناء محاولة الإمساك بالبوكيمون.",
+        "تتفرع منها أنواع مطورة مثل «غريت بول» و«ألترا بول»."
+      ],
+      "source": "Pokémon Official Trainer Guide"
+    },
+    {
+      "uid": 641,
+      "slug": "pokemon-mewtwo-sil",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا البوكيمون الأسطوري النفسي الشهير من ظله الأسود فقط:",
+      "answerAr": "ميوتو",
+      "acceptedAnswers": [
+        "ميوتو",
+        "Mewtwo"
+      ],
+      "choicesAr": [
+        "ميو",
+        "لوكاريو",
+        "ميوتو",
+        "ألاكازام"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+        "altAr": "ظل بوكيمون ميوتو",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "يحمل الرقم 150 في الموسوعة الوطنية وطُوّر وراثياً في المختبر من الحمض النووي للبوكيمون «ميو».",
+        "بوكيمون من النوع النفسي يمتلك ذيلاً طويلاً وسميكاً وقدرات تخاطرية هائلة."
+      ],
+      "source": "PokéAPI Official Artwork (#150)"
+    },
+    {
+      "uid": 642,
+      "slug": "pokemon-snorlax-sil",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو هذا البوكيمون الضخم المحب للنوم والأكل والظاهر بظلّه في الصورة؟",
+      "answerAr": "سنورلاكس",
+      "acceptedAnswers": [
+        "سنورلاكس",
+        "Snorlax"
+      ],
+      "choicesAr": [
+        "مانتشكلاكس",
+        "تيرانيتار",
+        "سلاكينغ",
+        "سنورلاكس"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+        "altAr": "ظل بوكيمون سنورلاكس",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "يزن أكثر من 450 كيلوغراماً ويشتهر بسدّ الطرق والجسور أثناء نومه العميق.",
+        "بوكيمون من النوع العادي في إقليم كانتو لا يشبع إلا بعد تناول مئات الكيلوغرامات من الطعام يومياً."
+      ],
+      "source": "PokéAPI Official Artwork (#143)"
+    },
+    {
+      "uid": 643,
+      "slug": "pokemon-psyduck-sil",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو هذا البوكيمون المائي الذي يمسك رأسه باستمرار من شدة الصداع والظاهر بظلّه؟",
+      "answerAr": "سايداك",
+      "acceptedAnswers": [
+        "سايداك",
+        "بسيداك",
+        "بسايداك",
+        "Psyduck"
+      ],
+      "choicesAr": [
+        "سايداك",
+        "غولدك",
+        "فارفيتش",
+        "سلووبوك"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+        "altAr": "ظل بوكيمون سايداك",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "كان من أشهر بوكيمونات المدربة «ميستي» وغالباً ما يخرج من كرته في أوقات غير متوقعة.",
+        "عندما يشتد الصداع في رأسه يطلق طاقة نفسية مذهلة رغم أنه من النوع المائي فقط."
+      ],
+      "source": "PokéAPI Official Artwork (#54)"
+    },
+    {
+      "uid": 644,
+      "slug": "pokemon-gengar-sil",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا البوكيمون الشبحي صاحب الابتسامة العريضة من ظله فقط:",
+      "answerAr": "غينغار",
+      "acceptedAnswers": [
+        "غينغار",
+        "جينجار",
+        "غنغار",
+        "Gengar"
+      ],
+      "choicesAr": [
+        "هاونتر",
+        "غينغار",
+        "كليفيبل",
+        "سايبلاي"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+        "altAr": "ظل بوكيمون غينغار",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من النوعين الشبحي والسام في الجيل الأول ويختبئ أحياناً في ظلال الناس.",
+        "التطور النهائي لـ«غاستلي» و«هاونتر» ويتحقق تطوره عبر التبادل بين المدربين."
+      ],
+      "source": "PokéAPI Official Artwork (#94)"
+    },
+    {
+      "uid": 645,
+      "slug": "pokemon-gyarados-sil",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو هذا البوكيمون البحري الشرس طويل الجسد الظاهر بظلّه في الصورة؟",
+      "answerAr": "غيارادوس",
+      "acceptedAnswers": [
+        "غيارادوس",
+        "جيارادوس",
+        "Gyarados"
+      ],
+      "choicesAr": [
+        "ميلوتيك",
+        "أونيكس",
+        "غيارادوس",
+        "رايكوازا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png",
+        "altAr": "ظل بوكيمون غيارادوس",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "يجمع بين النوعين المائي والطائر ويُعرف بشراسته الهائلة عند غضبه.",
+        "يشتهر بلونه الأزرق وبوجود نسخة لامعة حمراء أيقونية منه في بحيرة الغضب بإقليم جوتو."
+      ],
+      "source": "PokéAPI Official Artwork (#130)"
+    },
+    {
+      "uid": 646,
+      "slug": "pokemon-magikarp-gyarados",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم البوكيمون السمكي الضعيف الشهير بحركة «الطرطشة» (Splash) والذي يتطور عند المستوى 20 إلى غيارادوس القوي؟",
+      "answerAr": "ماجيكارب",
+      "acceptedAnswers": [
+        "ماجيكارب",
+        "Magikarp"
+      ],
+      "choicesAr": [
+        "فيباس",
+        "غولدن",
+        "هورسي",
+        "ماجيكارب"
+      ],
+      "hintsAr": [
+        "يُعد أضعف البوكيمونات في البداية لكنه يكافئ صبر مدربه بتطور هائل.",
+        "استُلهم تحوله من أسطورة صينية قديمة عن سمكة شبوط تقفز فوق البوابة فتتحول إلى تنين."
+      ],
+      "source": "PokéAPI / Pokémon Pokédex (#129)"
+    },
+    {
+      "uid": 647,
+      "slug": "pokemon-master-ball",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الكرة البنفسجية النادرة التي تمسك بأي بوكيمون بري بنسبة نجاح 100% دون أي احتمال للفشل؟",
+      "answerAr": "ماستر بول",
+      "acceptedAnswers": [
+        "ماستر بول",
+        "الكرة الرئيسية",
+        "الماستر بول",
+        "Master Ball"
+      ],
+      "choicesAr": [
+        "ماستر بول",
+        "ألترا بول",
+        "سفاري بول",
+        "بريميير بول"
+      ],
+      "hintsAr": [
+        "طوّرتها شركة «سيلف كو» وتحمل حرف M باللون الأبيض في جزئها العلوي.",
+        "يحتفظ بها اللاعبون عادة للإمساك بالبوكيمونات الأسطورية النادرة مثل ميوتو."
+      ],
+      "source": "Pokémon Red & Blue / Bulbapedia"
+    },
+    {
+      "uid": 648,
+      "slug": "pokemon-eevee-eight-evolutions",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "كم عدد التطورات المختلفة التي يمتلكها البوكيمون «إيفي» عبر جميع أجيال بوكيمون الرئيسية حتى اليوم؟",
+      "answerAr": "8 تطورات",
+      "acceptedAnswers": [
+        "8 تطورات",
+        "8",
+        "٨",
+        "ثمانية",
+        "ثماني تطورات",
+        "ثمانية تطورات"
+      ],
+      "choicesAr": [
+        "5 تطورات",
+        "8 تطورات",
+        "6 تطورات",
+        "10 تطورات"
+      ],
+      "hintsAr": [
+        "بدأ بثلاثة تطورات في الجيل الأول (فابوريون وجولتيون وفلاريون) ثم أُضيف اثنان في الجيل الثاني.",
+        "تُضاف إليها ليفيون وغلاسيون في الجيل الرابع وسيلفيون في الجيل السادس."
+      ],
+      "source": "PokéAPI Evolution Chain #67"
+    },
+    {
+      "uid": 649,
+      "slug": "pokemon-articuno-legendary-bird",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الطائر الأسطوري الجليدي من ثلاثي الطيور الأسطورية في إقليم كانتو إلى جانب زابدوس ومولتريس؟",
+      "answerAr": "أرتيكونو",
+      "acceptedAnswers": [
+        "أرتيكونو",
+        "أرتيكانو",
+        "Articuno"
+      ],
+      "choicesAr": [
+        "لوغيا",
+        "هو-أو",
+        "أرتيكونو",
+        "سويكون"
+      ],
+      "hintsAr": [
+        "بوكيمون من النوعين الجليدي والطائر يجمّد الرطوبة في الهواء ليصنع الثلوج أثناء تحليقه.",
+        "يحمل اسم «أونو» (واحد بالإسبانية) في نهايته ويختبئ في جزر سيفوم الجليدية."
+      ],
+      "source": "PokéAPI / Pokémon Pokédex (#144)"
+    },
+    {
+      "uid": 650,
+      "slug": "pokemon-team-rocket",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم العصابة الشريرة التي يقودها «جيوفاني» في إقليم كانتو وينتمي إليها جيسي وجيمس ومياوث؟",
+      "answerAr": "فريق روكيت",
+      "acceptedAnswers": [
+        "فريق روكيت",
+        "عصابة روكيت",
+        "عصابة الرداء الأبيض",
+        "روكيت",
+        "Team Rocket"
+      ],
+      "choicesAr": [
+        "فريق ماغما",
+        "فريق غالاكتيك",
+        "فريق بلازما",
+        "فريق روكيت"
+      ],
+      "hintsAr": [
+        "يرتدي أفرادها زياً يحمل حرف R الأحمر وتسعى لسرقة البوكيمونات القوية والنادرة.",
+        "اشتهر ثلاثيها الكوميدي بملاحقة بيكاتشو آش كيتشام في كل رحلة تقريباً."
+      ],
+      "source": "Pokémon Animated Series / Red & Blue"
+    },
+    {
+      "uid": 651,
+      "slug": "pokemon-lucario-sil",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون القتالي الفولاذي القادر على استشعار «الهالة» (Aura) والظاهر بظلّه في الصورة؟",
+      "answerAr": "لوكاريو",
+      "acceptedAnswers": [
+        "لوكاريو",
+        "Lucario"
+      ],
+      "choicesAr": [
+        "لوكاريو",
+        "زوروارك",
+        "بليزيكن",
+        "غارشومب"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+        "altAr": "ظل بوكيمون لوكاريو",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من الجيل الرابع (إقليم سينو) يتطور من «ريولو» عند بلوغ صداقة عالية نهاراً.",
+        "يجمع بين النوعين القتالي والفولاذي ويُعد من أشهر البوكيمونات التي استخدمت التطور الضخم (ميغا)."
+      ],
+      "source": "PokéAPI Official Artwork (#448)"
+    },
+    {
+      "uid": 652,
+      "slug": "pokemon-dragonite-sil",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا البوكيمون التنيني الشهير من الجيل الأول من خلال ظله الشفاف فقط:",
+      "answerAr": "دراغونايت",
+      "acceptedAnswers": [
+        "دراغونايت",
+        "دراجونايت",
+        "Dragonite"
+      ],
+      "choicesAr": [
+        "تشاريزارد",
+        "دراغونايت",
+        "سالامينس",
+        "فلايغون"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+        "altAr": "ظل بوكيمون دراغونايت",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "التطور النهائي لـ«دراتيني» و«دراغونير» ويحمل الرقم 149 في الموسوعة الوطنية.",
+        "يشتهر بطبعه الطيب وسرعته الخارقة التي تتيح له الدوران حول الأرض في نحو 16 ساعة."
+      ],
+      "source": "PokéAPI Official Artwork (#149)"
+    },
+    {
+      "uid": 653,
+      "slug": "pokemon-umbreon-sil",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو هذا البوكيمون من النوع الظلامي وأحد تطورات «إيفي» الظاهر بظلّه في الصورة؟",
+      "answerAr": "أمبريون",
+      "acceptedAnswers": [
+        "أمبريون",
+        "أومبريون",
+        "Umbreon"
+      ],
+      "choicesAr": [
+        "إيسبيون",
+        "جولتيون",
+        "أمبريون",
+        "سيلفيون"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+        "altAr": "ظل بوكيمون أمبريون",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "ظهر لأول مرة في الجيل الثاني (إقليم جوتو) ويتطور من إيفي بصداقة عالية خلال الليل.",
+        "تتوهج الحلقات الصفراء على جسده الأسود تحت ضوء القمر."
+      ],
+      "source": "PokéAPI Official Artwork (#197)"
+    },
+    {
+      "uid": 654,
+      "slug": "pokemon-rayquaza-sil",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو التنين الأسطوري الأخضر الذي يحكم طبقة الأوزون في إقليم هوين والظاهر بظلّه؟",
+      "answerAr": "رايكوازا",
+      "acceptedAnswers": [
+        "رايكوازا",
+        "ريكوازا",
+        "Rayquaza"
+      ],
+      "choicesAr": [
+        "غيارادوس",
+        "زيروم",
+        "غيراتينا",
+        "رايكوازا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png",
+        "altAr": "ظل بوكيمون رايكوازا",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون نجم غلاف لعبة «بوكيمون إيميرالد» ويجمع بين النوعين التنيني والطائر.",
+        "يتدخل لتهدئة الصراع الكارثي بين العملاقين الأسطوريين غراودون وكايوغر."
+      ],
+      "source": "PokéAPI Official Artwork (#384)"
+    },
+    {
+      "uid": 655,
+      "slug": "pokemon-greninja-sil",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على بوكيمون النينجا المائي الظلامي الشهير من إقليم كالوس عبر ظله فقط:",
+      "answerAr": "غرينينجا",
+      "acceptedAnswers": [
+        "غرينينجا",
+        "جرينينجا",
+        "Greninja"
+      ],
+      "choicesAr": [
+        "غرينينجا",
+        "سينديريس",
+        "ديسبدواي",
+        "أكسيليغور"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+        "altAr": "ظل بوكيمون غرينينجا",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "التطور النهائي لـ«فروكي» ويصنع نجوم النينجا الحادة من الماء المضغوط.",
+        "اشتهر في أنمي كالوس بقدرته الفريدة على الاندماج الشعوري وتغيير هيئته أثناء القتال مع آش كيتشام."
+      ],
+      "source": "PokéAPI Official Artwork (#658)"
+    },
+    {
+      "uid": 656,
+      "slug": "pokemon-arceus-alpha",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم البوكيمون الخرافي في أساطير إقليم سينو المعروف بـ«بوكيمون ألفا» والذي تتغير نوعيته عبر ألواح خاصة؟",
+      "answerAr": "أركيوس",
+      "acceptedAnswers": [
+        "أركيوس",
+        "أرسيوس",
+        "Arceus"
+      ],
+      "choicesAr": [
+        "ديالغا",
+        "أركيوس",
+        "بالكيا",
+        "داركراي"
+      ],
+      "hintsAr": [
+        "يحمل الرقم 493 في الموسوعة الوطنية وظهرت لعبة مغامرات كاملة باسم «أساطير بوكيمون» مخصصة له عام 2022.",
+        "تحيط بوسطه عجلة ذهبية ويستطيع تغيير نوعه إلى أي من أنواع البوكيمون الثمانية عشر."
+      ],
+      "source": "PokéAPI / Pokémon Legends: Arceus (#493)"
+    },
+    {
+      "uid": 657,
+      "slug": "pokemon-hoenn-region",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم إقليم الجيل الثالث في عالم بوكيمون الذي شهد صراع الثلاثي الأسطوري غراودون وكايوغر ورايكوازا؟",
+      "answerAr": "هوين",
+      "acceptedAnswers": [
+        "هوين",
+        "إقليم هوين",
+        "Hoenn"
+      ],
+      "choicesAr": [
+        "جوتو",
+        "يونوفا",
+        "هوين",
+        "غالار"
+      ],
+      "hintsAr": [
+        "موطن بوكيمونات البداية «تريكو» و«تورتشيك» و«مادكيب» وإقليم لعبتي روبي وسافاير.",
+        "يتميز بكثرة جزره ومساراته البحرية ووجود فريقي ماغما وأكوا."
+      ],
+      "source": "Pokémon Ruby, Sapphire & Emerald"
+    },
+    {
+      "uid": 658,
+      "slug": "pokemon-ground-immune-electric",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما النوع الوحيد بين أنواع البوكيمون الذي يتمتع بمناعة كاملة (صفر ضرر) ضد هجمات النوع الكهربائي في المعارك القياسية؟",
+      "answerAr": "الأرضي",
+      "acceptedAnswers": [
+        "الأرضي",
+        "أرضي",
+        "النوع الأرضي",
+        "Ground"
+      ],
+      "choicesAr": [
+        "الصخري",
+        "الفولاذي",
+        "التنيني",
+        "الأرضي"
+      ],
+      "hintsAr": [
+        "كثير من اللاعبين يخلطون بينه وبين النوع الصخري، لكن الصخري يتلقى ضرراً عادياً من الكهرباء.",
+        "تمتلكه بوكيمونات مثل «ساندشرو» و«غراودون» و«غارشومب»، وتشتهر به حركة الزلزال."
+      ],
+      "source": "Pokémon Type Chart Official Rules"
+    },
+    {
+      "uid": 659,
+      "slug": "pokemon-alola-ash-first-league",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في أنمي بوكيمون، في أي إقليم تُوِّج آش كيتشام عام 2019 بأول لقب رسمي له في دوري بوكيمون لإقليم رئيسي؟",
+      "answerAr": "ألولا",
+      "acceptedAnswers": [
+        "ألولا",
+        "إقليم ألولا",
+        "Alola"
+      ],
+      "choicesAr": [
+        "ألولا",
+        "كالوس",
+        "سينو",
+        "جوتو"
+      ],
+      "hintsAr": [
+        "أرخبيل استوائي مستوحى من جزر هاواي ويدرس فيه آش بمدرسة البوكيمون.",
+        "حقق فيه اللقب بعد فوزه في نهائي مؤتمر مانالو على منافسه غلاديون."
+      ],
+      "source": "Pokémon the Series: Sun & Moon (Ep. 139)"
+    },
+    {
+      "uid": 660,
+      "slug": "pokemon-giratina-distortion",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم البوكيمون الأسطوري الشبحي التنيني الذي يحكم «عالم التشويه» في أساطير إقليم سينو إلى جانب ديالغا وبالكيا؟",
+      "answerAr": "غيراتينا",
+      "acceptedAnswers": [
+        "غيراتينا",
+        "جيراتينا",
+        "Giratina"
+      ],
+      "choicesAr": [
+        "داركراي",
+        "غيراتينا",
+        "زيغارد",
+        "إيتيرناتوس"
+      ],
+      "hintsAr": [
+        "هو نجم غلاف لعبة «بوكيمون بلاتينوم» ويمتلك هيئتين هما الهيئة المعدّلة والهيئة الأصلية.",
+        "يمثّل المادة المضادة في ثلاثي سينو الأسطوري بينما يمثّل ديالغا الزمن وبالكيا المكان."
+      ],
+      "source": "PokéAPI / Pokémon Platinum (#487)"
+    }
+  ]
+}

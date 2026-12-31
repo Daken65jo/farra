@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "fortnite",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "فورتنايت",
+    "descriptionAr": "المواسم والمناطق الشهيرة والأسلحة وآليات البناء والأحداث",
+    "icon": "Rocket",
+    "accentColor": "#3B82F6"
+  },
+  "questions": [
+    {
+      "uid": 691,
+      "slug": "fortnite-lobby-players-count",
+      "difficulty": 200,
+      "mode": "closest_wins",
+      "promptAr": "كم يبلغ العدد القياسي للاعبين الذين ينطلقون معاً في مباراة «باتل رويال» (Battle Royale) عادية في فورتنايت؟",
+      "answerAr": "100",
+      "acceptedAnswers": [
+        "100",
+        "١٠٠",
+        "100 لاعب",
+        "مئة",
+        "مائة"
+      ],
+      "choicesAr": [
+        "60",
+        "80",
+        "100",
+        "150"
+      ],
+      "numericAnswer": 100,
+      "numericUnitAr": "لاعب",
+      "hintsAr": [
+        "هو الرقم الكلاسيكي لمعظم ألعاب الباتل رويال ويساوي عدد السنتيمترات في المتر الواحد.",
+        "يبدأ الجميع على جزيرة الانتظار ثم يقفزون نحو الجزيرة الرئيسية حتى يبقى فائز واحد."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 692,
+      "slug": "fortnite-battle-bus",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم المركبة الزرقاء الطائرة المعلّقة بمنطاد التي يقفز منها اللاعبون إلى الجزيرة في بداية كل مباراة بفورتنايت؟",
+      "answerAr": "حافلة المعركة (Battle Bus)",
+      "acceptedAnswers": [
+        "حافلة المعركة (Battle Bus)",
+        "حافلة المعركة",
+        "باص المعركة",
+        "الباتل باس",
+        "Battle Bus"
+      ],
+      "choicesAr": [
+        "طائرة الشحن (Cargo Plane)",
+        "السفينة السماوية (Sky Ship)",
+        "القطار الطائر (Air Train)",
+        "حافلة المعركة (Battle Bus)"
+      ],
+      "hintsAr": [
+        "تعبر الجزيرة في مسار مستقيم مختلف في كل مباراة قبل أن ينطلق اللاعبون بمظلاتهم.",
+        "يمكن للاعبين توجيه الشكر لسائقها بضغطة زر قبل القفز منها."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 693,
+      "slug": "fortnite-vbucks-currency",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم العملة الافتراضية الرسمية داخل لعبة فورتنايت المستخدمة لشراء الأزياء وتذكرة المعركة (Battle Pass)؟",
+      "answerAr": "في-باكس (V-Bucks)",
+      "acceptedAnswers": [
+        "في-باكس (V-Bucks)",
+        "في باكس",
+        "فيباكس",
+        "V-Bucks",
+        "VBucks"
+      ],
+      "choicesAr": [
+        "في-باكس (V-Bucks)",
+        "روبوكس (Robux)",
+        "فورت كوينز (FortCoins)",
+        "سي-بي (CP)"
+      ],
+      "hintsAr": [
+        "يرمز الحرف الأول في اسمها إلى «فينديرتيك» (Vindertech) من قصة اللعبة الأصلية.",
+        "تُكسب كميات منها مجاناً عند التقدم في مستويات تذكرة المعركة كل موسم."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 694,
+      "slug": "fortnite-storm-shrinking-circle",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الظاهرة البنفسجية المتقلصة التي تُجبر اللاعبين في فورتنايت على التجمع في منطقة آمنة أصغر فأصغر وتُلحق الضرر بمن يبقى خارجها؟",
+      "answerAr": "العاصفة (The Storm)",
+      "acceptedAnswers": [
+        "العاصفة (The Storm)",
+        "العاصفة",
+        "ستورم",
+        "الزون",
+        "The Storm",
+        "Storm"
+      ],
+      "choicesAr": [
+        "الضباب السام (Toxic Fog)",
+        "العاصفة (The Storm)",
+        "الجدار الليزري (Laser Wall)",
+        "الإعصار الأحمر (Red Cyclone)"
+      ],
+      "hintsAr": [
+        "يزداد مقدار الضرر الذي تُلحقه باللاعب في كل مرحلة متقدمة من المباراة.",
+        "تظهر على الخريطة المصغّرة بلون بنفسجي يحيط بالدائرة البيضاء الآمنة."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 695,
+      "slug": "fortnite-building-materials-count",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "كم عدد أنواع مواد البناء الأساسية (الخشب، الطوب، المعدن) التي يجمعها اللاعب لبناء الجدران والمنحدرات في فورتنايت؟",
+      "answerAr": "3 مواد",
+      "acceptedAnswers": [
+        "3 مواد",
+        "3",
+        "٣",
+        "ثلاث مواد",
+        "ثلاثة"
+      ],
+      "choicesAr": [
+        "مادتان",
+        "4 مواد",
+        "3 مواد",
+        "5 مواد"
+      ],
+      "hintsAr": [
+        "تُجمع من تكسير الأشجار والصخور والسيارات المنتشرة في أرجاء الجزيرة.",
+        "لكل منها سرعة بناء مختلفة وقدرة تحمّل مميزة ضد طلقات الخصوم."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 696,
+      "slug": "fortnite-victory-royale-phrase",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما العبارة الإنجليزية الشهيرة التي تتصدر الشاشة عند تحقيق المركز الأول والفوز بمباراة فورتنايت باتل رويال؟",
+      "answerAr": "Victory Royale",
+      "acceptedAnswers": [
+        "Victory Royale",
+        "فيكتوري رويال",
+        "فكتوري رويال"
+      ],
+      "choicesAr": [
+        "Chicken Dinner",
+        "Champion Squad",
+        "First Place",
+        "Victory Royale"
+      ],
+      "hintsAr": [
+        "تتكوّن من كلمتين وتظهر داخل شريط أزرق وذهبي لامع فور إقصاء آخر منافس.",
+        "يحصل الفائز معها في المواسم الحديثة على «تاج الفوز» الذهبي للمباراة التالية."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 697,
+      "slug": "fortnite-starting-harvest-tool",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما الأداة الأساسية التي يحملها كل لاعب منذ بداية المباراة في فورتنايت لتكسير الأشجار والمباني وجمع الموارد؟",
+      "answerAr": "الفأس (Pickaxe)",
+      "acceptedAnswers": [
+        "الفأس (Pickaxe)",
+        "الفأس",
+        "بيك أكس",
+        "بيكاكس",
+        "Pickaxe"
+      ],
+      "choicesAr": [
+        "الفأس (Pickaxe)",
+        "المنشار (Chainsaw)",
+        "المجرفة (Shovel)",
+        "المطرقة (Hammer)"
+      ],
+      "hintsAr": [
+        "تشغل الخانة الأولى دائماً في شريط المعدات ولا تستهلك أي ذخيرة.",
+        "تصيب نقاط الضعف الدائرية الزرقاء على الجدران لتسريع جمع الموارد بمقدار الضعف."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 698,
+      "slug": "fortnite-mini-shield-cap",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "عند استخدام «جرعات الدرع الصغيرة» (Small Shield Potions) في فورتنايت، ما الحد الأقصى لنقاط الدرع الذي يمكن الوصول إليه بواسطتها وحدها؟",
+      "answerAr": "50 درعاً",
+      "acceptedAnswers": [
+        "50 درعاً",
+        "50",
+        "٥٠",
+        "خمسون",
+        "50 درع"
+      ],
+      "choicesAr": [
+        "25 درعاً",
+        "50 درعاً",
+        "75 درعاً",
+        "100 درع"
+      ],
+      "hintsAr": [
+        "تمنح الجرعة الواحدة 25 نقطة فقط، لذلك يشرب اللاعبون اثنتين منها قبل استخدام الجرعة الكبيرة.",
+        "يمثّل هذا الرقم نصف شريط الدرع الكامل للاعب."
+      ],
+      "source": "Epic Games / Fortnite Mechanics"
+    },
+    {
+      "uid": 699,
+      "slug": "fortnite-tilted-towers-poi",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم المدينة الحضرية الشهيرة ذات الأبراج العالية في الفصل الأول من فورتنايت والتي كانت الوجهة الأكثر ازدحاماً عند الهبوط؟",
+      "answerAr": "تيلتد تاورز (Tilted Towers)",
+      "acceptedAnswers": [
+        "تيلتد تاورز (Tilted Towers)",
+        "تيلتد تاورز",
+        "تلتد تاورز",
+        "Tilted Towers"
+      ],
+      "choicesAr": [
+        "بليزنت بارك (Pleasant Park)",
+        "ريتيل رو (Retail Row)",
+        "تيلتد تاورز (Tilted Towers)",
+        "لوت ليك (Loot Lake)"
+      ],
+      "hintsAr": [
+        "أُضيفت في تحديث يناير 2018 واشتهرت ببرج الساعة ومبانيها المتعددة الطوابق.",
+        "تعرّض أحد مبانيها الوسطى للتدمير وإعادة البناء مراراً خلال مواسم الفصل الأول."
+      ],
+      "source": "Epic Games / Fortnite Chapter 1"
+    },
+    {
+      "uid": 700,
+      "slug": "fortnite-max-health-shield",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في الوضع القياسي (البناء) بفورتنايت، كم يبلغ المجموع الكامل لنقاط الصحة (100) مع نقاط الدرع الكاملة (100) للاعب الواحد؟",
+      "answerAr": "200 نقطة",
+      "acceptedAnswers": [
+        "200 نقطة",
+        "200",
+        "٢٠٠",
+        "مئتان",
+        "مائتان"
+      ],
+      "choicesAr": [
+        "150 نقطة",
+        "250 نقطة",
+        "300 نقطة",
+        "200 نقطة"
+      ],
+      "hintsAr": [
+        "يظهر الشريط الأخضر للصحة بحد أقصى 100، وفوقه الشريط الأزرق بالحد نفسه.",
+        "يزيد هذا المجموع بـ 50 نقطة إضافية فقط عند اللعب في طور «بلا بناء» (Zero Build)."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 701,
+      "slug": "fortnite-rarities-legendary-color",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في نظام ندرة الأسلحة الكلاسيكي بفورتنايت، أي لون يمثّل فئة الأسلحة «الأسطورية» (Legendary) التي تعلو مباشرة الفئة الملحمية البنفسجية (Epic)؟",
+      "answerAr": "البرتقالي",
+      "acceptedAnswers": [
+        "البرتقالي",
+        "برتقالي",
+        "الذهبي",
+        "Orange",
+        "Gold"
+      ],
+      "choicesAr": [
+        "البرتقالي",
+        "الأزرق",
+        "الأخضر",
+        "الرمادي"
+      ],
+      "hintsAr": [
+        "يتدرج نظام الندرة الأساسي من الرمادي ثم الأخضر ثم الأزرق ثم البنفسجي وصولاً إلى هذا اللون.",
+        "تشتهر بندقية SCAR الهجومية بهذا اللون وتُعد من أكثر الأسلحة المحبوبة في تاريخ اللعبة."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 702,
+      "slug": "fortnite-zero-build-overshield",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في طور «بلا بناء» (Zero Build) الذي أُضيف رسمياً عام 2022، كم تبلغ قيمة «الدرع الإضافي المتجدد» (Overshield) الذي يحصل عليه اللاعب لتعويض غياب البناء؟",
+      "answerAr": "50 نقطة",
+      "acceptedAnswers": [
+        "50 نقطة",
+        "50",
+        "٥٠",
+        "خمسون نقطة",
+        "خمسون"
+      ],
+      "choicesAr": [
+        "25 نقطة",
+        "50 نقطة",
+        "75 نقطة",
+        "100 نقطة"
+      ],
+      "hintsAr": [
+        "يمتص هذا الدرع الإضافي الضرر أولاً قبل الدرع الأزرق، ويعيد شحن نفسه تلقائياً بعد لحظات دون تلقي ضرر.",
+        "يعادل تماماً الحد الأقصى للدرع الذي تمنحه جرعتا الدرع الصغيرتان معاً."
+      ],
+      "source": "Epic Games / Fortnite Zero Build"
+    },
+    {
+      "uid": 703,
+      "slug": "fortnite-reboot-van-revive",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم المركبة الزرقاء المنتشرة في المدن والمواقع بفورتنايت والتي تتيح إعادة زملائك المستبعدين للمباراة بعد التقاط بطاقتهم؟",
+      "answerAr": "شاحنة الإحياء (Reboot Van)",
+      "acceptedAnswers": [
+        "شاحنة الإحياء (Reboot Van)",
+        "شاحنة الإحياء",
+        "ريبوت فان",
+        "فان الإحياء",
+        "Reboot Van"
+      ],
+      "choicesAr": [
+        "محطة الإسعاف (Med Station)",
+        "بوابة العودة (Return Portal)",
+        "شاحنة الإحياء (Reboot Van)",
+        "حافلة الإنقاذ (Rescue Bus)"
+      ],
+      "hintsAr": [
+        "تُصدر ضوءاً ساطعاً وصوتاً مسموعاً للخصوم القريبين عند تفعيلها لمدة عشر ثوانٍ.",
+        "أُضيفت لأول مرة في الفصل الأول الموسم الثامن لتمنح الفرق فرصة ثانية للعودة."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 704,
+      "slug": "fortnite-chug-jug-effect",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم العنصر العلاجي الأسطوري الكلاسيكي في فورتنايت الذي يستغرق 15 ثانية لاستخدامه ويعيد الصحة والدرع معاً إلى 100% بالكامل؟",
+      "answerAr": "تشاغ جاغ (Chug Jug)",
+      "acceptedAnswers": [
+        "تشاغ جاغ (Chug Jug)",
+        "تشاغ جاغ",
+        "شق جق",
+        "Chug Jug"
+      ],
+      "choicesAr": [
+        "عصير السلايرب (Slurp Juice)",
+        "حقيبة الإسعاف (Medkit)",
+        "الضمادات (Bandages)",
+        "تشاغ جاغ (Chug Jug)"
+      ],
+      "hintsAr": [
+        "يظهر على هيئة برميل معدني صغير مملوء بسائل أزرق متوهج.",
+        "يتطلب وقوف اللاعب ثابتاً طوال مدة الاستخدام دون مقاطعة، وإلا أُلغي مفعوله."
+      ],
+      "source": "Epic Games / Fortnite Chapter 1"
+    },
+    {
+      "uid": 705,
+      "slug": "fortnite-save-the-world-original",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "قبل إطلاق طور «باتل رويال» المجاني في سبتمبر 2017، ما اسم الطور التعاوني الأصلي ضد الوحوش (PvE) الذي صدرت به فورتنايت في يوليو 2017؟",
+      "answerAr": "إنقاذ العالم (Save the World)",
+      "acceptedAnswers": [
+        "إنقاذ العالم (Save the World)",
+        "إنقاذ العالم",
+        "سيف ذا وورلد",
+        "Save the World"
+      ],
+      "choicesAr": [
+        "إنقاذ العالم (Save the World)",
+        "الدفاع عن الحصن (Defend the Fort)",
+        "البقاء الأخير (Last Stand)",
+        "هجوم العاصفة (Storm Assault)"
+      ],
+      "hintsAr": [
+        "يتعاون فيه حتى 4 لاعبين لبناء التحصينات والفخاخ ومواجهة موجات مخلوقات «الهاسكس» (Husks).",
+        "منه استُعيرت آليات البناء والأدوات واللاما التي انتقلت لاحقاً لطور الباتل رويال."
+      ],
+      "source": "Epic Games / Fortnite History"
+    },
+    {
+      "uid": 706,
+      "slug": "fortnite-pleasant-park-poi",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الحي السكني الكلاسيكي الشهير في فورتنايت الذي يتميز بمنازله المرتبة حول ملعب كرة قدم وحديقة خضراء في المنتصف؟",
+      "answerAr": "بليزنت بارك (Pleasant Park)",
+      "acceptedAnswers": [
+        "بليزنت بارك (Pleasant Park)",
+        "بليزنت بارك",
+        "بليزانت بارك",
+        "Pleasant Park"
+      ],
+      "choicesAr": [
+        "سالتي سبرينغز (Salty Springs)",
+        "بليزنت بارك (Pleasant Park)",
+        "فاتال فيلدز (Fatal Fields)",
+        "غريسي غروف (Greasy Grove)"
+      ],
+      "hintsAr": [
+        "يُعد من المواقع القليلة التي صمدت طوال الفصل الأول وعادت في الفصل الثاني وموسم Fortnite OG.",
+        "تتوسطه ساحة خضراء محاطة بشوارع منظمة ومنازل ذات قبو ومرائب سيارات."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 707,
+      "slug": "fortnite-supply-llama-loot",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما الحيوان الملوّن الشهير المصمم على هيئة «بنياتا» والذي يظهر عشوائياً في خريطة فورتنايت ويحوي ذخائر وموارد علاجية وفيرة؟",
+      "answerAr": "اللاما (Supply Llama)",
+      "acceptedAnswers": [
+        "اللاما (Supply Llama)",
+        "اللاما",
+        "لاما",
+        "لوت لاما",
+        "Supply Llama",
+        "Loot Llama",
+        "Llama"
+      ],
+      "choicesAr": [
+        "الدب (Supply Bear)",
+        "الجمل (Supply Camel)",
+        "اللاما (Supply Llama)",
+        "الحصان (Supply Horse)"
+      ],
+      "hintsAr": [
+        "يتميز بلونه البنفسجي والأزرق اللامع وأصبح أحد أبرز الرموز التسويقية للعبة.",
+        "في بعض الفصول اللاحقة أصبح يهرب ويركض بعيداً عن اللاعب عند الاقتراب منه."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 708,
+      "slug": "fortnite-building-metal-strongest",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "أي مادة من مواد البناء الثلاث في فورتنايت تمتلك أعلى قدرة تحمّل (500 نقطة صحة للجدار) بعد اكتمال بنائها رغم أنها الأبطأ في الوصول لقوتها الكاملة؟",
+      "answerAr": "المعدن (Metal)",
+      "acceptedAnswers": [
+        "المعدن (Metal)",
+        "المعدن",
+        "معدن",
+        "الحديد",
+        "Metal"
+      ],
+      "choicesAr": [
+        "الخشب (Wood)",
+        "الطوب (Brick)",
+        "الخرسانة (Concrete)",
+        "المعدن (Metal)"
+      ],
+      "hintsAr": [
+        "يُجمع بشكل أساسي من تكسير السيارات والحاويات والأسوار الصناعية.",
+        "يعتمد عليه المحترفون بكثرة في الدوائر الأخيرة لبناء صناديق دفاعية متينة."
+      ],
+      "source": "Epic Games / Fortnite Building Mechanics"
+    },
+    {
+      "uid": 709,
+      "slug": "fortnite-battle-royale-release-year",
+      "difficulty": 400,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام أطلقت شركة «إيبك غيمز» طور «فورتنايت باتل رويال» (Fortnite Battle Royale) المجاني لأول مرة؟",
+      "answerAr": "2017",
+      "acceptedAnswers": [
+        "2017",
+        "٢٠١٧",
+        "عام 2017"
+      ],
+      "choicesAr": [
+        "2017",
+        "2015",
+        "2016",
+        "2018"
+      ],
+      "numericAnswer": 2017,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "صدر الطور المجاني في شهر سبتمبر، بعد شهرين فقط من الإطلاق المبكر لطور «إنقاذ العالم».",
+        "تزامن العام نفسه مع إطلاق جهاز نينتندو سويتش وانتشار ألعاب الباتل رويال عالمياً."
+      ],
+      "source": "Epic Games / Fortnite Release History"
+    },
+    {
+      "uid": 710,
+      "slug": "fortnite-squads-team-size",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "كم يبلغ الحد الأقصى لعدد اللاعبين في الفريق الواحد ضمن طور «الفرق» (Squads) القياسي في فورتنايت؟",
+      "answerAr": "4 لاعبين",
+      "acceptedAnswers": [
+        "4 لاعبين",
+        "4",
+        "٤",
+        "أربعة لاعبين",
+        "أربعة"
+      ],
+      "choicesAr": [
+        "لاعبان",
+        "4 لاعبين",
+        "3 لاعبين",
+        "6 لاعبين"
+      ],
+      "hintsAr": [
+        "يأتي بعد أطوار الفردي (Solo) والثنائي (Duos) والثلاثي (Trios).",
+        "يمكن للفريق الكامل أن يشكل 25 فريقاً بالضبط في مباراة من 100 لاعب."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 711,
+      "slug": "fortnite-black-hole-event",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "في أكتوبر 2019، ما الحدث الحي الشهير الذي ابتلع جزيرة الفصل الأول من فورتنايت وأوقف اللعبة تماماً لنحو يومين قبل إطلاق الفصل الثاني؟",
+      "answerAr": "الثقب الأسود (The Black Hole)",
+      "acceptedAnswers": [
+        "الثقب الأسود (The Black Hole)",
+        "الثقب الأسود",
+        "بلاك هول",
+        "The Black Hole",
+        "Black Hole",
+        "The End"
+      ],
+      "choicesAr": [
+        "انفجار البركان (The Volcano)",
+        "سقوط النيزك (The Meteor)",
+        "الثقب الأسود (The Black Hole)",
+        "عاصفة الجليد (The Ice Storm)"
+      ],
+      "hintsAr": [
+        "شاهد الملايين شاشة مظلمة يتوسطها دوامة زرقاء صامتة على البث المباشر لساعات طويلة.",
+        "أُعيدت اللعبة للعمل بعدها مباشرة بخريطة جديدة بالكامل حملت اسم الفصل الثاني (Chapter 2)."
+      ],
+      "source": "Epic Games / Fortnite Chapter 1 Finale"
+    },
+    {
+      "uid": 712,
+      "slug": "fortnite-kevin-the-cube",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما الاسم الذي أطلقه مجتمع لاعبي فورتنايت واعتمدته «إيبك غيمز» لاحقاً على المكعب البنفسجي الغامض الذي ظهر في الموسم الخامس وتدحرج عبر الجزيرة؟",
+      "answerAr": "كيفن (Kevin)",
+      "acceptedAnswers": [
+        "كيفن (Kevin)",
+        "كيفن",
+        "كيفين",
+        "المكعب كيفن",
+        "Kevin",
+        "Kevin the Cube"
+      ],
+      "choicesAr": [
+        "مايداس (Midas)",
+        "جونزي (Jonesy)",
+        "بيلي (Peely)",
+        "كيفن (Kevin)"
+      ],
+      "hintsAr": [
+        "انبثق من صدع في السماء فوق الصحراء، وكان يطبع رموزاً غامضة على الأرض أينما توقف.",
+        "انتهى به المطاف في بحيرة «لوت ليك» (Loot Lake) فحوّلها إلى سطح مرتدّ يقفز فوقه اللاعبون."
+      ],
+      "source": "Epic Games / Fortnite Lore"
+    },
+    {
+      "uid": 713,
+      "slug": "fortnite-uefn-meaning",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما الاسم الكامل لأداة التصميم المتقدمة «UEFN» التي أطلقتها إيبك غيمز عام 2023 لتمكين المطورين من بناء جزر وألعاب كاملة داخل فورتنايت؟",
+      "answerAr": "Unreal Editor for Fortnite",
+      "acceptedAnswers": [
+        "Unreal Editor for Fortnite",
+        "محرر أنريل لفورتنايت"
+      ],
+      "choicesAr": [
+        "Unreal Editor for Fortnite",
+        "Ultimate Engine for Fortnite",
+        "Universal Esports for Fortnite",
+        "Unified Environment for Fortnite"
+      ],
+      "hintsAr": [
+        "تستخدم لغة البرمجة الجديدة «Verse» وتربط محرك إيبك الشهير مباشرة بطور الإبداع (Creative).",
+        "تبدأ الكلمة الأولى باسم محرك الألعاب الأشهر لدى الشركة وتليها كلمة تعني «محرّر»."
+      ],
+      "source": "Epic Games / UEFN Official Documentation"
+    },
+    {
+      "uid": 714,
+      "slug": "fortnite-world-cup-bugha",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو اللاعب الأمريكي الشاب الذي تُوّج بلقب البطولة الفردية في «كأس العالم لفورتنايت» (Fortnite World Cup) عام 2019 وفاز بجائزة 3 ملايين دولار؟",
+      "answerAr": "بوغا (Bugha)",
+      "acceptedAnswers": [
+        "بوغا (Bugha)",
+        "بوغا",
+        "كايل غيرسدورف",
+        "Bugha",
+        "Kyle Giersdorf"
+      ],
+      "choicesAr": [
+        "نينجا (Ninja)",
+        "بوغا (Bugha)",
+        "تيفو (Tfue)",
+        "مونغرال (Mongraal)"
+      ],
+      "hintsAr": [
+        "كان يبلغ من العمر 16 عاماً فقط عند فوزه في ملعب «آرثر آش» بمدينة نيويورك.",
+        "أصدرت له إيبك غيمز لاحقاً زياً رسمياً خاصاً به داخل اللعبة يحمل كأس البطولة."
+      ],
+      "source": "Epic Games / Fortnite World Cup 2019"
+    },
+    {
+      "uid": 715,
+      "slug": "fortnite-jonesy-mascot",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الشخصية الافتراضية الأشهر في قصة فورتنايت والذي عمل سابقاً عميلاً لمنظمة «IO» وظهرت منه عشرات النسخ والأزياء عبر الفصول؟",
+      "answerAr": "جونزي (Jonesy)",
+      "acceptedAnswers": [
+        "جونزي (Jonesy)",
+        "جونزي",
+        "العميل جونز",
+        "Jonesy",
+        "Agent Jones"
+      ],
+      "choicesAr": [
+        "راميريز (Ramirez)",
+        "فاوندشن (The Foundation)",
+        "جونزي (Jonesy)",
+        "دريفت (Drift)"
+      ],
+      "hintsAr": [
+        "جندي أشقر الشعر كان من أوائل الوجوه الافتراضية (Default Skins) منذ عام 2017.",
+        "أدى دوراً رئيسياً في محاولة تثبيت «نقطة الصفر» (Zero Point) خلال الفصل الثاني."
+      ],
+      "source": "Epic Games / Fortnite Lore"
+    },
+    {
+      "uid": 716,
+      "slug": "fortnite-midas-golden-touch",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في الفصل الثاني الموسم الثاني (الجواسيس)، ما اسم زعيم منظمة «Ghost» الذي يتميز بقدرة تحويل أي سلاح يمسكه إلى ذهب خالص؟",
+      "answerAr": "مايداس (Midas)",
+      "acceptedAnswers": [
+        "مايداس (Midas)",
+        "مايداس",
+        "ميداس",
+        "Midas"
+      ],
+      "choicesAr": [
+        "بروتوس (Brutus)",
+        "ميوسكلز (Meowscles)",
+        "سكاي (Skye)",
+        "مايداس (Midas)"
+      ],
+      "hintsAr": [
+        "يُستوحى اسمه وقدرته من الملك الأسطوري القديم صاحب «اللمسة الذهبية».",
+        "اتخذ من مبنى «الوكالة» (The Agency) وسط الخريطة مقراً له وكان يحمل رشاش Drum Gun أسطورياً."
+      ],
+      "source": "Epic Games / Fortnite Chapter 2 Season 2"
+    },
+    {
+      "uid": 717,
+      "slug": "fortnite-thank-bus-driver",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما الإجراء الطريف الشهير الذي أضافته إيبك غيمز استجابةً لطلب اللاعبين ويمكن تنفيذه بضغطة زر قبل القفز من حافلة المعركة؟",
+      "answerAr": "شكر سائق الحافلة",
+      "acceptedAnswers": [
+        "شكر سائق الحافلة",
+        "Thank the Bus Driver"
+      ],
+      "choicesAr": [
+        "شكر سائق الحافلة",
+        "قرع جرس الحافلة",
+        "تغيير مسار الحافلة",
+        "إطلاق الألعاب النارية داخل الحافلة"
+      ],
+      "hintsAr": [
+        "يظهر إشعار نصي باسم اللاعب في قائمة الإقصاءات أسفل يسار الشاشة فور تنفيذه.",
+        "أصبح يظهر أحياناً ضمن المهام اليومية البسيطة لكسب نقاط الخبرة (XP)."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 718,
+      "slug": "fortnite-og-nov-2023",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في نوفمبر 2023، ما اسم الموسم الاستثنائي الذي أعاد خريطة الفصل الأول الكلاسيكية وسجّل رقماً قياسياً تاريخياً تجاوز 44 مليون لاعب في يوم واحد؟",
+      "answerAr": "Fortnite OG",
+      "acceptedAnswers": [
+        "Fortnite OG",
+        "فورتنايت أو جي",
+        "أو جي",
+        "OG"
+      ],
+      "choicesAr": [
+        "Fortnite Classic",
+        "Fortnite OG",
+        "Fortnite Rewind",
+        "Fortnite Retro"
+      ],
+      "hintsAr": [
+        "استمر لمدة شهر واحد واستعرض أسلحة ومواقع المواسم الكلاسيكية من الخامس حتى العاشر أسبوعاً بعد أسبوع.",
+        "يرمز الحرفان في اسمه بالإنجليزية إلى «الأصلي» (Original)."
+      ],
+      "source": "Epic Games / Fortnite Official Announcement (Nov 2023)"
+    },
+    {
+      "uid": 719,
+      "slug": "fortnite-peely-banana",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم شخصية «الموزة» المرحة الشهيرة في فورتنايت التي ظهرت لأول مرة في تذكرة معركة الفصل الأول الموسم الثامن وأصبحت رمزاً محبوباً للعبة؟",
+      "answerAr": "بيلي (Peely)",
+      "acceptedAnswers": [
+        "بيلي (Peely)",
+        "بيلي",
+        "الموزة بيلي",
+        "Peely"
+      ],
+      "choicesAr": [
+        "فيشستيك (Fishstick)",
+        "ميوسكلز (Meowscles)",
+        "بيلي (Peely)",
+        "بوش رينجر (Bushranger)"
+      ],
+      "hintsAr": [
+        "يتغيّر لون قشرته تدريجياً خلال المباراة من الأخضر إلى الأصفر الناضج.",
+        "ظهرت له عشرات النسخ مثل العميل السري والموزة الآلية والموزة المتجمدة."
+      ],
+      "source": "Epic Games / Fortnite"
+    },
+    {
+      "uid": 720,
+      "slug": "fortnite-pump-shotgun-weapon",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم بندقية الصيد (Shotgun) الكلاسيكية الأيقونية في فورتنايت المعروفة بضررها الهائل عن قرب وبطء معدل إطلاقها بين كل طلقة وأخرى؟",
+      "answerAr": "بامب شوتغن (Pump Shotgun)",
+      "acceptedAnswers": [
+        "بامب شوتغن (Pump Shotgun)",
+        "بامب شوتغن",
+        "البامب",
+        "بامب",
+        "Pump Shotgun",
+        "Pump"
+      ],
+      "choicesAr": [
+        "تاكتيكال شوتغن (Tactical Shotgun)",
+        "كومبات شوتغن (Combat Shotgun)",
+        "تشارج شوتغن (Charge Shotgun)",
+        "بامب شوتغن (Pump Shotgun)"
+      ],
+      "hintsAr": [
+        "اشتُهرت في بدايات اللعبة باستراتيجية «الدبل» قبل أن توقف إيبك غيمز التبديل الفوري بين اثنتين منها.",
+        "تُعد السلاح المفضّل في معارك البناء القريبة (Box Fights) لتوجيه طلقة واحدة حاسمة."
+      ],
+      "source": "Epic Games / Fortnite Weapons Archive"
+    }
+  ]
+}

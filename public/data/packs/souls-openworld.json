@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "souls-openworld",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "ألعاب السولز والعالم المفتوح",
+    "descriptionAr": "إلدن رينغ ودارك سولز وزيلدا وريد ديد وويتشر",
+    "icon": "Compass",
+    "accentColor": "#A855F7"
+  },
+  "questions": [
+    {
+      "uid": 781,
+      "slug": "souls-openworld-elden-ring-torrent",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في لعبة «إلدن رينغ» (Elden Ring)، ما اسم الجواد الطيفي الوفي الذي يستدعيه اللاعب بصفّارة للتنقل السريع والقفز المزدوج عبر العالم المفتوح؟",
+      "answerAr": "تورنت (Torrent)",
+      "acceptedAnswers": [
+        "تورنت (Torrent)",
+        "تورنت",
+        "Torrent"
+      ],
+      "choicesAr": [
+        "تورنت (Torrent)",
+        "روتش (Roach)",
+        "إيبونا (Epona)",
+        "أغرو (Agro)"
+      ],
+      "hintsAr": [
+        "تُهدي «ميلينا» خاتم استدعائه للاعب في بدايات المغامرة عند أول لقاء قرب البوابة.",
+        "يستطيع القفز لارتفاعات شاهقة عند استخدام تيارات الهواء الروحية (Spiritsprings)."
+      ],
+      "source": "FromSoftware / Elden Ring"
+    },
+    {
+      "uid": 782,
+      "slug": "souls-openworld-elden-ring-year",
+      "difficulty": 200,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام صدرت لعبة «إلدن رينغ» (Elden Ring) وحصدت فيه جائزة لعبة العام (Game of the Year)؟",
+      "answerAr": "2022",
+      "acceptedAnswers": [
+        "2022",
+        "٢٠٢٢",
+        "عام 2022"
+      ],
+      "choicesAr": [
+        "2020",
+        "2022",
+        "2021",
+        "2023"
+      ],
+      "numericAnswer": 2022,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "أُطلقت يوم 25 فبراير وتنافست على جائزة العام مع لعبة «God of War Ragnarök».",
+        "صدر لها بعد عامين توسعة ضخمة بعنوان «Shadow of the Erdtree» في يونيو 2024."
+      ],
+      "source": "FromSoftware / Bandai Namco"
+    },
+    {
+      "uid": 783,
+      "slug": "souls-openworld-dark-souls-bonfire",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في سلسلة «دارك سولز» (Dark Souls)، ما اسم نقطة الاستراحة والحفظ الأيقونية ذات السيف المغروس فيها، والتي يستعيد اللاعب عندها صحته وتُعيد إحياء الأعداء العاديين؟",
+      "answerAr": "مخيم النار (Bonfire)",
+      "acceptedAnswers": [
+        "مخيم النار (Bonfire)",
+        "مخيم النار",
+        "بونفاير",
+        "البونفاير",
+        "Bonfire"
+      ],
+      "choicesAr": [
+        "موقع النعمة (Site of Grace)",
+        "الفانوس (Lantern)",
+        "مخيم النار (Bonfire)",
+        "تمثال النحات (Sculptor Idol)"
+      ],
+      "hintsAr": [
+        "يُعد إشعالها بعد رحلة شاقة لحظة الارتياح الأشهر في ألعاب السولز، وتُستخدم للسفر السريع لاحقاً.",
+        "تلتف حول السيف اللولبي المغروس في منتصفها ألسنة لهب دافئة."
+      ],
+      "source": "FromSoftware / Dark Souls"
+    },
+    {
+      "uid": 784,
+      "slug": "souls-openworld-zelda-master-sword",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في سلسلة «أسطورة زيلدا» (The Legend of Zelda)، ما اسم السلاح الأسطوري الذي يختار البطل «لينك» ويُعرف بلقب سيف طرد الشر؟",
+      "answerAr": "سيف الماستر (Master Sword)",
+      "acceptedAnswers": [
+        "سيف الماستر (Master Sword)",
+        "سيف الماستر",
+        "ماستر سورد",
+        "السيف الأعظم",
+        "Master Sword"
+      ],
+      "choicesAr": [
+        "سيف الترايفورس (Triforce Blade)",
+        "سيف هايرول (Hyrule Sword)",
+        "سيف الشيكاه (Sheikah Blade)",
+        "سيف الماستر (Master Sword)"
+      ],
+      "hintsAr": [
+        "يتميز بمقبض أزرق مائل للبنفسجي ورموز ذهبية، ويُنتزع من قاعدته الحجرية في غابة الكوروك.",
+        "في Breath of the Wild يتطلب انتزاعه امتلاك 13 قلباً كاملاً على الأقل."
+      ],
+      "source": "Nintendo / The Legend of Zelda"
+    },
+    {
+      "uid": 785,
+      "slug": "souls-openworld-rdr2-arthur-morgan",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من هو بطل لعبة العالم المفتوح الشهيرة «ريد ديد ريدمبشن 2» (Red Dead Redemption 2) وعضو عصابة «فان دير ليند»؟",
+      "answerAr": "آرثر مورغان",
+      "acceptedAnswers": [
+        "آرثر مورغان",
+        "أرثر مورغان",
+        "آرثر مورجان",
+        "ارثر مورقن",
+        "Arthur Morgan"
+      ],
+      "choicesAr": [
+        "آرثر مورغان",
+        "جون مارستون",
+        "داتش فان دير ليند",
+        "مايكا بيل"
+      ],
+      "hintsAr": [
+        "يحمل دفتر يوميات يرسم فيه الحيوانات والمناظر الطبيعية التي يكتشفها خلال رحلاته.",
+        "أدّى صوته وحركته الممثل روجر كلارك وفاز بجائزة أفضل أداء في حفل The Game Awards 2018."
+      ],
+      "source": "Rockstar Games / Red Dead Redemption 2"
+    },
+    {
+      "uid": 786,
+      "slug": "souls-openworld-rdr2-rockstar",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الشركة المطوّرة للعبة العالم المفتوح الشهيرة «ريد ديد ريدمبشن 2» الصادرة عام 2018؟",
+      "answerAr": "روكستار غيمز (Rockstar Games)",
+      "acceptedAnswers": [
+        "روكستار غيمز (Rockstar Games)",
+        "روكستار غيمز",
+        "روكستار",
+        "Rockstar Games",
+        "Rockstar"
+      ],
+      "choicesAr": [
+        "سي دي بروجكت ريد (CD Projekt Red)",
+        "روكستار غيمز (Rockstar Games)",
+        "بيثيسدا (Bethesda)",
+        "يوبيسوفت (Ubisoft)"
+      ],
+      "hintsAr": [
+        "تُعد من أشهر شركات ألعاب العالم المفتوح ويحمل شعارها حرف R مع نجمة بارزة.",
+        "استغرقت نحو ثماني سنوات في تطوير الجزء الثاني من ريد ديد بمشاركة استوديوهاتها حول العالم."
+      ],
+      "source": "Rockstar Games"
+    },
+    {
+      "uid": 787,
+      "slug": "souls-openworld-witcher3-geralt",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم البطل الرئيسي في لعبة «ذا ويتشر 3: وايلد هانت» (The Witcher 3) المعروف بلقب «الذئب الأبيض» وصائد الوحوش المحترف؟",
+      "answerAr": "غيرالت من ريفيا",
+      "acceptedAnswers": [
+        "غيرالت من ريفيا",
+        "جيرالت من ريفيا",
+        "غيرالت",
+        "جيرالت",
+        "Geralt of Rivia",
+        "Geralt"
+      ],
+      "choicesAr": [
+        "فيسمير",
+        "إيسكيل",
+        "غيرالت من ريفيا",
+        "لامبرت"
+      ],
+      "hintsAr": [
+        "ينتمي إلى «مدرسة الذئب» ويجوب القارة باحثاً عن ابنته بالتبنّي «سيري».",
+        "يتميز بشعره الأبيض الطويل وقلادة رأس الذئب المعدنية التي تهتز عند اقتراب السحر أو الوحوش."
+      ],
+      "source": "CD Projekt Red / The Witcher 3"
+    },
+    {
+      "uid": 788,
+      "slug": "souls-openworld-witcher3-cdpr",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الاستوديو البولندي الذي طوّر ثلاثية ألعاب «ذا ويتشر» (The Witcher) بما فيها الجزء الثالث الفائز بجائزة لعبة العام 2015؟",
+      "answerAr": "سي دي بروجكت ريد (CD Projekt Red)",
+      "acceptedAnswers": [
+        "سي دي بروجكت ريد (CD Projekt Red)",
+        "سي دي بروجكت ريد",
+        "سي دي بروجكت",
+        "CD Projekt Red",
+        "CDPR"
+      ],
+      "choicesAr": [
+        "فروم سوفتوير (FromSoftware)",
+        "لاريان ستوديوز (Larian Studios)",
+        "غوريلا غيمز (Guerrilla Games)",
+        "سي دي بروجكت ريد (CD Projekt Red)"
+      ],
+      "hintsAr": [
+        "يقع مقره في العاصمة البولندية وارسو ويحمل شعاره طائراً أحمر اللون.",
+        "اقتبس عالم لعبته الشهيرة من روايات الكاتب البولندي أندريه سابكوسكي."
+      ],
+      "source": "CD Projekt Red"
+    },
+    {
+      "uid": 789,
+      "slug": "souls-openworld-elden-ring-tarnished",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "في لعبة «إلدن رينغ» (Elden Ring)، ما اللقب الذي يُطلق على المنفيين العائدين بتوجيه من «النعمة»، ومن بينهم شخصية اللاعب نفسه؟",
+      "answerAr": "المشوّهون (Tarnished)",
+      "acceptedAnswers": [
+        "المشوّهون (Tarnished)",
+        "المشوهون",
+        "تارنشد",
+        "Tarnished"
+      ],
+      "choicesAr": [
+        "المشوّهون (Tarnished)",
+        "الصيادون (Hunters)",
+        "الرماديون (Ashen One)",
+        "الحراس (Wardens)"
+      ],
+      "hintsAr": [
+        "يسعى اللاعب بصفته واحداً منهم إلى جمع الشظايا الكبرى وترميم «خاتم إلدن».",
+        "تُوجه إليهم الشخصيات في اللعبة دائماً بالنداء الشهير باللغة الإنجليزية عند كل حوار."
+      ],
+      "source": "FromSoftware / Elden Ring"
+    },
+    {
+      "uid": 790,
+      "slug": "souls-openworld-sekiro-wolf",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اللقب الحركي الذي يُعرف به محارب «الشينوبي» ذو الذراع الاصطناعية بطل لعبة «سيكيرو: الظلال تموت مرتين» (Sekiro: Shadows Die Twice)؟",
+      "answerAr": "الذئب (Wolf)",
+      "acceptedAnswers": [
+        "الذئب (Wolf)",
+        "الذئب",
+        "وولف",
+        "أوكامي",
+        "Wolf",
+        "Okami"
+      ],
+      "choicesAr": [
+        "النسر (Eagle)",
+        "الذئب (Wolf)",
+        "النمر (Tiger)",
+        "البومة (Owl)"
+      ],
+      "hintsAr": [
+        "يُقسم على حماية سيده الصغير «كورو» في حقبة «سينغوكو» اليابانية الخيالية.",
+        "يعني اسمه باليابانية «أوكامي»، وأطلق عليه إيشين لقب «سيكيرو» أي الحيوان ذو الذراع الواحدة."
+      ],
+      "source": "FromSoftware / Sekiro"
+    },
+    {
+      "uid": 791,
+      "slug": "souls-openworld-elden-ring-lands-between",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم العالم المفتوح الخيالي الشاسع الذي تدور فيه أحداث لعبة «إلدن رينغ» وتتوسطه الشجرة الذهبية العملاقة (Erdtree)؟",
+      "answerAr": "الأراضي الوسطى (The Lands Between)",
+      "acceptedAnswers": [
+        "الأراضي الوسطى (The Lands Between)",
+        "الأراضي الوسطى",
+        "لاندز بيتوين",
+        "The Lands Between",
+        "Lands Between"
+      ],
+      "choicesAr": [
+        "لوردان (Lordran)",
+        "يارنام (Yharnam)",
+        "الأراضي الوسطى (The Lands Between)",
+        "لوثريك (Lothric)"
+      ],
+      "hintsAr": [
+        "تضم أقاليم شهيرة مثل «ليمغريف» و«ليورنيا البحيرات» و«كيليد» و«هضبة ألتوس».",
+        "ساهم الروائي العالمي جورج آر. آر. مارتن في كتابة خلفيتها التاريخية وأساطيرها."
+      ],
+      "source": "FromSoftware / Elden Ring"
+    },
+    {
+      "uid": 792,
+      "slug": "souls-openworld-dark-souls-estus",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في سلسلة «دارك سولز»، ما اسم القارورة الذهبية الشهيرة التي يشرب منها اللاعب لاستعادة نقاط صحته وتُعاد تعبئتها عند الاستراحة في مخيم النار؟",
+      "answerAr": "قارورة الإيستوس (Estus Flask)",
+      "acceptedAnswers": [
+        "قارورة الإيستوس (Estus Flask)",
+        "قارورة الإيستوس",
+        "إيستوس",
+        "إستوس",
+        "Estus Flask",
+        "Estus"
+      ],
+      "choicesAr": [
+        "قارورة الدموع القرمزية (Crimson Tears)",
+        "قنينة الشفاء (Healing Vial)",
+        "قرع الشفاء (Healing Gourd)",
+        "قارورة الإيستوس (Estus Flask)"
+      ],
+      "hintsAr": [
+        "يُسلّمها الفارس «أوسكار من أستورا» للاعب في بدايات الجزء الأول داخل المصحّة.",
+        "تمتلئ بضوء اللهب الدافئ ويمكن رفع عدد شحناتها وقوتها خلال التقدم في اللعبة."
+      ],
+      "source": "FromSoftware / Dark Souls"
+    },
+    {
+      "uid": 793,
+      "slug": "souls-openworld-sekiro-posture",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما الآلية القتالية المحورية التي تميّز لعبة «سيكيرو» عن ألعاب السولز التقليدية، حيث يهدف اللاعب لملء شريط الخصم عبر الصدّ الدقيق (Deflect) لتوجيه ضربة حاسمة؟",
+      "answerAr": "مقياس التوازن (Posture)",
+      "acceptedAnswers": [
+        "مقياس التوازن (Posture)",
+        "مقياس التوازن",
+        "التوازن",
+        "بوستشر",
+        "Posture"
+      ],
+      "choicesAr": [
+        "مقياس التوازن (Posture)",
+        "مقياس اللياقة (Stamina)",
+        "مقياس البصيرة (Insight)",
+        "مقياس الغضب (Rage)"
+      ],
+      "hintsAr": [
+        "يظهر شريطه البرتقالي أعلى الشاشة للزعماء، وبمجرد امتلائه تنكسر دفاعات الخصم وتظهر نقطة حمراء.",
+        "يُغني نظام القتال في سيكيرو عن شريط اللياقة التقليدي ويركز بالكامل على إيقاع السيوف والصدّ."
+      ],
+      "source": "FromSoftware / Sekiro"
+    },
+    {
+      "uid": 794,
+      "slug": "souls-openworld-zelda-totk-ultrahand",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة «أسطورة زيلدا: دموع المملكة» (Tears of the Kingdom)، ما اسم القدرة الجديدة التي تتيح للينك إلصاق الأشياء معاً وبناء مركبات وآلات مبتكرة؟",
+      "answerAr": "ألترا هاند (Ultrahand)",
+      "acceptedAnswers": [
+        "ألترا هاند (Ultrahand)",
+        "ألترا هاند",
+        "اليد الخارقة",
+        "Ultrahand"
+      ],
+      "choicesAr": [
+        "ماجنيسيس (Magnesis)",
+        "ألترا هاند (Ultrahand)",
+        "ستيسيس (Stasis)",
+        "ريكول (Recall)"
+      ],
+      "hintsAr": [
+        "استوحت نينتندو اسمها من لعبة أطفال ميكانيكية حقيقية ابتكرها مهندسها «غونبي يوكوي» عام 1966.",
+        "تستخدم غراءً أخضر متوهجاً لربط الجذوع والعجلات والمراوح لبناء طائرات وقوارب وعربات."
+      ],
+      "source": "Nintendo / Tears of the Kingdom"
+    },
+    {
+      "uid": 795,
+      "slug": "souls-openworld-zelda-korok-seeds",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "في لعبتي Breath of the Wild وTears of the Kingdom، ما المخلوقات الحرجية الصغيرة المختبئة بالمئات في أنحاء هايرول والتي تمنحك بذوراً لتوسيع سعة حقيبة أسلحتك؟",
+      "answerAr": "الكوروك (Koroks)",
+      "acceptedAnswers": [
+        "الكوروك (Koroks)",
+        "الكوروك",
+        "كوروك",
+        "Koroks",
+        "Korok"
+      ],
+      "choicesAr": [
+        "البوكوبلين (Bokoblins)",
+        "الغورون (Gorons)",
+        "الكوروك (Koroks)",
+        "الزورا (Zora)"
+      ],
+      "hintsAr": [
+        "تُغطي وجوهها أوراق شجر خضراء وتظهر بعبارتها المرحة «Yahaha!» عند حل ألغازها الصغيرة.",
+        "يوجد منها 900 لغز مخفي في Breath of the Wild و1000 بذرة في Tears of the Kingdom."
+      ],
+      "source": "Nintendo / The Legend of Zelda"
+    },
+    {
+      "uid": 796,
+      "slug": "souls-openworld-rdr2-dutch-leader",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في «ريد ديد ريدمبشن 2»، من هو الزعيم الكاريزمي للعصابة التي ينتمي إليها آرثر مورغان، والذي يكرّر دائماً أن لديه «خطة» للنجاة وبداية حياة جديدة؟",
+      "answerAr": "داتش فان دير ليند",
+      "acceptedAnswers": [
+        "داتش فان دير ليند",
+        "داتش",
+        "Dutch van der Linde",
+        "Dutch"
+      ],
+      "choicesAr": [
+        "هوسيا ماثيوز",
+        "بيل ويليامسون",
+        "خافيير إسكويلا",
+        "داتش فان دير ليند"
+      ],
+      "hintsAr": [
+        "تحمل العصابة بأكملها اسم عائلته، وكان يحلم بجمع ما يكفي من المال للسفر إلى جزيرة تاهيتي.",
+        "أسس العصابة قبل سنوات طويلة بمساعدة رفيقه الحكيم هوسيا ماثيوز."
+      ],
+      "source": "Rockstar Games / Red Dead Redemption 2"
+    },
+    {
+      "uid": 797,
+      "slug": "souls-openworld-rdr2-dead-eye",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم آلية إبطاء الزمن القتالية الشهيرة في «ريد ديد ريدمبشن 2» التي تتيح للاعب تحديد عدة أهداف بسرعة قبل إطلاق النار بدقة عالية؟",
+      "answerAr": "عين الموت (Dead Eye)",
+      "acceptedAnswers": [
+        "عين الموت (Dead Eye)",
+        "عين الموت",
+        "ديد آي",
+        "Dead Eye"
+      ],
+      "choicesAr": [
+        "عين الموت (Dead Eye)",
+        "عين النسر (Eagle Eye)",
+        "رصاصة الزمن (Bullet Time)",
+        "التصويب السريع (Quick Draw)"
+      ],
+      "hintsAr": [
+        "تتطور عبر مراحل القصة لتكشف نقاط الضعف الحيوية وتسمح بوضع علامات «X» حمراء على الأهداف.",
+        "تختلف عن آلية التتبع البصري (Eagle Eye) التي تُستخدم للصيد واقتفاء آثار الحيوانات."
+      ],
+      "source": "Rockstar Games / Red Dead Redemption 2"
+    },
+    {
+      "uid": 798,
+      "slug": "souls-openworld-witcher3-roach",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في لعبة «ذا ويتشر 3»، ما الاسم الثابت الذي يطلقه «غيرالت من ريفيا» على أي جواد يمتطيه خلال مغامراته؟",
+      "answerAr": "روتش (Roach)",
+      "acceptedAnswers": [
+        "روتش (Roach)",
+        "روتش",
+        "روش",
+        "Roach"
+      ],
+      "choicesAr": [
+        "كيلبي (Kelpie)",
+        "روتش (Roach)",
+        "تورنت (Torrent)",
+        "شادومير (Shadowmere)"
+      ],
+      "hintsAr": [
+        "يمكن استدعاؤه بالصفير في أي مكان تقريباً، واشتهر أحياناً بظهوره الطريف فوق أسطح المنازل.",
+        "يرجع أصل اسمه في البولندية (Płotka) إلى نوع من الأسماك الصغيرة."
+      ],
+      "source": "CD Projekt Red / The Witcher 3"
+    },
+    {
+      "uid": 799,
+      "slug": "souls-openworld-witcher3-gwent",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم لعبة البطاقات الاستراتيجية المصغّرة الشهيرة داخل «ذا ويتشر 3» التي حققت شعبية واسعة حتى أصدرت لها الشركة لعبة مستقلة قائمة بذاتها؟",
+      "answerAr": "غوينت (Gwent)",
+      "acceptedAnswers": [
+        "غوينت (Gwent)",
+        "غوينت",
+        "جوينت",
+        "Gwent"
+      ],
+      "choicesAr": [
+        "هيرثستون (Hearthstone)",
+        "تريبل ترياد (Triple Triad)",
+        "غوينت (Gwent)",
+        "أورلوغ (Orlog)"
+      ],
+      "hintsAr": [
+        "تُلعب عبر ثلاث جولات وتعتمد على جمع بطاقات فصائل القارة مثل الممالك الشمالية ونيلفغارد والوحوش.",
+        "يمكن للاعب تحدي التجار والحدّادين والشخصيات الرئيسية فيها لبناء مجموعته الخاصة."
+      ],
+      "source": "CD Projekt Red / The Witcher 3"
+    },
+    {
+      "uid": 800,
+      "slug": "souls-openworld-witcher3-two-swords",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "يحمل «غيرالت» في «ذا ويتشر 3» سيفين على ظهره، أحدهما فولاذي للبشر والحيوانات العادية، فمِن أي معدن يُصنع السيف الثاني المخصّص للوحوش؟",
+      "answerAr": "الفضة",
+      "acceptedAnswers": [
+        "الفضة",
+        "فضة",
+        "السيف الفضي",
+        "Silver"
+      ],
+      "choicesAr": [
+        "البرونز",
+        "الذهب",
+        "التيتانيوم",
+        "الفضة"
+      ],
+      "hintsAr": [
+        "معدن أبيض لامع تُعرف به الأساطير القديمة كسلاح فعّال ضد المخلوقات الخارقة والوحوش.",
+        "يمثّله شريط صحة أبيض للوحوش في اللعبة مقابل الشريط الأحمر الذي يناسبه السيف الفولاذي."
+      ],
+      "source": "CD Projekt Red / The Witcher 3"
+    },
+    {
+      "uid": 801,
+      "slug": "souls-openworld-elden-ring-malenia",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "من هي الزعيمة الاختيارية الأسطورية في «إلدن رينغ» المعروفة بصعوبتها الفائقة وهجومها الدائري الشهير «Waterfowl Dance» وبعبارتها «أنا نصل ميكيلا»؟",
+      "answerAr": "مالينيا (Malenia)",
+      "acceptedAnswers": [
+        "مالينيا (Malenia)",
+        "مالينيا",
+        "Malenia",
+        "Malenia Blade of Miquella"
+      ],
+      "choicesAr": [
+        "مالينيا (Malenia)",
+        "راني (Ranni)",
+        "ميلينا (Melina)",
+        "رينالا (Rennala)"
+      ],
+      "hintsAr": [
+        "تختبئ في أعماق شجرة «هاليغتري» (Haligtree) وتستعيد جزءاً من صحتها مع كل ضربة تصيبك حتى لو صددتها بالدرع.",
+        "اشتهر لاعب أسطوري بلقب «Let Me Solo Her» بمساعدة آلاف اللاعبين على هزيمتها."
+      ],
+      "source": "FromSoftware / Elden Ring"
+    },
+    {
+      "uid": 802,
+      "slug": "souls-openworld-miyazaki-director",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو المخرج الياباني ورئيس استوديو «فروم سوفتوير» الذي أخرج ألعاب «دارك سولز» و«بلودبورن» و«سيكيرو» و«إلدن رينغ»؟",
+      "answerAr": "هيديتاكا ميازاكي",
+      "acceptedAnswers": [
+        "هيديتاكا ميازاكي",
+        "ميازاكي",
+        "Hidetaka Miyazaki",
+        "Miyazaki"
+      ],
+      "choicesAr": [
+        "هيديو كوجيما",
+        "هيديتاكا ميازاكي",
+        "شينجي ميكامي",
+        "يوكو تارو"
+      ],
+      "hintsAr": [
+        "بدأ مسيرته كمخرج بإنقاذ مشروع «ديمونز سولز» (Demon's Souls) عام 2009 فأطلق نوع ألعاب السولزلايك.",
+        "اختارته مجلة «تايم» عام 2023 ضمن قائمة أكثر 100 شخصية تأثيراً في العالم."
+      ],
+      "source": "FromSoftware Official Biography"
+    },
+    {
+      "uid": 803,
+      "slug": "souls-openworld-dark-souls-anor-londo",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في «دارك سولز»، ما اسم المدينة الذهبية الشاهقة الشهيرة بكاتدرائيتها العظيمة وبمعركة الزعيمين الثنائيين «أورنستاين وسموغ»؟",
+      "answerAr": "أنور لوندو (Anor Londo)",
+      "acceptedAnswers": [
+        "أنور لوندو (Anor Londo)",
+        "أنور لوندو",
+        "انور لوندو",
+        "Anor Londo"
+      ],
+      "choicesAr": [
+        "بلايت تاون (Blighttown)",
+        "فايرلينك شراين (Firelink Shrine)",
+        "أنور لوندو (Anor Londo)",
+        "سينز فورترس (Sen's Fortress)"
+      ],
+      "hintsAr": [
+        "يصل إليها اللاعب محمولاً بأجنحة مخلوقات مجنّحة بعد تجاوز قلعة «سين» وتجاوز رماة السهام الفضيين.",
+        "عادت للظهور مغطاة بالثلوج والظلام لاحقاً في الجزء الثالث Dark Souls III."
+      ],
+      "source": "FromSoftware / Dark Souls"
+    },
+    {
+      "uid": 804,
+      "slug": "souls-openworld-dark-souls-solaire",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "في الجزء الأول من «دارك سولز»، من هو الفارس المحبوب ذو الدرع المزين برسمة الشمس والذي يشتهر بتحيته الأيقونية في عالم الألعاب (Praise the Sun)؟",
+      "answerAr": "سولير من أستورا (Solaire)",
+      "acceptedAnswers": [
+        "سولير من أستورا (Solaire)",
+        "سولير من أستورا",
+        "سولير",
+        "Solaire",
+        "Solaire of Astora"
+      ],
+      "choicesAr": [
+        "سيغماير من كاتارينا (Siegmeyer)",
+        "أرتورياس (Artorias)",
+        "أندريه من أستورا (Andre)",
+        "سولير من أستورا (Solaire)"
+      ],
+      "hintsAr": [
+        "يمنح اللاعب «حجر الإشارة الأبيض» للاستدعاء التعاوني ويساعده في معارك زعماء شهيرة مثل الغارغويلز.",
+        "اشتق اسمه من الكلمة اللاتينية والفرنسية المرتبطة بالشمس."
+      ],
+      "source": "FromSoftware / Dark Souls"
+    },
+    {
+      "uid": 805,
+      "slug": "souls-openworld-dark-souls-gwyn",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "من هو الزعيم النهائي في الجزء الأول من «دارك سولز» (2011) والذي يُلقّب بـ«حاكم الرماد» (Lord of Cinder)؟",
+      "answerAr": "غوين (Gwyn)",
+      "acceptedAnswers": [
+        "غوين (Gwyn)",
+        "غوين",
+        "جوين",
+        "Gwyn",
+        "Gwyn Lord of Cinder"
+      ],
+      "choicesAr": [
+        "غوين (Gwyn)",
+        "نيتو (Nito)",
+        "سيث (Seath)",
+        "مانوس (Manus)"
+      ],
+      "hintsAr": [
+        "يواجهه اللاعب في «فرن الشعلة الأولى» (Kiln of the First Flame) حاملاً سيفاً مشتعلاً ضخماً.",
+        "تشتهر معركته بأن هجماته قابلة للصدّ والرد (Parry) على خلاف معظم زعماء الجزء الأول."
+      ],
+      "source": "FromSoftware / Dark Souls"
+    },
+    {
+      "uid": 806,
+      "slug": "souls-openworld-bloodborne-yharnam",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم المدينة القوطية المظلمة التي تدور فيها أحداث لعبة «بلودبورن» (Bloodborne) الحصرية لجهاز بلايستيشن 4 من تطوير فروم سوفتوير؟",
+      "answerAr": "يارنام (Yharnam)",
+      "acceptedAnswers": [
+        "يارنام (Yharnam)",
+        "يارنام",
+        "Yharnam"
+      ],
+      "choicesAr": [
+        "بوليتاريا (Boletaria)",
+        "يارنام (Yharnam)",
+        "أشينا (Ashina)",
+        "درانغليك (Drangleic)"
+      ],
+      "hintsAr": [
+        "استُلهمت عمارتها الفيكتورية وأبراجها الحجرية وجسورها من مدن أوروبية تاريخية مثل براغ وإدنبرة.",
+        "يبدأ فيها اللاعب رحلته ليلة «الصيد» مسلحاً بأسلحة متحوّلة (Trick Weapons) ومسدس للصدّ."
+      ],
+      "source": "FromSoftware / Bloodborne"
+    },
+    {
+      "uid": 807,
+      "slug": "souls-openworld-sekiro-goty-2019",
+      "difficulty": 600,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام صدرت لعبة «سيكيرو: الظلال تموت مرتين» (Sekiro: Shadows Die Twice) وفازت فيه بجائزة لعبة العام في حفل The Game Awards؟",
+      "answerAr": "2019",
+      "acceptedAnswers": [
+        "2019",
+        "٢٠١٩",
+        "عام 2019"
+      ],
+      "choicesAr": [
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "numericAnswer": 2019,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "أُطلقت يوم 22 مارس من نشر أكتيفيجن، وجاءت بعد ثلاث سنوات من إصدار Dark Souls III.",
+        "تفوّقت على ألعاب كبرى في ذلك العام مثل Death Stranding وControl وResident Evil 2 Remake."
+      ],
+      "source": "FromSoftware / The Game Awards 2019"
+    },
+    {
+      "uid": 808,
+      "slug": "souls-openworld-zelda-zonai-civilization",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في «أسطورة زيلدا: دموع المملكة» (2023)، ما اسم الحضارة السماوية القديمة التي تنتمي إليها الأجهزة الميكانيكية والبطاريات التي يستخدمها لينك لبناء الآلات؟",
+      "answerAr": "الزوناي (Zonai)",
+      "acceptedAnswers": [
+        "الزوناي (Zonai)",
+        "الزوناي",
+        "زوناي",
+        "Zonai"
+      ],
+      "choicesAr": [
+        "الشيكاه (Sheikah)",
+        "الهيليان (Hylians)",
+        "الغيرودو (Gerudo)",
+        "الزوناي (Zonai)"
+      ],
+      "hintsAr": [
+        "كان «راورو» (Rauru) أول ملك لمملكة هايرول ينتمي إلى هذه الحضارة ويمنح لينك ذراعه اليمنى.",
+        "تنتشر أجهزتها مثل المراوح والصواريخ والعجلات داخل موزّعات كروية على الجزر السماوية."
+      ],
+      "source": "Nintendo / Tears of the Kingdom"
+    },
+    {
+      "uid": 809,
+      "slug": "souls-openworld-witcher3-kaer-morhen",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في «ذا ويتشر 3»، ما اسم القلعة الجبلية القديمة التي تُعد معقل «مدرسة الذئب» ومكان تدريب غيرالت وسيري؟",
+      "answerAr": "كاير مورين (Kaer Morhen)",
+      "acceptedAnswers": [
+        "كاير مورين (Kaer Morhen)",
+        "كاير مورين",
+        "كير مورهن",
+        "Kaer Morhen"
+      ],
+      "choicesAr": [
+        "كاير مورين (Kaer Morhen)",
+        "نوفيغراد (Novigrad)",
+        "فيزيما (Vizima)",
+        "بوكلير (Beauclair)"
+      ],
+      "hintsAr": [
+        "يشرف على إدارتها المعلم المخضرم «فيسمير» وتقع في أعالي جبال مملكة كايدوين.",
+        "تشهد أسوارها إحدى أعظم المعارك الدفاعية في القصة ضد «الصيد البري» (Wild Hunt)."
+      ],
+      "source": "CD Projekt Red / The Witcher 3"
+    },
+    {
+      "uid": 810,
+      "slug": "souls-openworld-rdr2-john-marston",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في «ريد ديد ريدمبشن 2» التي تدور أحداثها زمنياً قبل الجزء الأول، من هو بطل الجزء الأول (2010) الذي يرافق آرثر مورغان ثم يتحكم به اللاعب في الخاتمة (Epilogue)؟",
+      "answerAr": "جون مارستون",
+      "acceptedAnswers": [
+        "جون مارستون",
+        "مارستون",
+        "John Marston",
+        "Marston"
+      ],
+      "choicesAr": [
+        "جاك مارستون",
+        "جون مارستون",
+        "تشارلز سميث",
+        "سادي أدلر"
+      ],
+      "hintsAr": [
+        "يحمل ندبتين مميزتين على خده الأيمن إثر هجوم ذئاب في الجبال الثلجية بداية القصة.",
+        "يبني في خاتمة اللعبة مزرعته الشهيرة «بيتشرز هوب» (Beecher's Hope) ليعيش فيها مع زوجته أبيغيل وابنه جاك."
+      ],
+      "source": "Rockstar Games / Red Dead Redemption 2"
+    }
+  ]
+}

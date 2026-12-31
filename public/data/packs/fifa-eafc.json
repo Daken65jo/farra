@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "fifa-eafc",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "فيفا و EA FC",
+    "descriptionAr": "تاريخ السلسلة والتقييمات وأطوار اللعب والبطولات",
+    "icon": "Trophy",
+    "accentColor": "#10B981"
+  },
+  "questions": [
+    {
+      "uid": 721,
+      "slug": "fifa-eafc-rebrand-first-title",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما الاسم الرسمي لأول إصدار من سلسلة كرة القدم الشهيرة لشركة EA Sports بعد انتهاء شراكتها مع الاتحاد الدولي «فيفا» عام 2023؟",
+      "answerAr": "EA SPORTS FC 24",
+      "acceptedAnswers": [
+        "EA SPORTS FC 24",
+        "EA FC 24",
+        "FC 24",
+        "إف سي 24"
+      ],
+      "choicesAr": [
+        "EA SPORTS FC 24",
+        "EA SPORTS FC 23",
+        "EA Football 24",
+        "FIFA FC 24"
+      ],
+      "hintsAr": [
+        "أُطلق في سبتمبر 2023 حاملاً شعار المثلث الجديد للسلسلة.",
+        "احتفظ برقم الموسم الكروي 2023-2024 مع استبدال كلمة FIFA بحرفي FC."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 722,
+      "slug": "fifa-eafc-fut-abbreviation",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "إلى ماذا يرمز الاختصار الشهير «FUT» (أو UT حالياً) الذي يُعد الطور الأكثر شعبية لبناء فريق الأحلام عبر البطاقات في سلسلة فيفا و EA FC؟",
+      "answerAr": "ألتيميت تيم (Ultimate Team)",
+      "acceptedAnswers": [
+        "ألتيميت تيم (Ultimate Team)",
+        "ألتيميت تيم",
+        "الالتميت تيم",
+        "Ultimate Team",
+        "FIFA Ultimate Team"
+      ],
+      "choicesAr": [
+        "البطولة الموحدة (United Tournament)",
+        "ألتيميت تيم (Ultimate Team)",
+        "دوري الأصدقاء (Friends United Tour)",
+        "التشكيلة الحرة (Free Union Team)"
+      ],
+      "hintsAr": [
+        "يجمع فيه اللاعب بطاقات نجوم من مختلف الدوريات ويشتريهم ويبيعهم عبر سوق الانتقالات.",
+        "تعني كلمتاه الإنجليزيتان حرفياً «الفريق الأسمى» أو «الفريق المثالي»."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 723,
+      "slug": "fifa-eafc-career-mode-roles",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في طور «المهنة» (Career Mode) بسلسلة فيفا و EA FC، ما الدورَان الرئيسيان اللذان يمكن للاعب اختيار أحدهما لخوض المسيرة الكروية؟",
+      "answerAr": "مدرب أو لاعب",
+      "acceptedAnswers": [
+        "مدرب أو لاعب",
+        "مسيرة مدرب أو مسيرة لاعب",
+        "Manager or Player"
+      ],
+      "choicesAr": [
+        "حكم أو معلق",
+        "رئيس نادٍ أو كشاف",
+        "مدرب أو لاعب",
+        "وكيل أعمال أو محلل"
+      ],
+      "hintsAr": [
+        "في الدور الأول تدير الانتقالات والتكتيكات والميزانية، وفي الثاني تركز على تطوير مسيرة نجم واحد داخل الملعب.",
+        "يتيح كلاهما قيادة الأندية للفوز بالدوريات والبطولات القارية عبر مواسم متتالية."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 724,
+      "slug": "fifa-eafc-fc24-cover-star",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من هو المهاجم النرويجي نجم مانشستر سيتي الذي تصدّر الغلاف الرسمي للإصدار القياسي من لعبة «EA SPORTS FC 24»؟",
+      "answerAr": "إيرلينغ هالاند",
+      "acceptedAnswers": [
+        "إيرلينغ هالاند",
+        "إرلينغ هالاند",
+        "هالاند",
+        "Erling Haaland",
+        "Haaland"
+      ],
+      "choicesAr": [
+        "كيليان مبابي",
+        "فينيسيوس جونيور",
+        "جود بيلينغهام",
+        "إيرلينغ هالاند"
+      ],
+      "hintsAr": [
+        "تُوّج مع ناديه الإنجليزي بالثلاثية التاريخية في موسم 2022-2023 وحطم الرقم القياسي لأهداف البريميرليغ.",
+        "ظهر على الغلاف وهو يحتفل بقميص مانشستر سيتي السماوي في دوري أبطال أوروبا."
+      ],
+      "source": "EA Sports / EA SPORTS FC 24"
+    },
+    {
+      "uid": 725,
+      "slug": "fifa-eafc-fc25-cover-star",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من هو لاعب خط الوسط الإنجليزي نجم ريال مدريد الذي اختير ليتصدر الغلاف الرسمي للإصدار القياسي من لعبة «EA SPORTS FC 25»؟",
+      "answerAr": "جود بيلينغهام",
+      "acceptedAnswers": [
+        "جود بيلينغهام",
+        "بيلينغهام",
+        "بلينجهام",
+        "Jude Bellingham",
+        "Bellingham"
+      ],
+      "choicesAr": [
+        "جود بيلينغهام",
+        "فيل فودين",
+        "بوكايو ساكا",
+        "لامين يامال"
+      ],
+      "hintsAr": [
+        "أصبح أصغر نجم عالمي يتصدر غلاف السلسلة، وظهر بوقفته الاحتفالية الشهيرة فاتحاً ذراعيه.",
+        "التُقطت صورة غلافه خلال مباراة الكلاسيكو ضد برشلونة على ملعب سانتياغو برنابيو عام 2024."
+      ],
+      "source": "EA Sports / EA SPORTS FC 25"
+    },
+    {
+      "uid": 726,
+      "slug": "fifa-eafc-icon-cards-meaning",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في طور «ألتيميت تيم» (Ultimate Team)، ماذا تمثّل بطاقات «الأيقونات» (Icons) الشهيرة ذات اللون الأبيض والذهبي؟",
+      "answerAr": "أساطير كرة القدم المعتزلين",
+      "acceptedAnswers": [
+        "أساطير كرة القدم المعتزلين",
+        "الأساطير المعتزلين",
+        "الأساطير",
+        "Icons"
+      ],
+      "choicesAr": [
+        "أفضل اللاعبين تحت 21 عاماً",
+        "أساطير كرة القدم المعتزلين",
+        "لاعبي الأسبوع المتألقين",
+        "مدربي الأندية الأوروبية"
+      ],
+      "hintsAr": [
+        "تشمل أسماء تاريخية مثل بيليه وزين الدين زيدان ورونالدو البرازيلي ومالديني.",
+        "تمنح ميزة ربط كيميائي قوية مع جميع الدوريات في تشكيلتك."
+      ],
+      "source": "EA Sports / Ultimate Team"
+    },
+    {
+      "uid": 727,
+      "slug": "fifa-eafc-skill-moves-max-stars",
+      "difficulty": 200,
+      "mode": "closest_wins",
+      "promptAr": "ما الحد الأقصى لعدد النجوم في تقييم «المهارات» (Skill Moves) أو «القدم الضعيفة» (Weak Foot) للاعب الواحد في فيفا و EA FC؟",
+      "answerAr": "5",
+      "acceptedAnswers": [
+        "5",
+        "٥",
+        "5 نجوم",
+        "خمس نجوم",
+        "خمسة"
+      ],
+      "choicesAr": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "numericAnswer": 5,
+      "numericUnitAr": "نجوم",
+      "hintsAr": [
+        "يتيح بلوغ هذا الحد تنفيذ أصعب الحركات الاستعراضية مثل «إيلاستيكو» (Elastico) و«راينبو فليك».",
+        "يساوي عدد أصابع اليد الواحدة."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 728,
+      "slug": "fifa-eafc-toty-abbreviation",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما المقصود بالحدث السنوي الشهير «TOTY» في طور ألتيميت تيم الذي تصدر فيه بطاقات زرقاء بتقييمات عالية جداً في شهر يناير من كل عام؟",
+      "answerAr": "فريق السنة (Team of the Year)",
+      "acceptedAnswers": [
+        "فريق السنة (Team of the Year)",
+        "فريق السنة",
+        "تشكيلة العام",
+        "Team of the Year"
+      ],
+      "choicesAr": [
+        "فريق الموسم (Team of the Season)",
+        "فريق الأسبوع (Team of the Week)",
+        "فريق البطولة (Team of the Tournament)",
+        "فريق السنة (Team of the Year)"
+      ],
+      "hintsAr": [
+        "يُختار نجومه بتصويت جماهيري عالمي لأفضل 11 لاعباً خلال العام الميلادي المنصرم.",
+        "تصل تقييمات أبرز بطاقاته عادةً إلى 96 و97 وأحياناً 98."
+      ],
+      "source": "EA Sports / Ultimate Team"
+    },
+    {
+      "uid": 729,
+      "slug": "fifa-eafc-pro-clubs-mode",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الطور الجماعي الشهير في فيفا و EA FC الذي يتحكم فيه كل لاعب بشخصيته الافتراضية الخاصة (Virtual Pro) ضمن فريق يصل إلى 11 ضد 11؟",
+      "answerAr": "الأندية (Clubs / Pro Clubs)",
+      "acceptedAnswers": [
+        "الأندية (Clubs / Pro Clubs)",
+        "الأندية",
+        "برو كلوبس",
+        "برو كلوب",
+        "Pro Clubs",
+        "Clubs"
+      ],
+      "choicesAr": [
+        "الأندية (Clubs / Pro Clubs)",
+        "المواسم التعاونية (Co-op Seasons)",
+        "الركلة الافتتاحية (Kick Off)",
+        "تحدي الدرافت (FUT Draft)"
+      ],
+      "hintsAr": [
+        "ينشئ فيه الأصدقاء نادياً مشتركاً بشعار وأطقم مخصصة ويتدرجون عبر الدرجات التنافسية.",
+        "شهد في EA SPORTS FC 24 إضافة اللعب المشترك بين المنصات (Cross-Play) وبطولات تصفيات موسمية."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 730,
+      "slug": "fifa-eafc-finesse-shot",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما الاسم الشائع في ألعاب فيفا و EA FC للتسديدة المقوّسة الدقيقة بباطن القدم نحو الزاوية البعيدة (باستخدام زر R1 أو RB مع التسديد)؟",
+      "answerAr": "تسديدة الفينيس (Finesse Shot)",
+      "acceptedAnswers": [
+        "تسديدة الفينيس (Finesse Shot)",
+        "تسديدة الفينيس",
+        "الفينيس",
+        "فينيس",
+        "Finesse Shot"
+      ],
+      "choicesAr": [
+        "التسديدة الصاروخية (Power Shot)",
+        "تسديدة الفينيس (Finesse Shot)",
+        "التسديدة الساقطة (Chip Shot)",
+        "التسديدة الأرضية (Low Driven)"
+      ],
+      "hintsAr": [
+        "تشتهر بفاعليتها الكبيرة من حافة منطقة الجزاء عند التسديد بالقدم المعاكسة لجهة الجناح.",
+        "يمتلك نجوم مثل محمد صلاح وسون هيونغ مين أسلوب اللعب الذهبي الخاص بها."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 731,
+      "slug": "fifa-eafc-fc25-rush-mode",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم طور اللعب السريع الجديد بنظام 5 ضد 5 على ملعب مصغّر والذي أُضيف في «EA SPORTS FC 25» بدلاً من طور «فولتا» (VOLTA)؟",
+      "answerAr": "راش (Rush)",
+      "acceptedAnswers": [
+        "راش (Rush)",
+        "راش",
+        "Rush"
+      ],
+      "choicesAr": [
+        "فولتا (VOLTA)",
+        "ستريت (Street)",
+        "راش (Rush)",
+        "بليتز (Blitz)"
+      ],
+      "hintsAr": [
+        "يتحكم فيه 4 لاعبين بشخصياتهم مع حارس مرمى بالذكاء الاصطناعي وتستمر المباراة 7 دقائق متواصلة.",
+        "يعتمد البطاقة الزرقاء بدلاً من الحمراء لإبعاد اللاعب المخالف لمدة دقيقة واحدة فقط."
+      ],
+      "source": "EA Sports / EA SPORTS FC 25"
+    },
+    {
+      "uid": 732,
+      "slug": "fifa-eafc-playstyles-feature",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في «EA SPORTS FC 24»، ما اسم الميزة الجديدة المدعومة ببيانات «Opta» التي استبدلت نظام «السمات» القديم وتمنح اللاعبين قدرات مميزة مثل «Quick Step+»؟",
+      "answerAr": "أساليب اللعب (PlayStyles)",
+      "acceptedAnswers": [
+        "أساليب اللعب (PlayStyles)",
+        "أساليب اللعب",
+        "بلاي ستايلز",
+        "PlayStyles"
+      ],
+      "choicesAr": [
+        "الكيمياء الفائقة (Super Chemistry)",
+        "التكتيك الذكي (Smart Tactics)",
+        "القدرات القصوى (Max Traits)",
+        "أساليب اللعب (PlayStyles)"
+      ],
+      "hintsAr": [
+        "تنقسم إلى مستويين: عادي فضي، ومستوى فائق ذهبي يحمل علامة الزائد (+).",
+        "تُبرز السمات الواقعية لكل نجم في التمرير والتسديد والدفاع والسرعة بعيداً عن الرقم الإجمالي فقط."
+      ],
+      "source": "EA Sports / EA SPORTS FC 24"
+    },
+    {
+      "uid": 733,
+      "slug": "fifa-eafc-hypermotion-tech",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم تقنية التقاط الحركة الواقعية من مباريات حقيقية التي طورتها EA Sports وظهرت لأول مرة في FIFA 22 ثم تطورت إلى نسخة V في FC 24 وFC 25؟",
+      "answerAr": "هايبر موشن (HyperMotion)",
+      "acceptedAnswers": [
+        "هايبر موشن (HyperMotion)",
+        "هايبر موشن",
+        "HyperMotion",
+        "HyperMotionV"
+      ],
+      "choicesAr": [
+        "هايبر موشن (HyperMotion)",
+        "فروستبايت (Frostbite)",
+        "إغنايت (Ignite)",
+        "موشن برو (MotionPro)"
+      ],
+      "hintsAr": [
+        "اعتمدت في نسختها الأحدث على بيانات حجمية مسجلة من أكثر من 180 مباراة احترافية حقيقية.",
+        "تجمع الكلمة الأولى منها معنى «الفائق» والثانية تعني «الحركة» بالإنجليزية."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 734,
+      "slug": "fifa-eafc-mbappe-three-covers",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من هو النجم الفرنسي الذي تصدّر الغلاف الرسمي لثلاثة إصدارات متتالية من اللعبة وهي FIFA 21 وFIFA 22 وFIFA 23؟",
+      "answerAr": "كيليان مبابي",
+      "acceptedAnswers": [
+        "كيليان مبابي",
+        "مبابي",
+        "Kylian Mbappe",
+        "Mbappe"
+      ],
+      "choicesAr": [
+        "كريم بنزيما",
+        "كيليان مبابي",
+        "أنطوان غريزمان",
+        "نغولو كانتي"
+      ],
+      "hintsAr": [
+        "كان يلعب بقميص باريس سان جيرمان خلال تلك الإصدارات الثلاثة المتتالية.",
+        "تشارك غلاف النسخة العالمية الأخيرة من FIFA 23 مع المهاجمة الأسترالية سام كير."
+      ],
+      "source": "EA Sports Cover History"
+    },
+    {
+      "uid": 735,
+      "slug": "fifa-eafc-hero-al-owairan",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من هو النجم السعودي الأسطوري صاحب الهدف التاريخي في مونديال 1994 الذي ظهر ببطاقة «بطل» (Hero) فائقة السرعة في ألتيميت تيم منذ FIFA 23؟",
+      "answerAr": "سعيد العويران",
+      "acceptedAnswers": [
+        "سعيد العويران",
+        "العويران",
+        "Saeed Al-Owairan",
+        "Al-Owairan",
+        "Al Owairan"
+      ],
+      "choicesAr": [
+        "ماجد عبد الله",
+        "سامي الجابر",
+        "سعيد العويران",
+        "ياسر القحطاني"
+      ],
+      "hintsAr": [
+        "حملت بطاقته الخاصة بكأس العالم تقييم سرعة 99 لتصبح من أكثر البطاقات استخداماً في المباريات التنافسية.",
+        "يمثّل دوري روشن السعودي في فئة بطاقات الأبطال (Heroes) ضمن اللعبة."
+      ],
+      "source": "EA Sports / Ultimate Team Heroes"
+    },
+    {
+      "uid": 736,
+      "slug": "fifa-eafc-fut-champions-weekend",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما الاسم الرسمي لمسابقة نهاية الأسبوع التنافسية الأعلى مستوى في طور «ألتيميت تيم» (Ultimate Team)؟",
+      "answerAr": "فوت تشامبيونز (Champions)",
+      "acceptedAnswers": [
+        "فوت تشامبيونز (Champions)",
+        "فوت تشامبيونز",
+        "تشامبيونز",
+        "Weekend League",
+        "FUT Champions",
+        "Champions"
+      ],
+      "choicesAr": [
+        "ديفيجن رايفلز (Division Rivals)",
+        "سكواد باتلز (Squad Battles)",
+        "فوت درافت (Draft)",
+        "فوت تشامبيونز (Champions)"
+      ],
+      "hintsAr": [
+        "يتأهل إليها اللاعبون عبر جمع نقاط التصفيات من مباريات «رايفلز» ثم خوض التصفيات الأولية.",
+        "تُعرف أيضاً بين اللاعبين باسم «دوري نهاية الأسبوع» (Weekend League)."
+      ],
+      "source": "EA Sports / Ultimate Team"
+    },
+    {
+      "uid": 737,
+      "slug": "fifa-eafc-sbc-meaning",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في طور ألتيميت تيم، إلى ماذا يرمز الاختصار الشهير «SBC» الذي يتيح تسليم تشكيلات بشروط محددة للحصول على بطاقات خاصة وحزم؟",
+      "answerAr": "تحديات بناء التشكيلة (Squad Building Challenges)",
+      "acceptedAnswers": [
+        "تحديات بناء التشكيلة (Squad Building Challenges)",
+        "تحديات بناء التشكيلة",
+        "Squad Building Challenges"
+      ],
+      "choicesAr": [
+        "تحديات بناء التشكيلة (Squad Building Challenges)",
+        "بطولات الأندية الموسمية (Seasonal Club Battles)",
+        "عقود اللاعبين الخاصة (Special Bonus Contracts)",
+        "مباريات الكشافة الأساسية (Scouting Base Cup)"
+      ],
+      "hintsAr": [
+        "تُقدّم عبرها بطاقات لاعب الشهر (POTM) وبطاقات الفلاشباك والأيقونات.",
+        "تتطلب عادةً تقييماً إجمالياً معيناً وعدداً محدداً من نقاط الكيمياء أو الدوريات."
+      ],
+      "source": "EA Sports / Ultimate Team"
+    },
+    {
+      "uid": 738,
+      "slug": "fifa-eafc-first-fifa-year",
+      "difficulty": 400,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام صدر أول جزء في تاريخ سلسلة كرة القدم من EA Sports بعنوان «FIFA International Soccer»؟",
+      "answerAr": "1993",
+      "acceptedAnswers": [
+        "1993",
+        "١٩٩٣",
+        "عام 1993"
+      ],
+      "choicesAr": [
+        "1990",
+        "1993",
+        "1995",
+        "1998"
+      ],
+      "numericAnswer": 1993,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "طُرح في شهر ديسمبر على جهاز «سيغا ميغا درايف» قبل انطلاق مونديال أمريكا بشهور.",
+        "سبقت هذه النسخة إصدار FIFA 95 بعام واحد وتميزت بزاوية كاميرا مائلة (Isometric)."
+      ],
+      "source": "EA Sports Official History"
+    },
+    {
+      "uid": 739,
+      "slug": "fifa-eafc-frostbite-engine",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم محرّك الرسوميات التابع لشركة EA الذي انتقلت إليه سلسلة فيفا بدءاً من إصدار «FIFA 17» ولا يزال يُستخدم حتى «EA SPORTS FC 25»؟",
+      "answerAr": "فروستبايت (Frostbite)",
+      "acceptedAnswers": [
+        "فروستبايت (Frostbite)",
+        "فروستبايت",
+        "Frostbite"
+      ],
+      "choicesAr": [
+        "أنريل إنجن (Unreal Engine)",
+        "فوكس إنجن (Fox Engine)",
+        "فروستبايت (Frostbite)",
+        "يونيتي (Unity)"
+      ],
+      "hintsAr": [
+        "طوّره استوديو DICE السويدي أصلاً لسلسلة Battlefield ثم اعتمدته معظم ألعاب EA.",
+        "يعني اسمه بالإنجليزية «عضّة الصقيع» ويظهر شعاره على شكل كف جليدي في شاشة البداية."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 740,
+      "slug": "fifa-eafc-volta-debut",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في أي إصدار ظهر طور كرة القدم الشارعية «فولتا» (VOLTA Football) لأول مرة في سلسلة فيفا؟",
+      "answerAr": "FIFA 20",
+      "acceptedAnswers": [
+        "FIFA 20",
+        "فيفا 20",
+        "فيفا 2020"
+      ],
+      "choicesAr": [
+        "FIFA 18",
+        "FIFA 19",
+        "FIFA 21",
+        "FIFA 20"
+      ],
+      "hintsAr": [
+        "استلهم فكرته من سلسلة «FIFA Street» الكلاسيكية وقدم مباريات 3 ضد 3 و4 ضد 4 و5 ضد 5.",
+        "صدر هذا الجزء في سبتمبر 2019 وتصدّر غلافه النجم البلجيكي إيدن هازارد."
+      ],
+      "source": "EA Sports / FIFA 20"
+    },
+    {
+      "uid": 741,
+      "slug": "fifa-eafc-alex-hunter-journey",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم اللاعب الإنجليزي الشاب الذي كان بطل طور القصة السينمائي «الرحلة» (The Journey) عبر ثلاثة أجزاء من FIFA 17 حتى FIFA 19؟",
+      "answerAr": "أليكس هانتر",
+      "acceptedAnswers": [
+        "أليكس هانتر",
+        "اليكس هانتر",
+        "هانتر",
+        "Alex Hunter"
+      ],
+      "choicesAr": [
+        "أليكس هانتر",
+        "داني ويليامز",
+        "غاريث ووكر",
+        "كيم هانتر"
+      ],
+      "hintsAr": [
+        "بدأت مسيرته في الدوري الإنجليزي الممتاز وانتهت بقميص ريال مدريد في دوري أبطال أوروبا.",
+        "يرتدي عادةً القميص رقم 29 وكان صديقه ومنافسه في الأكاديمية يُدعى غاريث ووكر."
+      ],
+      "source": "EA Sports / The Journey Trilogy"
+    },
+    {
+      "uid": 742,
+      "slug": "fifa-eafc-fut-debut-fifa09",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في أي إصدار ظهر طور «ألتيميت تيم» (Ultimate Team) لأول مرة في تاريخ سلسلة فيفا (بدايةً كإضافة قابلة للتحميل عام 2009)؟",
+      "answerAr": "FIFA 09",
+      "acceptedAnswers": [
+        "FIFA 09",
+        "فيفا 09",
+        "فيفا 2009"
+      ],
+      "choicesAr": [
+        "FIFA 07",
+        "FIFA 09",
+        "FIFA 11",
+        "FIFA 13"
+      ],
+      "hintsAr": [
+        "لم يكن الطور مجانياً في بدايته، بل طُرح كإضافة مدفوعة في مارس 2009 قبل دمجه مجاناً في الإصدارات التالية.",
+        "تصدّر غلاف هذا الجزء واين روني ورونالدينيو في العديد من الأسواق العالمية."
+      ],
+      "source": "EA Sports Official History"
+    },
+    {
+      "uid": 743,
+      "slug": "fifa-eafc-fifa23-final-title",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما آخر إصدار حمل اسم «FIFA» رسمياً من تطوير شركة EA Sports قبل التحوّل إلى العلامة التجارية «EA SPORTS FC»؟",
+      "answerAr": "FIFA 23",
+      "acceptedAnswers": [
+        "FIFA 23",
+        "فيفا 23",
+        "فيفا 2023"
+      ],
+      "choicesAr": [
+        "FIFA 21",
+        "FIFA 22",
+        "FIFA 23",
+        "FIFA 24"
+      ],
+      "hintsAr": [
+        "صدر في سبتمبر 2022 وتضمّن تحديثات بطولتي كأس العالم 2022 وكأس العالم للسيدات 2023.",
+        "اختتم شراكة تاريخية استمرت ثلاثين عاماً بين شركة EA والاتحاد الدولي لكرة القدم."
+      ],
+      "source": "EA Sports"
+    },
+    {
+      "uid": 744,
+      "slug": "fifa-eafc-msdossary-champion",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "من هو البطل السعودي المحترف الذي تُوّج بلقب «كأس العالم للعبة فيفا» (FIFA eWorld Cup) عام 2018 في لندن؟",
+      "answerAr": "مساعد الدوسري",
+      "acceptedAnswers": [
+        "مساعد الدوسري",
+        "الدوسري",
+        "Msdossary",
+        "Mossad Aldossary",
+        "Mosaad Aldossary"
+      ],
+      "choicesAr": [
+        "عبد العزيز الشهري",
+        "أحمد المجاهد",
+        "راشد العتيبي",
+        "مساعد الدوسري"
+      ],
+      "hintsAr": [
+        "حقق الفوز في النهائي الكبير عام 2018 بمدينة لندن ورفع اسم السعودية في المحافل العالمية.",
+        "تولى لاحقاً قيادة وإدارة منظمة «فالكونز» (Team Falcons) السعودية للرياضات الإلكترونية."
+      ],
+      "source": "FIFA eWorld Cup 2018 Official Records"
+    },
+    {
+      "uid": 745,
+      "slug": "fifa-eafc-fc24-evolutions",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الميزة الجديدة التي قُدّمت لأول مرة في طور ألتيميت تيم بلعبة «EA SPORTS FC 24» وتتيح ترقية بطاقات ناديك عبر إكمال مهام داخل الملعب؟",
+      "answerAr": "التطويرات (Evolutions)",
+      "acceptedAnswers": [
+        "التطويرات (Evolutions)",
+        "التطويرات",
+        "إيفولوشنز",
+        "Evolutions"
+      ],
+      "choicesAr": [
+        "التطويرات (Evolutions)",
+        "الإعارة الذكية (Smart Loans)",
+        "التدريب الحر (Pro Training)",
+        "الاستكشاف الفوري (Instant Scout)"
+      ],
+      "hintsAr": [
+        "مكّنت اللاعبين من رفع تقييمات بطاقات برونزية وفضية وذهبية وتغيير تصميمها اللوني وإضافة مهارات لها.",
+        "تُختصر بين اللاعبين بكلمة «EVO»."
+      ],
+      "source": "EA Sports / EA SPORTS FC 24"
+    },
+    {
+      "uid": 746,
+      "slug": "fifa-eafc-rooney-most-covers",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو المهاجم الإنجليزي المعتزل نجم مانشستر يونايتد الذي يحمل الرقم القياسي لأكثر لاعب ظهوراً على أغلفة سلسلة فيفا بسبعة إصدارات متتالية (FIFA 06 حتى FIFA 12)؟",
+      "answerAr": "واين روني",
+      "acceptedAnswers": [
+        "واين روني",
+        "روني",
+        "Wayne Rooney",
+        "Rooney"
+      ],
+      "choicesAr": [
+        "ليونيل ميسي",
+        "واين روني",
+        "كريستيانو رونالدو",
+        "رونالدينيو"
+      ],
+      "hintsAr": [
+        "الهداف التاريخي السابق لنادي مانشستر يونايتد ومنتخب إنجلترا قبل هاري كين.",
+        "تصدّر الأغلفة البريطانية والعالمية لسبعة أعوام متواصلة قبل أن يخلفه ليونيل ميسي بدءاً من FIFA 13."
+      ],
+      "source": "EA Sports Cover Archive"
+    },
+    {
+      "uid": 747,
+      "slug": "fifa-eafc-fciq-fc25",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم النظام التكتيكي الجديد القائم على «أدوار اللاعبين» (Player Roles) والذكاء الجماعي والذي أُطلق كأبرز تحديث في «EA SPORTS FC 25»؟",
+      "answerAr": "FC IQ",
+      "acceptedAnswers": [
+        "FC IQ",
+        "إف سي آي كيو"
+      ],
+      "choicesAr": [
+        "EA Tactics",
+        "Pro Vision",
+        "FC IQ",
+        "Smart Pitch"
+      ],
+      "hintsAr": [
+        "يستبدل نظام «معدلات العمل» (Work Rates) القديم بأدوار دقيقة مثل + و++ لكل مركز.",
+        "يرمز الحرفان الأخيران في اسمه إلى «معدل الذكاء»."
+      ],
+      "source": "EA Sports / EA SPORTS FC 25"
+    },
+    {
+      "uid": 748,
+      "slug": "fifa-eafc-fc24-women-in-ut",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما التغيير التاريخي الأول من نوعه الذي شهدته تشكيلات طور «ألتيميت تيم» (Ultimate Team) بدءاً من إصدار «EA SPORTS FC 24»؟",
+      "answerAr": "إدماج لاعبات كرة القدم في نفس التشكيلات مع اللاعبين",
+      "acceptedAnswers": [
+        "إدماج لاعبات كرة القدم في نفس التشكيلات مع اللاعبين",
+        "إضافة اللاعبات في ألتيميت تيم",
+        "دخول كرة القدم النسائية إلى ألتيميت تيم"
+      ],
+      "choicesAr": [
+        "إلغاء نظام الكيمياء بالكامل",
+        "السماح بـ 12 لاعباً في الملعب",
+        "إزالة سوق الانتقالات بين اللاعبين",
+        "إدماج لاعبات كرة القدم في نفس التشكيلات مع اللاعبين"
+      ],
+      "hintsAr": [
+        "أضاف هذا التغيير دوريات جديدة كبرى إلى البطاقات مثل الدوري الإنجليزي والإسباني والأمريكي للسيدات.",
+        "أصبح بالإمكان ربط بطاقات نجوم ونجمات النادي الواحد مثل برشلونة أو تشيلسي كيميائياً في التشكيلة نفسها."
+      ],
+      "source": "EA Sports / EA SPORTS FC 24"
+    },
+    {
+      "uid": 749,
+      "slug": "fifa-eafc-chemistry-diamonds-max",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في نظام الكيمياء الحديث المعتمد منذ FIFA 23 وحتى FC 25 (القائم على الماسات بدلاً من الخطوط)، ما الحد الأقصى لإجمالي نقاط الكيمياء للتشكيلة الأساسية؟",
+      "answerAr": "33 نقطة",
+      "acceptedAnswers": [
+        "33 نقطة",
+        "33",
+        "٣٣",
+        "ثلاث وثلاثون نقطة",
+        "ثلاث وثلاثون"
+      ],
+      "choicesAr": [
+        "33 نقطة",
+        "30 نقطة",
+        "99 نقطة",
+        "100 نقطة"
+      ],
+      "hintsAr": [
+        "يستطيع كل لاعب من الأساسيين الأحد عشر الحصول على 3 ماسات كيمياء كحد أقصى.",
+        "ينتج هذا الرقم مباشرة من ضرب عدد لاعبي التشكيلة الأساسية في 3."
+      ],
+      "source": "EA Sports / Ultimate Team Chemistry Guide"
+    },
+    {
+      "uid": 750,
+      "slug": "fifa-eafc-vancouver-studio",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "في أي مدينة كندية يقع المقر الرئيسي لاستوديو EA Sports الذي يتولى تطوير سلسلة ألعاب فيفا و EA FC منذ التسعينيات؟",
+      "answerAr": "فانكوفر",
+      "acceptedAnswers": [
+        "فانكوفر",
+        "برنابي",
+        "Vancouver",
+        "Burnaby"
+      ],
+      "choicesAr": [
+        "تورونتو",
+        "فانكوفر",
+        "مونتريال",
+        "أوتاوا"
+      ],
+      "hintsAr": [
+        "تقع هذه المدينة الساحلية في مقاطعة كولومبيا البريطانية أقصى غرب كندا.",
+        "يحمل الاستوديو الكندي المطوّر للسلسلة اسمها مباشرة بعد اختصار EA."
+      ],
+      "source": "EA Sports Studio Profile"
+    }
+  ]
+}

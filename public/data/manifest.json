@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:57:04.397Z",
+  "generatedAt": "2026-12-31T16:18:45.958Z",
   "groups": [
     {
       "id": "islamic",
@@ -501,6 +501,392 @@
         "200": 5,
         "400": 5,
         "600": 5
+      }
+    },
+    {
+      "id": "naruto",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "ناروتو",
+      "descriptionAr": "قرية الورق والشينوبي والتقنيات والمعارك الأسطورية",
+      "icon": "Flame",
+      "accentColor": "#F97316",
+      "packPath": "./data/packs/naruto.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "dragon-ball",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "دراغون بول",
+      "descriptionAr": "كرات التنين والساجات والتحولات ومعارك السايان",
+      "icon": "Sparkles",
+      "accentColor": "#EAB308",
+      "packPath": "./data/packs/dragon-ball.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "attack-on-titan",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "هجوم العمالقة",
+      "descriptionAr": "الأسوار وفيلق الاستطلاع والعمالقة التسعة وأسرار القصة",
+      "icon": "Shield",
+      "accentColor": "#DC2626",
+      "packPath": "./data/packs/attack-on-titan.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "hunter-x-hunter",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "هنتر × هنتر",
+      "descriptionAr": "امتحان الصيادين وقدرات النين وعصابة العنكبوت ونمل الكيميرا",
+      "icon": "Compass",
+      "accentColor": "#10B981",
+      "packPath": "./data/packs/hunter-x-hunter.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "demon-slayer",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "قاتل الشياطين",
+      "descriptionAr": "فيلق قاتلي الشياطين والهاشيرا وأساليب التنفس",
+      "icon": "Flame",
+      "accentColor": "#EC4899",
+      "packPath": "./data/packs/demon-slayer.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "bleach",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "بليتش",
+      "descriptionAr": "مجتمع الأرواح والزانباكتو والبانكاي والقادة",
+      "icon": "Award",
+      "accentColor": "#F59E0B",
+      "packPath": "./data/packs/bleach.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "detective-conan",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "المحقق كونان",
+      "descriptionAr": "الألغاز والمنظمة السوداء والشخصيات والتحقيقات الذكية",
+      "icon": "Compass",
+      "accentColor": "#3B82F6",
+      "packPath": "./data/packs/detective-conan.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "pokemon",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "بوكيمون",
+      "descriptionAr": "تحديات الظل الأسود الشفاف وأنواع البوكيمون والتطورات والأساطير",
+      "icon": "Sparkles",
+      "accentColor": "#FACC15",
+      "isVisual": true,
+      "liveSource": "pokeapi",
+      "packPath": "./data/packs/pokemon.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "minecraft",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "ماينكرافت",
+      "descriptionAr": "المخلوقات والبيئات والصناعة والريدستون والأبعاد",
+      "icon": "Gamepad2",
+      "accentColor": "#22C55E",
+      "packPath": "./data/packs/minecraft.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "fortnite",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "فورتنايت",
+      "descriptionAr": "المواسم والمناطق الشهيرة والأسلحة وآليات البناء والأحداث",
+      "icon": "Rocket",
+      "accentColor": "#3B82F6",
+      "packPath": "./data/packs/fortnite.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "fifa-eafc",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "فيفا و EA FC",
+      "descriptionAr": "تاريخ السلسلة والتقييمات وأطوار اللعب والبطولات",
+      "icon": "Trophy",
+      "accentColor": "#10B981",
+      "packPath": "./data/packs/fifa-eafc.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "call-of-duty",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "كول أوف ديوتي",
+      "descriptionAr": "الخرائط الكلاسيكية وطور الزومبي والأسلحة وقصص السلسلة",
+      "icon": "ShieldCheck",
+      "accentColor": "#EF4444",
+      "packPath": "./data/packs/call-of-duty.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "souls-openworld",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "ألعاب السولز والعالم المفتوح",
+      "descriptionAr": "إلدن رينغ ودارك سولز وزيلدا وريد ديد وويتشر",
+      "icon": "Compass",
+      "accentColor": "#A855F7",
+      "packPath": "./data/packs/souls-openworld.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "letters-general",
+      "groupId": "letters",
+      "groupTitleAr": "حروف",
+      "titleAr": "حروف عام",
+      "descriptionAr": "أسئلة ثقافية وعلمية وجغرافية تبدأ إجابتها بالحرف الظاهر",
+      "icon": "Languages",
+      "accentColor": "#06B6D4",
+      "packPath": "./data/packs/letters-general.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "letters-islamic",
+      "groupId": "letters",
+      "groupTitleAr": "حروف",
+      "titleAr": "حروف إسلامي",
+      "descriptionAr": "أنبياء وصحابة وسور ومعالم إسلامية تبدأ بالحرف المحدد",
+      "icon": "BookOpen",
+      "accentColor": "#10B981",
+      "packPath": "./data/packs/letters-islamic.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "letters-football",
+      "groupId": "letters",
+      "groupTitleAr": "حروف",
+      "titleAr": "حروف كروية",
+      "descriptionAr": "نجوم كرة القدم والأندية والملاعب تبدأ بالحرف المحدد",
+      "icon": "Trophy",
+      "accentColor": "#3B82F6",
+      "packPath": "./data/packs/letters-football.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "letters-anime",
+      "groupId": "letters",
+      "groupTitleAr": "حروف",
+      "titleAr": "حروف أنمي",
+      "descriptionAr": "شخصيات وتقنيات وعوالم الأنمي تبدأ بالحرف المحدد",
+      "icon": "Flame",
+      "accentColor": "#8B5CF6",
+      "packPath": "./data/packs/letters-anime.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "letters-scrambled",
+      "groupId": "letters",
+      "groupTitleAr": "حروف",
+      "titleAr": "حروف مخربطة",
+      "descriptionAr": "رتّب الحروف المبعثرة بمساعدة التلميح الذكي لاكتشاف الكلمة",
+      "icon": "Brain",
+      "accentColor": "#F59E0B",
+      "packPath": "./data/packs/letters-scrambled.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "charades-general",
+      "groupId": "charades",
+      "groupTitleAr": "ولا كلمة",
+      "titleAr": "ولا كلمة عام",
+      "descriptionAr": "مهن وأفعال يومية وأشياء وأمثال شعبية للتمثيل الصامت",
+      "icon": "Drama",
+      "accentColor": "#EC4899",
+      "packPath": "./data/packs/charades-general.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "charades-anime",
+      "groupId": "charades",
+      "groupTitleAr": "ولا كلمة",
+      "titleAr": "ولا كلمة أنمي",
+      "descriptionAr": "شخصيات وحركات ومشاهد أنمي شهيرة للتمثيل بالإشارة",
+      "icon": "Flame",
+      "accentColor": "#8B5CF6",
+      "packPath": "./data/packs/charades-anime.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "charades-sports",
+      "groupId": "charades",
+      "groupTitleAr": "ولا كلمة",
+      "titleAr": "ولا كلمة رياضة",
+      "descriptionAr": "رياضات واحتفالات شهيرة وإشارات الحكام وحركات رياضية",
+      "icon": "Trophy",
+      "accentColor": "#3B82F6",
+      "packPath": "./data/packs/charades-sports.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "charades-gaming",
+      "groupId": "charades",
+      "groupTitleAr": "ولا كلمة",
+      "titleAr": "ولا كلمة ألعاب",
+      "descriptionAr": "ألعاب شهيرة وحركات داخل اللعب وشخصيات ألعاب للتمثيل الصامت",
+      "icon": "Gamepad2",
+      "accentColor": "#6366F1",
+      "packPath": "./data/packs/charades-gaming.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "general-knowledge",
+      "groupId": "general",
+      "groupTitleAr": "معلومات عامة وجلسات عائلية",
+      "titleAr": "معلومات عامة",
+      "descriptionAr": "ثقافة عامة متنوعة وحقائق عالمية واختراعات ومعلومات يومية شيّقة",
+      "icon": "Sparkles",
+      "accentColor": "#F43F5E",
+      "packPath": "./data/packs/general-knowledge.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "jordan",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
+      "titleAr": "الأردن",
+      "descriptionAr": "محافظات الأردن وتاريخه ومعالم البتراء وجرش ووادي رم وتراثه وجغرافيته",
+      "icon": "Landmark",
+      "accentColor": "#D97706",
+      "packPath": "./data/packs/jordan.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     }
   ]

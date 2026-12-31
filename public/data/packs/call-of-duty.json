@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "call-of-duty",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "كول أوف ديوتي",
+    "descriptionAr": "الخرائط الكلاسيكية وطور الزومبي والأسلحة وقصص السلسلة",
+    "icon": "ShieldCheck",
+    "accentColor": "#EF4444"
+  },
+  "questions": [
+    {
+      "uid": 751,
+      "slug": "call-of-duty-publisher-activision",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الشركة الأمريكية الناشرة لسلسلة ألعاب «كول أوف ديوتي» (Call of Duty) منذ إطلاق جزئها الأول عام 2003؟",
+      "answerAr": "أكتيفيجن (Activision)",
+      "acceptedAnswers": [
+        "أكتيفيجن (Activision)",
+        "أكتيفيجن",
+        "أكتيفجن",
+        "Activision"
+      ],
+      "choicesAr": [
+        "إلكترونيك آرتس (EA)",
+        "يوبيسوفت (Ubisoft)",
+        "أكتيفيجن (Activision)",
+        "تيك-تو (Take-Two)"
+      ],
+      "hintsAr": [
+        "اندمجت في عام 2008 مع «بليزارد» قبل أن تستحوذ عليها مايكروسوفت في عام 2023.",
+        "تشرف على نشر أجزاء مودرن وارفير وبلاك أوبس ووارزون وكول أوف ديوتي موبايل."
+      ],
+      "source": "Activision / Call of Duty"
+    },
+    {
+      "uid": 752,
+      "slug": "call-of-duty-captain-price",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من هو القائد البريطاني الشهير ذو الشارب والقبعة العسكرية الذي يُعد الشخصية الأيقونية الأبرز في سلسلة «مودرن وارفير» (Modern Warfare)؟",
+      "answerAr": "الكابتن برايس",
+      "acceptedAnswers": [
+        "الكابتن برايس",
+        "كابتن برايس",
+        "جون برايس",
+        "برايس",
+        "Captain Price",
+        "Price"
+      ],
+      "choicesAr": [
+        "أليكس ميسون",
+        "فرانك وودز",
+        "فيكتور ريزنوف",
+        "الكابتن برايس"
+      ],
+      "hintsAr": [
+        "يقود فرقة النخبة «Task Force 141» واشتهر بمهمة التسلل الكلاسيكية في بريبيات.",
+        "اسمه الأول «جون» وظهر في الثلاثية الأصلية وكذلك في سلسلة الريبوت الحديثة."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 753,
+      "slug": "call-of-duty-ghost-mask",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "ما اللقب الحربي الشهير للملازم البريطاني «سايمون رايلي» في سلسلة مودرن وارفير، والذي يشتهر بارتداء قناع عليه رسمة جمجمة؟",
+      "answerAr": "غوست (Ghost)",
+      "acceptedAnswers": [
+        "غوست (Ghost)",
+        "غوست",
+        "جوست",
+        "الشبح",
+        "Ghost"
+      ],
+      "choicesAr": [
+        "غوست (Ghost)",
+        "سوب (Soap)",
+        "غاز (Gaz)",
+        "روتش (Roach)"
+      ],
+      "hintsAr": [
+        "ظهر لأول مرة في «Modern Warfare 2» عام 2009 واكتسب شعبية هائلة بين اللاعبين.",
+        "يعني لقبه الحربي بالإنجليزية «الشبح» ويلبسه دائماً مع نظارة شمسية أو قناع أسود."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 754,
+      "slug": "call-of-duty-nuketown-map",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الخريطة الصغيرة الشهيرة في سلسلة «بلاك أوبس» (Black Ops) المصممة على هيئة حي سكني من الخمسينيات مخصّص لتجارب الانفجارات النووية؟",
+      "answerAr": "نيوكتاون (Nuketown)",
+      "acceptedAnswers": [
+        "نيوكتاون (Nuketown)",
+        "نيوكتاون",
+        "نيوك تاون",
+        "Nuketown"
+      ],
+      "choicesAr": [
+        "رست (Rust)",
+        "نيوكتاون (Nuketown)",
+        "شيبمنت (Shipment)",
+        "تيرمينال (Terminal)"
+      ],
+      "hintsAr": [
+        "تضم منزلين متقابلين تتوسطهما حافلة وشاحنة وتنتشر فيها دُمى عرض بشرية (Mannequins).",
+        "أُعيد تصميمها وظهرت في كل جزء تقريباً من سلسلة Black Ops منذ عام 2010."
+      ],
+      "source": "Activision / Treyarch"
+    },
+    {
+      "uid": 755,
+      "slug": "call-of-duty-warzone-br",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم لعبة «باتل رويال» (Battle Royale) المجانية الشهيرة التابعة لسلسلة كول أوف ديوتي والتي أُطلقت عام 2020؟",
+      "answerAr": "وارزون (Warzone)",
+      "acceptedAnswers": [
+        "وارزون (Warzone)",
+        "وارزون",
+        "وورزون",
+        "Warzone",
+        "Call of Duty Warzone"
+      ],
+      "choicesAr": [
+        "بلاك أوت (Blackout)",
+        "فايرستورم (Firestorm)",
+        "وارزون (Warzone)",
+        "غراوند وار (Ground War)"
+      ],
+      "hintsAr": [
+        "تدعم اللعب المشترك بين الحاسوب والكونسول وقدمت لأول مرة فكرة العودة للمباراة عبر «الغولاغ».",
+        "تعني ترجمة اسمها بالإنجليزية «منطقة الحرب»."
+      ],
+      "source": "Activision / Call of Duty"
+    },
+    {
+      "uid": 756,
+      "slug": "call-of-duty-shipment-map",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الخريطة المصغّرة والفوضوية الشهيرة في سلسلة مودرن وارفير التي تتكوّن من حاويات شحن متراصة داخل ساحة مربعة ضيقة؟",
+      "answerAr": "شيبمنت (Shipment)",
+      "acceptedAnswers": [
+        "شيبمنت (Shipment)",
+        "شيبمنت",
+        "شيبمينت",
+        "Shipment"
+      ],
+      "choicesAr": [
+        "كراش (Crash)",
+        "هاي جاكد (Hijacked)",
+        "فايرينغ رينج (Firing Range)",
+        "شيبمنت (Shipment)"
+      ],
+      "hintsAr": [
+        "تُعد الخيار المفضّل للاعبين لرفع مستويات الأسلحة وفتح ألوان التمويه (Camos) بسرعة قياسية.",
+        "ظهرت لأول مرة في Call of Duty 4 عام 2007 وأُعيدت في عدة إصدارات لاحقة."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 757,
+      "slug": "call-of-duty-soap-mactavish",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اللقب الحربي الشهير للجندي الإسكتلندي «جون ماكتافيش» بطل سلسلة مودرن وارفير ورفيق الكابتن برايس المقرّب؟",
+      "answerAr": "سوب (Soap)",
+      "acceptedAnswers": [
+        "سوب (Soap)",
+        "سوب",
+        "صابون",
+        "Soap",
+        "Soap MacTavish"
+      ],
+      "choicesAr": [
+        "سوب (Soap)",
+        "غوست (Ghost)",
+        "يوري (Yuri)",
+        "ساندمان (Sandman)"
+      ],
+      "hintsAr": [
+        "بدأ مجنّداً جديداً في Call of Duty 4 وسخر منه الكابتن برايس عند سماعه لقبه لأول مرة.",
+        "يتميز بقصّة شعر «الموهوك» وتعني ترجمة لقبه الحربي بالإنجليزية «الصابون»."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 758,
+      "slug": "call-of-duty-domination-flags",
+      "difficulty": 200,
+      "mode": "closest_wins",
+      "promptAr": "في طور اللعب الجماعي الكلاسيكي «السيطرة» (Domination) بكول أوف ديوتي، كم عدد الأعلام (النقاط) التي يتنافس الفريقان على احتلالها في الخريطة؟",
+      "answerAr": "3",
+      "acceptedAnswers": [
+        "3",
+        "٣",
+        "3 أعلام",
+        "ثلاثة أعلام",
+        "ثلاثة"
+      ],
+      "choicesAr": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "numericAnswer": 3,
+      "numericUnitAr": "أعلام",
+      "hintsAr": [
+        "تُرمز لها بالحروف اللاتينية الأولى المتتالية: A وB وC.",
+        "غالباً ما تدور أعنف المواجهات حول العلم الأوسط لضمان كسب نقطتين كل ثانية."
+      ],
+      "source": "Activision / Call of Duty"
+    },
+    {
+      "uid": 759,
+      "slug": "call-of-duty-rust-1v1",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "أي خريطة صحراوية صغيرة تتوسطها منصة برج نفطي معدني في «Modern Warfare 2» (2009) أصبحت الرمز الأشهر لتحديات 1 ضد 1؟",
+      "answerAr": "رست (Rust)",
+      "acceptedAnswers": [
+        "رست (Rust)",
+        "رست",
+        "راست",
+        "Rust"
+      ],
+      "choicesAr": [
+        "كراش (Crash)",
+        "هاي رايز (Highrise)",
+        "رست (Rust)",
+        "سكراب يارد (Scrapyard)"
+      ],
+      "hintsAr": [
+        "اشتُهرت بعبارة «1v1 me on ...» بين لاعبي القناصة وتحديات الـ Quickscope.",
+        "يعني اسمها بالإنجليزية «الصدأ» وتتميز بلونها الرملي البرتقالي."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 760,
+      "slug": "call-of-duty-search-and-destroy",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في أي طور لعب جماعي تكتيكي بكول أوف ديوتي لا يوجد إعادة ظهور (Respawn) خلال الجولة الواحدة، ويتنافس الفريقان على زرع قنبلة أو إبطالها؟",
+      "answerAr": "البحث والتدمير (Search & Destroy)",
+      "acceptedAnswers": [
+        "البحث والتدمير (Search & Destroy)",
+        "البحث والتدمير",
+        "سيرش آند ديستروي",
+        "سيرش",
+        "Search & Destroy",
+        "Search and Destroy",
+        "S&D"
+      ],
+      "choicesAr": [
+        "مباراة الموت الجماعية (Team Deathmatch)",
+        "النقطة الحصينة (Hardpoint)",
+        "تأكيد القتل (Kill Confirmed)",
+        "البحث والتدمير (Search & Destroy)"
+      ],
+      "hintsAr": [
+        "يُعد من الأركان الأساسية في بطولات الرياضات الإلكترونية الرسمية لـ Call of Duty League.",
+        "يتبادل الفريقان أدوار الهجوم والدفاع على موقعين هما A وB حتى يفوز أحدهما بست جولات."
+      ],
+      "source": "Activision / Call of Duty"
+    },
+    {
+      "uid": 761,
+      "slug": "call-of-duty-treyarch-zombies",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الاستوديو المطوّر لسلسلة «بلاك أوبس» (Black Ops) والذي ابتكر طور «الزومبي» (Zombies) لأول مرة في لعبة «World at War» عام 2008؟",
+      "answerAr": "تريارك (Treyarch)",
+      "acceptedAnswers": [
+        "تريارك (Treyarch)",
+        "تريارك",
+        "تريآرك",
+        "Treyarch"
+      ],
+      "choicesAr": [
+        "تريارك (Treyarch)",
+        "إنفينيتي وارد (Infinity Ward)",
+        "سليدجهامر (Sledgehammer)",
+        "رايفن سوفتوير (Raven Software)"
+      ],
+      "hintsAr": [
+        "يقع مقره في سانتا مونيكا بولاية كاليفورنيا وصمّم خريطة «نيوكتاون» الشهيرة.",
+        "بدأ طور الزومبي فيه كمشروع جانبي صغير لفريق محدود قبل أن يصبح من أشهر أطوار الألعاب."
+      ],
+      "source": "Activision / Treyarch"
+    },
+    {
+      "uid": 762,
+      "slug": "call-of-duty-infinity-ward-mw",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الاستوديو الذي أسّس سلسلة كول أوف ديوتي بإطلاق الجزء الأول عام 2003 وطوّر ثلاثية «مودرن وارفير» (Modern Warfare) الأصلية؟",
+      "answerAr": "إنفينيتي وارد (Infinity Ward)",
+      "acceptedAnswers": [
+        "إنفينيتي وارد (Infinity Ward)",
+        "إنفينيتي وارد",
+        "انفينيتي وارد",
+        "Infinity Ward"
+      ],
+      "choicesAr": [
+        "تريارك (Treyarch)",
+        "إنفينيتي وارد (Infinity Ward)",
+        "سليدجهامر (Sledgehammer)",
+        "هاي مون (High Moon)"
+      ],
+      "hintsAr": [
+        "طوّر أيضاً نسخة Modern Warfare (2019) التي قدّمت محرك السلسلة الجديد ولعبة Warzone.",
+        "تتضمن كلمته الأولى معنى «اللانهاية» بالإنجليزية."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 763,
+      "slug": "call-of-duty-pack-a-punch",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في طور «الزومبي» (Zombies)، ما اسم الآلة الشهيرة التي يضع فيها اللاعب سلاحه مقابل 5000 نقطة لترقيته وزيادة قوته وذخيرته وتغيير اسمه؟",
+      "answerAr": "باك-آ-بانتش (Pack-a-Punch)",
+      "acceptedAnswers": [
+        "باك-آ-بانتش (Pack-a-Punch)",
+        "باك آ بانتش",
+        "باك ابانش",
+        "باك بانش",
+        "Pack-a-Punch",
+        "Pack a Punch"
+      ],
+      "choicesAr": [
+        "الصندوق الغامض (Mystery Box)",
+        "محطة الصياغة (Crafting Table)",
+        "باك-آ-بانتش (Pack-a-Punch)",
+        "آلة الدرع (Armor Station)"
+      ],
+      "hintsAr": [
+        "ظهرت لأول مرة في خريطة «دير ريزه» (Der Riese) بلعبة World at War عام 2009.",
+        "تمنح السلاح تمويهاً لامعاً متوهجاً وتضاعف ضرره لمواجهة الجولات العالية."
+      ],
+      "source": "Activision / Treyarch Zombies"
+    },
+    {
+      "uid": 764,
+      "slug": "call-of-duty-ray-gun-wonder",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم «السلاح العجيب» (Wonder Weapon) الأيقوني ذي التصميم الفضائي الكلاسيكي الذي يطلق أشعة خضراء متفجرة ويظهر في معظم خرائط طور الزومبي؟",
+      "answerAr": "راي غن (Ray Gun)",
+      "acceptedAnswers": [
+        "راي غن (Ray Gun)",
+        "راي غن",
+        "راي قن",
+        "Ray Gun"
+      ],
+      "choicesAr": [
+        "ثندر غن (Thundergun)",
+        "وندر وافي (Wunderwaffe)",
+        "آيس ستاف (Ice Staff)",
+        "راي غن (Ray Gun)"
+      ],
+      "hintsAr": [
+        "لونه أحمر ورمادي ويُحصل عليه غالباً من «الصندوق الغامض» (Mystery Box) بالحظ.",
+        "يجب الحذر عند إطلاقه من مسافة قريبة جداً لأن انفجاره قد يُلحق ضرراً باللاعب نفسه."
+      ],
+      "source": "Activision / Treyarch Zombies"
+    },
+    {
+      "uid": 765,
+      "slug": "call-of-duty-juggernog-perk",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في طور الزومبي بكول أوف ديوتي، أي ميزة (Perk) حمراء شهيرة ترفع قدرة تحمّل اللاعب وصحته القصوى بشكل كبير لتجنب السقوط السريع؟",
+      "answerAr": "جاغرنوغ (Juggernog)",
+      "acceptedAnswers": [
+        "جاغرنوغ (Juggernog)",
+        "جاغرنوغ",
+        "جقرنوق",
+        "جغرنوغ",
+        "Juggernog"
+      ],
+      "choicesAr": [
+        "جاغرنوغ (Juggernog)",
+        "سبيد كولا (Speed Cola)",
+        "كويك ريفايف (Quick Revive)",
+        "ستامين-أب (Stamin-Up)"
+      ],
+      "hintsAr": [
+        "تُعد عادةً أول ميزة يسارع اللاعبون لشرائها (بتكلفة 2500 نقطة في الأجزاء الكلاسيكية).",
+        "تحمل أيقونتها الحمراء رمز رصاصة بيضاء داخل علامة زائد."
+      ],
+      "source": "Activision / Treyarch Zombies"
+    },
+    {
+      "uid": 766,
+      "slug": "call-of-duty-terminal-airport",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في أي موقع تدور أحداث الخريطة الكلاسيكية الشهيرة «تيرمينال» (Terminal) التي ظهرت لأول مرة في «Modern Warfare 2» عام 2009؟",
+      "answerAr": "مطار مدني وطائرة ركاب",
+      "acceptedAnswers": [
+        "مطار مدني وطائرة ركاب",
+        "مطار مدني",
+        "مطار",
+        "المطار",
+        "Airport"
+      ],
+      "choicesAr": [
+        "حاملة طائرات حربية",
+        "مطار مدني وطائرة ركاب",
+        "محطة قطارات جبلية",
+        "سفينة سياحية فاخرة"
+      ],
+      "hintsAr": [
+        "تضم بوابات صعود وممرات تفتيش أمني ومتجر كتب وساحة مدرّج مفتوح خارج الصالة.",
+        "أُعيدت الخريطة بتصميم محدث في Modern Warfare 3 (2011) وModern Warfare III (2023)."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 767,
+      "slug": "call-of-duty-hijacked-yacht",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الخريطة الشهيرة في «Black Ops II» التي تدور أحداثها بالكامل على متن يخت بحري فاخر وسط المحيط؟",
+      "answerAr": "هاي جاكد (Hijacked)",
+      "acceptedAnswers": [
+        "هاي جاكد (Hijacked)",
+        "هاي جاكد",
+        "هايجاكد",
+        "Hijacked"
+      ],
+      "choicesAr": [
+        "ستاند أوف (Standoff)",
+        "ريد (Raid)",
+        "هاي جاكد (Hijacked)",
+        "إكسبرس (Express)"
+      ],
+      "hintsAr": [
+        "تتميز بتصميم متناظر تماماً يضم مسبحاً وحوض جاكوزي وممراً سفلياً يربط طرفي السفينة.",
+        "ظهرت أيضاً في لعبة كول أوف ديوتي: موبايل وأعيدت في Black Ops Cold War."
+      ],
+      "source": "Activision / Treyarch"
+    },
+    {
+      "uid": 768,
+      "slug": "call-of-duty-warzone-gulag",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "في لعبة «وارزون» (Warzone)، ما اسم الساحة القتالية الفردية (1 ضد 1) التي يُنقل إليها اللاعب بعد إقصائه لأول مرة ليفوز بفرصة العودة مجاناً للخريطة؟",
+      "answerAr": "الغولاغ (The Gulag)",
+      "acceptedAnswers": [
+        "الغولاغ (The Gulag)",
+        "الغولاغ",
+        "غولاغ",
+        "جولاغ",
+        "The Gulag",
+        "Gulag"
+      ],
+      "choicesAr": [
+        "محطة الشراء (Buy Station)",
+        "القفص الحديدي (Iron Cage)",
+        "برج المراقبة (Watchtower)",
+        "الغولاغ (The Gulag)"
+      ],
+      "hintsAr": [
+        "ينتظر فيها اللاعبون المقصيّون دورهم في الأعلى، ويمكنهم رمي الحجارة على المتبارين بالأسفل.",
+        "فكرة مبتكرة ميّزت باتل رويال كول أوف ديوتي عن منافسيها منذ إطلاقها عام 2020."
+      ],
+      "source": "Activision / Call of Duty Warzone"
+    },
+    {
+      "uid": 769,
+      "slug": "call-of-duty-gun-game-mode",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في أي طور لعب جماعي ترفيهي بكول أوف ديوتي يبدأ الجميع بمسدس بسيط، ثم يتغيّر سلاح اللاعب تلقائياً إلى السلاح التالي في قائمة محددة مع كل إقصاء يحققه؟",
+      "answerAr": "لعبة الأسلحة (Gun Game)",
+      "acceptedAnswers": [
+        "لعبة الأسلحة (Gun Game)",
+        "لعبة الأسلحة",
+        "غن غيم",
+        "جن جيم",
+        "Gun Game"
+      ],
+      "choicesAr": [
+        "لعبة الأسلحة (Gun Game)",
+        "الكل ضد الكل (Free-for-All)",
+        "العصي والحجارة (Sticks and Stones)",
+        "طلقة في الحجرة (One in the Chamber)"
+      ],
+      "hintsAr": [
+        "يُرجع الضرب بالسكين (Melee) خصمك درجة واحدة إلى الوراء في ترتيب القائمة.",
+        "يفوز بالمباراة أول لاعب ينجح في الإقصاء بالسلاح الأخير في القائمة (عادةً سكين الرمي أو القتالي)."
+      ],
+      "source": "Activision / Call of Duty"
+    },
+    {
+      "uid": 770,
+      "slug": "call-of-duty-task-force-141",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما الرقم الشهير الذي تحمله وحدة النخبة العسكرية «Task Force ...» التي تضم الكابتن برايس وسوب وغوست في سلسلة مودرن وارفير؟",
+      "answerAr": "141",
+      "acceptedAnswers": [
+        "141",
+        "١٤١",
+        "Task Force 141",
+        "فرقة المهام 141"
+      ],
+      "choicesAr": [
+        "101",
+        "141",
+        "404",
+        "711"
+      ],
+      "hintsAr": [
+        "رقم متناظر من ثلاث خانات يقرأ من اليمين واليسار بالطريقة نفسها.",
+        "أسّس هذه الفرقة الدولية الكابتن برايس والجنرال شيبرد في قصة Modern Warfare 2."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 771,
+      "slug": "call-of-duty-first-game-year",
+      "difficulty": 600,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام صدر الجزء الأول الأصلي من سلسلة «كول أوف ديوتي» (Call of Duty) على الحاسوب الشخصي؟",
+      "answerAr": "2003",
+      "acceptedAnswers": [
+        "2003",
+        "٢٠٠٣",
+        "عام 2003"
+      ],
+      "choicesAr": [
+        "2001",
+        "2005",
+        "2003",
+        "2007"
+      ],
+      "numericAnswer": 2003,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "طوّره استوديو إنفينيتي وارد وتناول ثلاث حملات من الحرب العالمية الثانية (أمريكية وبريطانية وسوفيتية).",
+        "صدر قبل الجزء الرابع «Modern Warfare» (2007) بأربع سنوات بالضبط."
+      ],
+      "source": "Activision Official History"
+    },
+    {
+      "uid": 772,
+      "slug": "call-of-duty-alex-mason-numbers",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو بطل الجزء الأول من «Call of Duty: Black Ops» (2010) الذي يُستجوب طوال القصة داخل غرفة مغلقة حول «الأرقام الغامضة» في ذاكرته؟",
+      "answerAr": "أليكس ميسون",
+      "acceptedAnswers": [
+        "أليكس ميسون",
+        "اليكس ميسون",
+        "ميسون",
+        "Alex Mason",
+        "Mason"
+      ],
+      "choicesAr": [
+        "فرانك وودز",
+        "جيسون هدسون",
+        "راسل أدلر",
+        "أليكس ميسون"
+      ],
+      "hintsAr": [
+        "كان ضابطاً في وكالة الاستخبارات الأمريكية، وتناول الجزء الثاني من السلسلة قصة ابنه «ديفيد».",
+        "تتكرر في اللعبة العبارة الشهيرة: «ما معنى الأرقام؟»."
+      ],
+      "source": "Activision / Treyarch Black Ops"
+    },
+    {
+      "uid": 773,
+      "slug": "call-of-duty-verdansk-original-map",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم المدينة الخيالية التي كانت الخريطة الأولى والأشهر عند إطلاق «كول أوف ديوتي: وارزون» (Warzone) في مارس 2020؟",
+      "answerAr": "فيردانسك (Verdansk)",
+      "acceptedAnswers": [
+        "فيردانسك (Verdansk)",
+        "فيردانسك",
+        "فردانسك",
+        "Verdansk"
+      ],
+      "choicesAr": [
+        "فيردانسك (Verdansk)",
+        "كالديرا (Caldera)",
+        "المزرة (Al Mazrah)",
+        "أورزيكستان (Urzikstan)"
+      ],
+      "hintsAr": [
+        "اشتهرت بمواقع لا تُنسى مثل «سوبرستور» (Superstore) والملعب (Stadium) والمطار والسد.",
+        "بقيت الخريطة الأساسية لأكثر من عام ونصف وحظيت بشعبية جارفة خلال عام 2020."
+      ],
+      "source": "Activision / Call of Duty Warzone"
+    },
+    {
+      "uid": 774,
+      "slug": "call-of-duty-nacht-der-untoten",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم أول خريطة في تاريخ طور «الزومبي» بكول أوف ديوتي والتي فُتحت كمفاجأة للاعبين بعد إنهاء طور القصة في «World at War» عام 2008؟",
+      "answerAr": "ناخت دير أونتوتن (Nacht der Untoten)",
+      "acceptedAnswers": [
+        "ناخت دير أونتوتن (Nacht der Untoten)",
+        "ناخت دير أونتوتن",
+        "Nacht der Untoten"
+      ],
+      "choicesAr": [
+        "كينو دير توتن (Kino der Toten)",
+        "ناخت دير أونتوتن (Nacht der Untoten)",
+        "دير ريزه (Der Riese)",
+        "أوريجينز (Origins)"
+      ],
+      "hintsAr": [
+        "تدور داخل مبنى مهجور صغير من طابقين دون آلات ميزات (Perks) أو آلة ترقية.",
+        "تعني ترجمة اسمها بالألمانية «ليلة الموتى الأحياء»."
+      ],
+      "source": "Activision / Treyarch Zombies"
+    },
+    {
+      "uid": 775,
+      "slug": "call-of-duty-sledgehammer-aw",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الاستوديو الثالث الرئيسي في دورة تطوير كول أوف ديوتي والذي قاد تطوير أجزاء مثل «Advanced Warfare» و«WWII» و«Vanguard»؟",
+      "answerAr": "سليدجهامر غيمز (Sledgehammer Games)",
+      "acceptedAnswers": [
+        "سليدجهامر غيمز (Sledgehammer Games)",
+        "سليدجهامر غيمز",
+        "سليدجهامر",
+        "Sledgehammer Games",
+        "Sledgehammer"
+      ],
+      "choicesAr": [
+        "رايفن سوفتوير (Raven Software)",
+        "بينوكس (Beenox)",
+        "سليدجهامر غيمز (Sledgehammer Games)",
+        "نيفرسوفت (Neversoft)"
+      ],
+      "hintsAr": [
+        "شارك سابقاً مع إنفينيتي وارد في تطوير Modern Warfare 3 عام 2011 ثم تولّى Modern Warfare III عام 2023.",
+        "يحمل شعاره صورة مطرقة ثقيلة، وهو معنى اسمه بالإنجليزية."
+      ],
+      "source": "Activision / Sledgehammer Games"
+    },
+    {
+      "uid": 776,
+      "slug": "call-of-duty-tactical-nuke-streak",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة «Modern Warfare 2» الأصلية عام 2009، كم عدد الإقصاءات المتتالية (Killstreak) المطلوب لإطلاق «القنبلة النووية التكتيكية» (Tactical Nuke) وإنهاء المباراة فوراً؟",
+      "answerAr": "25 إقصاءً متتالياً",
+      "acceptedAnswers": [
+        "25 إقصاءً متتالياً",
+        "25",
+        "٢٥",
+        "خمس وعشرون",
+        "خمسة وعشرون"
+      ],
+      "choicesAr": [
+        "15 إقصاءً متتالياً",
+        "20 إقصاءً متتالياً",
+        "30 إقصاءً متتالياً",
+        "25 إقصاءً متتالياً"
+      ],
+      "hintsAr": [
+        "يمكن فيها أن تُحتسب إقصاءات الطائرات والمروحيات مثل Harrier وChopper Gunner نحو هذا الرقم.",
+        "يبدأ بعدها عدّ تنازلي مدته 10 ثوانٍ ثم يُعلن فوز فريق اللاعب فوراً مهما كانت النتيجة."
+      ],
+      "source": "Activision / Infinity Ward (MW2 2009)"
+    },
+    {
+      "uid": 777,
+      "slug": "call-of-duty-crash-helicopter",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم الخريطة الكلاسيكية في «Call of Duty 4: Modern Warfare» التي تدور في بلدة صحراوية يتوسطها حطام مروحية عسكرية ساقطة؟",
+      "answerAr": "كراش (Crash)",
+      "acceptedAnswers": [
+        "كراش (Crash)",
+        "كراش",
+        "Crash"
+      ],
+      "choicesAr": [
+        "كراش (Crash)",
+        "باك لوت (Backlot)",
+        "كروس فاير (Crossfire)",
+        "فيكانت (Vacant)"
+      ],
+      "hintsAr": [
+        "تشتهر بمبنى من ثلاثة طوابق يطل على الساحة الوسطى ويشهد معارك حامية للسيطرة على السطح.",
+        "يعني اسمها بالإنجليزية «التحطّم» في إشارة مباشرة إلى المروحية الساقطة في وسطها."
+      ],
+      "source": "Activision / Infinity Ward"
+    },
+    {
+      "uid": 778,
+      "slug": "call-of-duty-speed-cola-effect",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في طور الزومبي بكول أوف ديوتي، ما الفائدة الأساسية لميزة «سبيد كولا» (Speed Cola) ذات اللون الأخضر؟",
+      "answerAr": "تسريع إعادة تعبئة السلاح (Reload)",
+      "acceptedAnswers": [
+        "تسريع إعادة تعبئة السلاح (Reload)",
+        "تسريع إعادة التعبئة",
+        "تسريع التعمير",
+        "Faster Reload"
+      ],
+      "choicesAr": [
+        "زيادة سرعة الركض",
+        "تسريع إعادة تعبئة السلاح (Reload)",
+        "مضاعفة نقاط القتل",
+        "تقليل ضرر الانفجارات"
+      ],
+      "hintsAr": [
+        "تُعرف أيضاً في الأجزاء الأقدم باسم «خفة اليد» (Sleight of Hand) وتحمل أيقونة مخزن رصاص أخضر.",
+        "تساعد أيضاً على إصلاح الألواح الخشبية للنوافذ بسرعة مضاعفة في الأجزاء الكلاسيكية."
+      ],
+      "source": "Activision / Treyarch Zombies"
+    },
+    {
+      "uid": 779,
+      "slug": "call-of-duty-frank-woods",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو الجندي الأمريكي الصلب والرفيق المقرّب لأليكس ميسون في سلسلة «بلاك أوبس»، والذي يظهر بمظهره الشهير رابطاً عصابة حول رأسه؟",
+      "answerAr": "فرانك وودز",
+      "acceptedAnswers": [
+        "فرانك وودز",
+        "وودز",
+        "الرقيب وودز",
+        "Frank Woods",
+        "Woods"
+      ],
+      "choicesAr": [
+        "فيكتور ريزنوف",
+        "ديفيد ميسون",
+        "فرانك وودز",
+        "غريغوري ويفر"
+      ],
+      "hintsAr": [
+        "ظهر في Black Ops الأولى والثانية وCold War وBlack Ops 6.",
+        "تولى رعاية «ديفيد» ابن صديقه المقرب بعد الأحداث الدرامية في بنما."
+      ],
+      "source": "Activision / Treyarch Black Ops"
+    },
+    {
+      "uid": 780,
+      "slug": "call-of-duty-cod-mobile-timi",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "في عام 2019، ما اسم الاستوديو الصيني التابع لشركة «تنسنت» (Tencent) الذي طوّر لعبة «كول أوف ديوتي: موبايل» (Call of Duty: Mobile)؟",
+      "answerAr": "تيمي ستوديو غروب (TiMi Studio Group)",
+      "acceptedAnswers": [
+        "تيمي ستوديو غروب (TiMi Studio Group)",
+        "تيمي ستوديوز",
+        "تيمي",
+        "TiMi Studio Group",
+        "TiMi"
+      ],
+      "choicesAr": [
+        "لايتسبيد (Lightspeed)",
+        "ميهويو (miHoYo)",
+        "نيت إيز (NetEase)",
+        "تيمي ستوديو غروب (TiMi Studio Group)"
+      ],
+      "hintsAr": [
+        "طوّر الاستوديو نفسه ألعاب هواتف عالمية كبرى مثل Honor of Kings وPokémon UNITE.",
+        "تجاوزت لعبته على الهواتف مئات الملايين من التحميلات منذ إطلاقها في أكتوبر 2019."
+      ],
+      "source": "Activision / TiMi Studio Group"
+    }
+  ]
+}

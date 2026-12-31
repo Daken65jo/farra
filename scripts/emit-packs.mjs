@@ -20,13 +20,28 @@ const GROUPS = [
 ];
 
 async function main() {
-  const [g12, g34, g56] = await Promise.all([
+  // Keep original 28 packs first so existing UIDs 1..420 remain 100% stable
+  const [g12, g34, g56, bAnime1, bAnime2, bGaming, bLetters, bCharadesExtra] = await Promise.all([
     import('./data/group1-2.mjs'),
     import('./data/group3-4.mjs'),
     import('./data/group5-6.mjs'),
+    import('./data/batch-b-anime-1.mjs'),
+    import('./data/batch-b-anime-2.mjs'),
+    import('./data/batch-b-gaming.mjs'),
+    import('./data/batch-b-letters.mjs'),
+    import('./data/batch-b-charades-extra.mjs'),
   ]);
 
-  const allPacks = [...g12.packs, ...g34.packs, ...g56.packs];
+  const allPacks = [
+    ...g12.packs,
+    ...g34.packs,
+    ...g56.packs,
+    ...bAnime1.packs,
+    ...bAnime2.packs,
+    ...bGaming.packs,
+    ...bLetters.packs,
+    ...bCharadesExtra.packs,
+  ];
   fs.mkdirSync(packsOutDir, { recursive: true });
 
   let nextUid = 1;

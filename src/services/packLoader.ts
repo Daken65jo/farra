@@ -12,7 +12,7 @@ const packCache = new Map<string, CategoryPack>();
 export async function loadManifest(): Promise<PackManifest> {
   if (manifestCache) return manifestCache;
 
-  const url = resolvePublicAssetUrl('data/manifest.json?groups=2');
+  const url = resolvePublicAssetUrl('data/manifest.json?groups=3');
   const res = await fetch(url);
   if (!res.ok) {
     throw new Error(`تعذّر تحميل فهرس الفئات (${res.status})`);
@@ -26,7 +26,7 @@ export async function loadCategoryPack(categoryId: string): Promise<CategoryPack
   const cached = packCache.get(categoryId);
   if (cached) return cached;
 
-  const url = resolvePublicAssetUrl(`data/packs/${categoryId}.json?groups=2`);
+  const url = resolvePublicAssetUrl(`data/packs/${categoryId}.json?groups=3`);
   const res = await fetch(url);
   if (!res.ok) {
     throw new Error(`تعذّر تحميل فئة ${categoryId} (${res.status})`);
