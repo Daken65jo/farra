@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "world-flags",
+    "groupId": "history-geo",
+    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "titleAr": "أعلام الدول",
+    "descriptionAr": "تحدٍ بصري لأعلام دول العالم مع التمويه والتقريب",
+    "icon": "Flag",
+    "accentColor": "#D97706",
+    "isVisual": true,
+    "liveSource": "flagcdn"
+  },
+  "questions": [
+    {
+      "uid": 91,
+      "slug": "flag-sa",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة عربية يعود هذا العَلَم؟",
+      "answerAr": "السعودية",
+      "acceptedAnswers": [
+        "السعودية",
+        "المملكة العربية السعودية"
+      ],
+      "choicesAr": [
+        "باكستان",
+        "السعودية",
+        "سلطنة عُمان",
+        "الإمارات"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/sa.png",
+        "altAr": "علم السعودية",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في شبه الجزيرة العربية وتضم الحرمين الشريفين.",
+        "يتلون علمها بالأخضر وتُكتب عليه الشهادتان وتحتهما سيف مسلول."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 92,
+      "slug": "flag-eg",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة العربية صاحبة هذا العَلَم:",
+      "answerAr": "مصر",
+      "acceptedAnswers": [
+        "مصر",
+        "جمهورية مصر العربية"
+      ],
+      "choicesAr": [
+        "العراق",
+        "اليمن",
+        "مصر",
+        "سوريا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/eg.png",
+        "altAr": "علم مصر",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في شمال شرق قارة أفريقيا ويمر عبرها نهر النيل.",
+        "يتوسط شريطه الأبيض نسر صلاح الدين الذهبي، وعاصمتها القاهرة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 93,
+      "slug": "flag-jp",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة في شرق آسيا يعود هذا العَلَم؟",
+      "answerAr": "اليابان",
+      "acceptedAnswers": [
+        "اليابان"
+      ],
+      "choicesAr": [
+        "بنغلاديش",
+        "كوريا الجنوبية",
+        "بالاو",
+        "اليابان"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/jp.png",
+        "altAr": "علم اليابان",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "دولة أرخبيلية تُلقّب بـ«أرض الشمس المشرقة» وعاصمتها طوكيو.",
+        "يتكوّن تصميمه البسيط من خلفية بيضاء يتوسطها قرص أحمر."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 94,
+      "slug": "flag-br",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة في أمريكا الجنوبية يعود هذا العَلَم؟",
+      "answerAr": "البرازيل",
+      "acceptedAnswers": [
+        "البرازيل"
+      ],
+      "choicesAr": [
+        "البرازيل",
+        "الأرجنتين",
+        "كولومبيا",
+        "المكسيك"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/br.png",
+        "altAr": "علم البرازيل",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "هي أكبر دولة في أمريكا الجنوبية وتشتهر بغابات الأمازون واللغة البرتغالية.",
+        "يغلب عليه اللون الأخضر ومعيّن أصفر يتوسطه قرص أزرق مليء بالنجوم."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 95,
+      "slug": "flag-ma",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة المغاربية صاحبة هذا العَلَم:",
+      "answerAr": "المغرب",
+      "acceptedAnswers": [
+        "المغرب",
+        "المملكة المغربية"
+      ],
+      "choicesAr": [
+        "تونس",
+        "المغرب",
+        "الجزائر",
+        "موريتانيا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ma.png",
+        "altAr": "علم المغرب",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في أقصى شمال غرب قارة أفريقيا وعاصمتها الرباط.",
+        "خلفيته حمراء بالكامل تتوسطها نجمة خماسية خضراء متداخلة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 96,
+      "slug": "flag-kr",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة آسيوية يعود هذا العَلَم؟",
+      "answerAr": "كوريا الجنوبية",
+      "acceptedAnswers": [
+        "كوريا الجنوبية",
+        "كوريا"
+      ],
+      "choicesAr": [
+        "تايوان",
+        "الصين",
+        "كوريا الجنوبية",
+        "سنغافورة"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/kr.png",
+        "altAr": "علم كوريا الجنوبية",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في شرق آسيا وعاصمتها مدينة سول وتشتهر بالتكنولوجيا المتقدمة.",
+        "يتوسط خلفيته البيضاء دائرة حمراء وزرقاء وتحيط بها أربعة خطوط سوداء مقسمة في الزوايا."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 97,
+      "slug": "flag-ca",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة في أمريكا الشمالية يعود هذا العَلَم؟",
+      "answerAr": "كندا",
+      "acceptedAnswers": [
+        "كندا"
+      ],
+      "choicesAr": [
+        "النمسا",
+        "بيرو",
+        "الدنمارك",
+        "كندا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ca.png",
+        "altAr": "علم كندا",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "ثاني أكبر دولة في العالم مساحةً وعاصمتها أوتاوا.",
+        "تتوسط مربعه الأبيض ورقة شجرة القيقب الحمراء الشهيرة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 98,
+      "slug": "flag-tr",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة صاحبة هذا العَلَم الأحمر:",
+      "answerAr": "تركيا",
+      "acceptedAnswers": [
+        "تركيا",
+        "الجمهورية التركية"
+      ],
+      "choicesAr": [
+        "تركيا",
+        "تونس",
+        "أذربيجان",
+        "ماليزيا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/tr.png",
+        "altAr": "علم تركيا",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "دولة تمتد بين قارتي آسيا وأوروبا وعاصمتها أنقرة.",
+        "يحمل هلالاً ونجمة بيضاء مباشرة على خلفية حمراء دون دائرة بيضاء حولهما."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 99,
+      "slug": "flag-ar",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الواقعة في جنوب أمريكا الجنوبية صاحبة هذا العَلَم:",
+      "answerAr": "الأرجنتين",
+      "acceptedAnswers": [
+        "الأرجنتين"
+      ],
+      "choicesAr": [
+        "أوروغواي",
+        "الأرجنتين",
+        "تشيلي",
+        "السلفادور"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ar.png",
+        "altAr": "علم الأرجنتين",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في النصف الجنوبي من أمريكا الجنوبية وعاصمتها بوينس آيرس.",
+        "يتألف من ثلاثة أشرطة أفقية سماوية وبيضاء تتوسطها شمس ذهبية تُعرف بشمس مايو."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 100,
+      "slug": "flag-kw",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة خليجية يعود هذا العَلَم؟",
+      "answerAr": "الكويت",
+      "acceptedAnswers": [
+        "الكويت",
+        "دولة الكويت"
+      ],
+      "choicesAr": [
+        "الإمارات",
+        "الأردن",
+        "الكويت",
+        "فلسطين"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/kw.png",
+        "altAr": "علم الكويت",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في شمال غرب الخليج العربي وتشتهر بأبراجها الثلاثة الشهيرة.",
+        "يتميز عن أعلام الجوار بشكل شبه منحرف أسود من جهة السارية مع أشرطة خضراء وبيضاء وحمراء."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 101,
+      "slug": "flag-np",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "ما هي الدولة الآسيوية صاحبة هذا العَلَم المميز ذي الشكل غير المستطيل؟",
+      "answerAr": "نيبال",
+      "acceptedAnswers": [
+        "نيبال"
+      ],
+      "choicesAr": [
+        "بوتان",
+        "سريلانكا",
+        "منغوليا",
+        "نيبال"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/np.png",
+        "altAr": "علم نيبال",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في جبال الهيمالايا وتحتضن جبل إيفرست وعاصمتها كاتماندو.",
+        "علمها هو العَلَم الوطني الوحيد في العالم المكوّن من مثلثين متراكبين بدلاً من رباعي الأضلاع."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 102,
+      "slug": "flag-kz",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة في آسيا الوسطى يعود هذا العَلَم الأزرق السماوي والذهبي؟",
+      "answerAr": "كازاخستان",
+      "acceptedAnswers": [
+        "كازاخستان"
+      ],
+      "choicesAr": [
+        "كازاخستان",
+        "أوزبكستان",
+        "قيرغيزستان",
+        "أوكرانيا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/kz.png",
+        "altAr": "علم كازاخستان",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "أكبر دولة حبيسة في العالم وتاسع أكبر دولة مساحةً وعاصمتها أستانا.",
+        "يتوسطه رسم لشمس ذهبية يحلّق تحتها نسر السهوب وعلى جانبه زخرفة تقليدية."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 103,
+      "slug": "flag-za",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الأفريقية صاحبة هذا العَلَم المتعدد الألوان:",
+      "answerAr": "جنوب أفريقيا",
+      "acceptedAnswers": [
+        "جنوب أفريقيا",
+        "جنوب افريقيا"
+      ],
+      "choicesAr": [
+        "كينيا",
+        "جنوب أفريقيا",
+        "جامايكا",
+        "غانا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/za.png",
+        "altAr": "علم جنوب أفريقيا",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في أقصى الطرف الجنوبي للقارة الأفريقية وتضم ثلاث عواصم إدارية وتشريعية وقضائية.",
+        "يجمع ستة ألوان يتوسطها شريط أخضر على شكل حرف Y أفقي."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 104,
+      "slug": "flag-ch",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة أوروبية يعود هذا العَلَم ذو التصميم المربع؟",
+      "answerAr": "سويسرا",
+      "acceptedAnswers": [
+        "سويسرا"
+      ],
+      "choicesAr": [
+        "الدنمارك",
+        "النرويج",
+        "سويسرا",
+        "النمسا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ch.png",
+        "altAr": "علم سويسرا",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تشتهر بجبال الألب والحياد السياسي وصناعة الساعات الدقيقة وعاصمتها برن.",
+        "إلى جانب الفاتيكان، يُعدّ علمها أحد العَلمين الوطنيين المربعين فقط في العالم."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 105,
+      "slug": "flag-is",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة جزيرية في شمال أوروبا يعود هذا العَلَم؟",
+      "answerAr": "آيسلندا",
+      "acceptedAnswers": [
+        "آيسلندا",
+        "أيسلندا",
+        "ايسلندا"
+      ],
+      "choicesAr": [
+        "النرويج",
+        "فنلندا",
+        "السويد",
+        "آيسلندا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/is.png",
+        "altAr": "علم آيسلندا",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "جزيرة بركانية وجليدية في شمال المحيط الأطلسي وعاصمتها ريكيافيك.",
+        "ألوانه عكس ألوان علم النرويج: خلفية زرقاء وصليب أحمر محاط بإطار أبيض."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    }
+  ]
+}

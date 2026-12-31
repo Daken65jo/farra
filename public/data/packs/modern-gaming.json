@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "modern-gaming",
+    "groupId": "anime-gaming",
+    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "titleAr": "ألعاب الجيل الحديث",
+    "descriptionAr": "ماينكرافت وفورتنايت وزيلدا وألعاب الجيل المعاصر",
+    "icon": "Joystick",
+    "accentColor": "#4F46E5"
+  },
+  "questions": [
+    {
+      "uid": 301,
+      "slug": "mg-minecraft-creeper",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في لعبة «ماينكرافت» (Minecraft)، ما اسم الكائن الأخضر الشهير الذي يتسلل بصمت خلف اللاعب ثم ينفجر؟",
+      "answerAr": "كريبر",
+      "acceptedAnswers": [
+        "كريبر",
+        "الكريبر",
+        "Creeper"
+      ],
+      "choicesAr": [
+        "إندرمان",
+        "كريبر",
+        "زومبي",
+        "سكيلتون"
+      ],
+      "hintsAr": [
+        "وُلد تصميمه في الأصل نتيجة خطأ برمجي أثناء محاولة صنع مجسّم خنزير في بدايات اللعبة.",
+        "يُصدر صوت فحيح قصير قبل انفجاره ويُعد الوجه الأيقوني الأشهر للعبة."
+      ],
+      "source": "Minecraft Official Wiki / Mojang"
+    },
+    {
+      "uid": 302,
+      "slug": "mg-fortnite-epic-games",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الشركة المطوّرة للعبة «فورتنايت» (Fortnite) ومحرّك الألعاب الشهير «أنريل إنجن» (Unreal Engine)؟",
+      "answerAr": "إيبك غيمز",
+      "acceptedAnswers": [
+        "إيبك غيمز",
+        "إيبك جيمز",
+        "Epic Games"
+      ],
+      "choicesAr": [
+        "إيبك غيمز",
+        "ريوت غيمز",
+        "يوبيسوفت",
+        "إلكترونيك آرتس"
+      ],
+      "hintsAr": [
+        "شركة ألعاب أمريكية مقرها ولاية كارولاينا الشمالية وتمتلك متجراً رقمياً شهيراً للحاسوب.",
+        "أطلقت طور «باتل رويال» في فورتنايت عام 2017 وحقق انتشاراً عالمياً ضخماً."
+      ],
+      "source": "Epic Games Official Profile"
+    },
+    {
+      "uid": 303,
+      "slug": "mg-zelda-protagonist-link",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في ألعاب «أسطورة زيلدا» الحديثة مثل Breath of the Wild وTears of the Kingdom، ما اسم البطل الذي يتحكم به اللاعب؟",
+      "answerAr": "لينك",
+      "acceptedAnswers": [
+        "لينك",
+        "Link"
+      ],
+      "choicesAr": [
+        "زيلدا",
+        "غانون",
+        "لينك",
+        "داروك"
+      ],
+      "hintsAr": [
+        "يقع الكثير من غير اللاعبين في خطأ تسميته باسم الأميرة التي تحمل السلسلة اسمها.",
+        "يحمل «سيف الماستر» (Master Sword) ويدافع عن مملكة هايرول."
+      ],
+      "source": "Nintendo The Legend of Zelda Official"
+    },
+    {
+      "uid": 304,
+      "slug": "mg-among-us-impostor",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة «أمونغ أس» (Among Us)، ما اللقب الذي يُطلق على اللاعب المتخفّي بين أفراد الطاقم لتخريب السفينة الفضائية؟",
+      "answerAr": "المحتال",
+      "acceptedAnswers": [
+        "المحتال",
+        "إمبوستر",
+        "Impostor"
+      ],
+      "choicesAr": [
+        "القبطان",
+        "المهندس",
+        "المتسلل الفضائي",
+        "المحتال"
+      ],
+      "hintsAr": [
+        "يمكنه التنقل عبر فتحات التهوية (Vents) والتظاهر بأداء مهام السفينة.",
+        "يُعقد اجتماع طارئ للتصويت على طرده خارج السفينة عند كشفه."
+      ],
+      "source": "Innersloth Among Us Guide"
+    },
+    {
+      "uid": 305,
+      "slug": "mg-rocket-league-cars-football",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم اللعبة التنافسية الحديثة الشهيرة التي يلعب فيها اللاعبون كرة القدم باستخدام سيارات صاروخية؟",
+      "answerAr": "روكيت ليغ",
+      "acceptedAnswers": [
+        "روكيت ليغ",
+        "روكيت ليج",
+        "Rocket League"
+      ],
+      "choicesAr": [
+        "نيد فور سبيد",
+        "روكيت ليغ",
+        "فورزا هورايزن",
+        "ماريو كارت"
+      ],
+      "hintsAr": [
+        "طوّرها استوديو «سايونيكس» (Psyonix) وصدرت عام 2015 قبل أن تصبح مجانية للعب.",
+        "تُعد من أبرز ألعاب الرياضات الإلكترونية (Esports) وتجمع بين القفز الهوائي وتسجيل الأهداف."
+      ],
+      "source": "Psyonix / Epic Games"
+    },
+    {
+      "uid": 306,
+      "slug": "mg-minecraft-mojang",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الاستوديو السويدي الذي طوّر لعبة «ماينكرافت» قبل أن تستحوذ عليه مايكروسوفت عام 2014؟",
+      "answerAr": "موجانغ",
+      "acceptedAnswers": [
+        "موجانغ",
+        "موجانج",
+        "موجانغ ستوديوز",
+        "Mojang"
+      ],
+      "choicesAr": [
+        "موجانغ",
+        "سوبرسل",
+        "روبلوكس",
+        "فالف"
+      ],
+      "hintsAr": [
+        "أسسه المبرمج ماركوس بيرسون (نوتش) في العاصمة السويدية ستوكهولم عام 2009.",
+        "تعني كلمته باللغة السويدية تقريباً «أداة صغيرة» (Gadget)."
+      ],
+      "source": "Mojang Studios History"
+    },
+    {
+      "uid": 307,
+      "slug": "mg-zelda-hyrule-kingdom",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم المملكة الخيالية الشاسعة التي تدور فيها أحداث لعبة «ذا ليجند أوف زيلدا: نفس البرية» (Breath of the Wild)؟",
+      "answerAr": "هايرول",
+      "acceptedAnswers": [
+        "هايرول",
+        "مملكة هايرول",
+        "Hyrule"
+      ],
+      "choicesAr": [
+        "تيرمينيا",
+        "كوهولينت",
+        "هايرول",
+        "سكايلوفت"
+      ],
+      "hintsAr": [
+        "تتوسطها قلعة شهيرة وتحكمها العائلة المالكة الحارسة لرمز «الترايفورس» الذهبي.",
+        "تضم أقاليم متنوعة مثل جبل الموت وصحراء غيرودو وغابة كوروك."
+      ],
+      "source": "Nintendo Breath of the Wild Official"
+    },
+    {
+      "uid": 308,
+      "slug": "mg-minecraft-ender-dragon",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الزعيم النهائي الشهير الذي يواجهه اللاعب عند دخول بوابة عالم «النهاية» (The End) في لعبة ماينكرافت؟",
+      "answerAr": "تنين الإندر",
+      "acceptedAnswers": [
+        "تنين الإندر",
+        "إندر دراغون",
+        "Ender Dragon"
+      ],
+      "choicesAr": [
+        "الويذر",
+        "الواردِن",
+        "الحارس الأعظم",
+        "تنين الإندر"
+      ],
+      "hintsAr": [
+        "يستعيد صحته من البلورات المتوهجة فوق أبراج الأوبسيديان السوداء.",
+        "بعد هزيمته يترك بيضة فريدة ويفتح بوابة العودة إلى العالم الرئيسي."
+      ],
+      "source": "Minecraft Official Guide"
+    },
+    {
+      "uid": 309,
+      "slug": "mg-roblox-currency-robux",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم العملة الافتراضية الرسمية المستخدمة داخل منصة الألعاب الشهيرة «روبلوكس» (Roblox)؟",
+      "answerAr": "روبوكس",
+      "acceptedAnswers": [
+        "روبوكس",
+        "Robux"
+      ],
+      "choicesAr": [
+        "في باكس",
+        "روبوكس",
+        "ماين كوينز",
+        "غولد"
+      ],
+      "hintsAr": [
+        "يستخدمها اللاعبون لشراء الأزياء والملحقات وترقيات التجارب داخل المنصة.",
+        "يُشتق اسمها من دمج اسم المنصة نفسها مع كلمة «باكس»."
+      ],
+      "source": "Roblox Corporation Official Docs"
+    },
+    {
+      "uid": 310,
+      "slug": "mg-animal-crossing-tom-nook",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة «أنيمل كروسينغ: نيو هورايزنز» (Animal Crossing: New Horizons)، ما اسم شخصية «التانوكي» التي تدير الجزيرة وتمنح اللاعب القروض لبناء منزله؟",
+      "answerAr": "توم نوك",
+      "acceptedAnswers": [
+        "توم نوك",
+        "Tom Nook"
+      ],
+      "choicesAr": [
+        "توم نوك",
+        "إيزابيل",
+        "بلاذرز",
+        "تيمي"
+      ],
+      "hintsAr": [
+        "يدير مشروع تطوير الجزيرة المهجورة ويساعده في المتجر التوأمان الصغيران.",
+        "يُعرف بسخائه في القروض دون فوائد مقابل سدادها بعملة «بيلز»."
+      ],
+      "source": "Nintendo Animal Crossing Guide"
+    },
+    {
+      "uid": 311,
+      "slug": "mg-elden-ring-fromsoftware",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم الاستوديو الياباني المطوّر للعبة «إلدن رينغ» (Elden Ring) الفائزة بجائزة لعبة العام 2022 في حفل The Game Awards؟",
+      "answerAr": "فروم سوفتوير",
+      "acceptedAnswers": [
+        "فروم سوفتوير",
+        "فرومسوفتوير",
+        "FromSoftware"
+      ],
+      "choicesAr": [
+        "كابكوم",
+        "باندأي نامكو",
+        "فروم سوفتوير",
+        "سكوير إينكس"
+      ],
+      "hintsAr": [
+        "يرأسه المخرج الياباني هيديتاكا ميازاكي واشتهر بسلسلة «دارك سولز» و«سيكيرو».",
+        "تعاون في بناء عالم إلدن رينغ مع الروائي الشهير جورج آر. آر. مارتن."
+      ],
+      "source": "The Game Awards 2022 Winners"
+    },
+    {
+      "uid": 312,
+      "slug": "mg-minecraft-obsidian-nether",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة ماينكرافت، ما اسم الصخر البركاني الأسود الذي يجب استخدامه لبناء إطار بوابة عالم «النذر» (The Nether)؟",
+      "answerAr": "الأوبسيديان",
+      "acceptedAnswers": [
+        "الأوبسيديان",
+        "أوبسيديان",
+        "Obsidian"
+      ],
+      "choicesAr": [
+        "البيدروك",
+        "الكوبلستون",
+        "الكوارتز",
+        "الأوبسيديان"
+      ],
+      "hintsAr": [
+        "يتكوّن عندما تلامس المياه المتدفقة كتلة من الحمم البركانية الساكنة.",
+        "يتطلب تكسيره فأساً مصنوعاً من الألماس أو النذرايت لشدة صلابته."
+      ],
+      "source": "Minecraft Official Wiki"
+    },
+    {
+      "uid": 313,
+      "slug": "mg-stardew-valley-solo-dev",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم لعبة المحاكاة والزراعة المستقلة الشهيرة التي طوّرها مبرمج واحد فقط هو «إريك بارون» (ConcernedApe) وأصدرها عام 2016؟",
+      "answerAr": "ستارديو فالي",
+      "acceptedAnswers": [
+        "ستارديو فالي",
+        "Stardew Valley"
+      ],
+      "choicesAr": [
+        "تيرايا",
+        "ستارديو فالي",
+        "هارفست مون",
+        "هولو نايت"
+      ],
+      "hintsAr": [
+        "يرث فيها اللاعب مزرعة جده القديمة قرب بلدة «بيليكان تاون» ويعيد إحياءها.",
+        "باعت عشرات الملايين من النسخ وأصبحت رمزاً لنجاح الألعاب المستقلة (Indie)."
+      ],
+      "source": "ConcernedApe / Stardew Valley Official"
+    },
+    {
+      "uid": 314,
+      "slug": "mg-astro-bot-goty-2024",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "أي لعبة منصات عائلية من تطوير استوديو «تيم أسوبي» على بلايستيشن 5 فازت بجائزة «لعبة العام» (Game of the Year) في حفل The Game Awards 2024؟",
+      "answerAr": "أسترو بوت",
+      "acceptedAnswers": [
+        "أسترو بوت",
+        "أستروبوت",
+        "Astro Bot"
+      ],
+      "choicesAr": [
+        "أسترو بوت",
+        "بلاك ميث: ووكونغ",
+        "بالاترو",
+        "ميتافور: ريفانتازيو"
+      ],
+      "hintsAr": [
+        "بطلها روبوت صغير أبيض وأزرق يحتفي بتاريخ بلايستيشن على مدار ثلاثين عاماً.",
+        "تستغل تقنيات وحدة التحكم DualSense بشكل مبتكر عبر مئات الروبوتات القابلة للإنقاذ."
+      ],
+      "source": "The Game Awards 2024 Official Results"
+    },
+    {
+      "uid": 315,
+      "slug": "mg-nintendo-switch-2017",
+      "difficulty": 600,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام أطلقت شركة نينتندو جهازها الهجين الشهير «نينتندو سويتش» (Nintendo Switch) حول العالم؟",
+      "answerAr": "2017",
+      "acceptedAnswers": [
+        "2017",
+        "عام 2017"
+      ],
+      "choicesAr": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "numericAnswer": 2017,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "طُرح عالمياً يوم 3 مارس بالتزامن مع إطلاق لعبة «زيلدا: نفس البرية».",
+        "جاء بعد جهاز Wii U بخمس سنوات وجمع بين اللعب المنزلي والمحمول."
+      ],
+      "source": "Nintendo Official Hardware Timeline"
+    }
+  ]
+}

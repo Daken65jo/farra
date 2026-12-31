@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T14:51:02.327Z",
+  "groups": [
+    {
+      "id": "islamic",
+      "titleAr": "إسلاميات وتراث",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "history-geo",
+      "titleAr": "تاريخ وجغرافيا وعالم",
+      "icon": "Globe"
+    },
+    {
+      "id": "sports",
+      "titleAr": "كرة القدم والرياضة",
+      "icon": "Trophy"
+    },
+    {
+      "id": "anime-gaming",
+      "titleAr": "الأنمي وألعاب الفيديو",
+      "icon": "Gamepad2"
+    },
+    {
+      "id": "science-tech-cars",
+      "titleAr": "علوم وتقنية وسيارات",
+      "icon": "Cpu"
+    },
+    {
+      "id": "family-challenges",
+      "titleAr": "جلسات عائلية وتحديات",
+      "icon": "Users"
+    }
+  ],
+  "categories": [
+    {
+      "id": "quran-juz",
+      "groupId": "islamic",
+      "groupTitleAr": "إسلاميات وتراث",
+      "titleAr": "القرآن الكريم وجزء عم وتبارك",
+      "descriptionAr": "أسئلة في سور القرآن وآياته وجزء عم وتبارك",
+      "icon": "BookOpen",
+      "accentColor": "#10B981",
+      "packPath": "./data/packs/quran-juz.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "prophets-stories",
+      "groupId": "islamic",
+      "groupTitleAr": "إسلاميات وتراث",
+      "titleAr": "قصص الأنبياء",
+      "descriptionAr": "مواقف ومعجزات أنبياء الله ورسله عليهم السلام",
+      "icon": "Sparkles",
+      "accentColor": "#059669",
+      "packPath": "./data/packs/prophets-stories.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "seerah-battles",
+      "groupId": "islamic",
+      "groupTitleAr": "إسلاميات وتراث",
+      "titleAr": "السيرة النبوية والغزوات",
+      "descriptionAr": "أحداث السيرة العطرة والهجرة والغزوات النبوية",
+      "icon": "Compass",
+      "accentColor": "#0D9488",
+      "packPath": "./data/packs/seerah-battles.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "companions-tabiun",
+      "groupId": "islamic",
+      "groupTitleAr": "إسلاميات وتراث",
+      "titleAr": "الصحابة والتابعون",
+      "descriptionAr": "سير الخلفاء والصحابة والصحابيات والتابعين",
+      "icon": "Shield",
+      "accentColor": "#14B8A6",
+      "packPath": "./data/packs/companions-tabiun.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "fiqh-etiquette",
+      "groupId": "islamic",
+      "groupTitleAr": "إسلاميات وتراث",
+      "titleAr": "فقه وآداب ومعلومات إسلامية",
+      "descriptionAr": "أحكام العبادات والآداب الإسلامية والمعلومات العامة",
+      "icon": "Scale",
+      "accentColor": "#047857",
+      "packPath": "./data/packs/fiqh-etiquette.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "arab-islamic-history",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "التاريخ العربي والإسلامي",
+      "descriptionAr": "الخلافات والدول والفتوحات والعلماء عبر التاريخ",
+      "icon": "Landmark",
+      "accentColor": "#F59E0B",
+      "packPath": "./data/packs/arab-islamic-history.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "world-flags",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "أعلام الدول",
+      "descriptionAr": "تحدٍ بصري لأعلام دول العالم مع التمويه والتقريب",
+      "icon": "Flag",
+      "accentColor": "#D97706",
+      "isVisual": true,
+      "liveSource": "flagcdn",
+      "packPath": "./data/packs/world-flags.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "world-capitals",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "عواصم الدول",
+      "descriptionAr": "اختبر معرفتك بعواصم دول القارات الخمس",
+      "icon": "Building2",
+      "accentColor": "#EA580C",
+      "packPath": "./data/packs/world-capitals.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "maps-borders",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "خرائط وحدود الدول",
+      "descriptionAr": "المضائق والحدود والقارات والمواقع الجغرافية",
+      "icon": "Map",
+      "accentColor": "#CA8A04",
+      "packPath": "./data/packs/maps-borders.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "landmarks-wonders",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "معالم شهيرة وعجائب العالم",
+      "descriptionAr": "أشهر الصروح التاريخية وعجائب الدنيا القديمة والحديثة",
+      "icon": "Globe",
+      "accentColor": "#B45309",
+      "packPath": "./data/packs/landmarks-wonders.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "arab-geography",
+      "groupId": "history-geo",
+      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "titleAr": "جغرافيا الوطن العربي",
+      "descriptionAr": "أنهار وجبال ومضائق وصحارى العالم العربي",
+      "icon": "Mountain",
+      "accentColor": "#EAB308",
+      "packPath": "./data/packs/arab-geography.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "world-cup",
+      "groupId": "sports",
+      "groupTitleAr": "كرة القدم والرياضة",
+      "titleAr": "كأس العالم",
+      "descriptionAr": "تاريخ المونديال وأرقامه ونسخة 2026 التاريخية",
+      "icon": "Trophy",
+      "accentColor": "#3B82F6",
+      "packPath": "./data/packs/world-cup.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "champions-league",
+      "groupId": "sports",
+      "groupTitleAr": "كرة القدم والرياضة",
+      "titleAr": "دوري أبطال أوروبا",
+      "descriptionAr": "أبطال ذات الأذنين والهدافون والمباريات التاريخية",
+      "icon": "Award",
+      "accentColor": "#2563EB",
+      "packPath": "./data/packs/champions-league.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "major-leagues",
+      "groupId": "sports",
+      "groupTitleAr": "كرة القدم والرياضة",
+      "titleAr": "الدوريات الكبرى",
+      "descriptionAr": "الدوري الإنجليزي والإسباني والسعودي روشن وأرقامها",
+      "icon": "Medal",
+      "accentColor": "#1D4ED8",
+      "packPath": "./data/packs/major-leagues.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "player-career",
+      "groupId": "sports",
+      "groupTitleAr": "كرة القدم والرياضة",
+      "titleAr": "مسيرة لاعب",
+      "descriptionAr": "خمّن النجم من محطات مسيرته وتدرّج التلميحات",
+      "icon": "Footprints",
+      "accentColor": "#0284C7",
+      "packPath": "./data/packs/player-career.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "clubs-stadiums-legends",
+      "groupId": "sports",
+      "groupTitleAr": "كرة القدم والرياضة",
+      "titleAr": "الأندية والملاعب والأساطير",
+      "descriptionAr": "أشهر الأندية العالمية والعربية والملاعب والأساطير",
+      "icon": "ShieldCheck",
+      "accentColor": "#0369A1",
+      "packPath": "./data/packs/clubs-stadiums-legends.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "anime-general",
+      "groupId": "anime-gaming",
+      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "titleAr": "أنمي عام",
+      "descriptionAr": "أشهر عوالم وشخصيات الأنمي الياباني المحبوبة",
+      "icon": "Flame",
+      "accentColor": "#8B5CF6",
+      "liveSource": "anilist_anime",
+      "packPath": "./data/packs/anime-general.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "one-piece",
+      "groupId": "anime-gaming",
+      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "titleAr": "ون بيس",
+      "descriptionAr": "طاقم قبعة القش وفواكه الشيطان وأحداث البحر الكبير",
+      "icon": "Anchor",
+      "accentColor": "#7C3AED",
+      "liveSource": "anilist_onepiece",
+      "packPath": "./data/packs/one-piece.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "spacetoon-classics",
+      "groupId": "anime-gaming",
+      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "titleAr": "كلاسيكيات سبيستون والجيل الذهبي",
+      "descriptionAr": "ذكريات الكابتن ماجد والمحقق كونان والقناص وأبطال الديجيتال",
+      "icon": "Tv",
+      "accentColor": "#A855F7",
+      "packPath": "./data/packs/spacetoon-classics.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "classic-gaming",
+      "groupId": "anime-gaming",
+      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "titleAr": "ألعاب الفيديو الكلاسيكية",
+      "descriptionAr": "ماريو وسونيك وبوكيمون وأجهزة اللعب التاريخية",
+      "icon": "Gamepad2",
+      "accentColor": "#6366F1",
+      "liveSource": "pokeapi",
+      "packPath": "./data/packs/classic-gaming.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "modern-gaming",
+      "groupId": "anime-gaming",
+      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "titleAr": "ألعاب الجيل الحديث",
+      "descriptionAr": "ماينكرافت وفورتنايت وزيلدا وألعاب الجيل المعاصر",
+      "icon": "Joystick",
+      "accentColor": "#4F46E5",
+      "packPath": "./data/packs/modern-gaming.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "science-medicine",
+      "groupId": "science-tech-cars",
+      "groupTitleAr": "علوم وتقنية وسيارات",
+      "titleAr": "علوم عامة وطب وجسم الإنسان",
+      "descriptionAr": "أسرار جسم الإنسان والكيمياء والفيزياء والطب",
+      "icon": "Microscope",
+      "accentColor": "#06B6D4",
+      "packPath": "./data/packs/science-medicine.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "space-astronomy",
+      "groupId": "science-tech-cars",
+      "groupTitleAr": "علوم وتقنية وسيارات",
+      "titleAr": "الفضاء والفلك والكون",
+      "descriptionAr": "الكواكب والنجوم والمجرات ورحلات استكشاف الفضاء",
+      "icon": "Rocket",
+      "accentColor": "#0891B2",
+      "packPath": "./data/packs/space-astronomy.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "tech-inventions",
+      "groupId": "science-tech-cars",
+      "groupTitleAr": "علوم وتقنية وسيارات",
+      "titleAr": "تقنية وتطبيقات واختراعات",
+      "descriptionAr": "تاريخ الاختراعات والبرمجة والذكاء الاصطناعي والتقنية",
+      "icon": "Cpu",
+      "accentColor": "#0EA5E9",
+      "packPath": "./data/packs/tech-inventions.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "cars-world",
+      "groupId": "science-tech-cars",
+      "groupTitleAr": "علوم وتقنية وسيارات",
+      "titleAr": "عالم السيارات",
+      "descriptionAr": "شركات السيارات العالمية والمحركات وتاريخ الصناعة",
+      "icon": "Car",
+      "accentColor": "#0284C7",
+      "packPath": "./data/packs/cars-world.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "proverbs-riddles",
+      "groupId": "family-challenges",
+      "groupTitleAr": "جلسات عائلية وتحديات",
+      "titleAr": "أمثال شعبية وألغاز ذكاء",
+      "descriptionAr": "أمثال عربية أصيلة وألغاز ذكية تنشّط التفكير",
+      "icon": "Brain",
+      "accentColor": "#F43F5E",
+      "packPath": "./data/packs/proverbs-riddles.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "arab-world-cuisine",
+      "groupId": "family-challenges",
+      "groupTitleAr": "جلسات عائلية وتحديات",
+      "titleAr": "طعام ومطابخ عربية وعالمية",
+      "descriptionAr": "أشهر الأطباق الخليجية والشامية والمغاربية والعالمية",
+      "icon": "Utensils",
+      "accentColor": "#E11D48",
+      "packPath": "./data/packs/arab-world-cuisine.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    },
+    {
+      "id": "animals-visual",
+      "groupId": "family-challenges",
+      "groupTitleAr": "جلسات عائلية وتحديات",
+      "titleAr": "عالم الحيوان وتحديات بصرية",
+      "descriptionAr": "ظلال الحيوانات وعجائب الطبيعة وتحديات بصرية سريعة",
+      "icon": "PawPrint",
+      "accentColor": "#EC4899",
+      "isVisual": true,
+      "packPath": "./data/packs/animals-visual.json",
+      "questionCount": 15,
+      "difficultyCounts": {
+        "200": 5,
+        "400": 5,
+        "600": 5
+      }
+    }
+  ]
+}

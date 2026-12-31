@@ -1,0 +1,218 @@
+@layer screens {
+  .setup {
+    padding-block-end: 126px;
+    max-width: 1160px;
+  }
+  .setup .panel h2 svg,
+  .setup summary svg:first-child {
+    color: var(--gold);
+  }
+  .team-grid,
+  .catalog,
+  .slots {
+    display: grid;
+    gap: 14px;
+  }
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 218px), 1fr));
+  }
+  .setup-team {
+    padding: 14px 16px 6px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+  .setup-team[data-first='true'] {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 8%, var(--deep));
+  }
+  .setup-team input {
+    font-weight: 700;
+  }
+  .setup-team .row {
+    gap: 4px;
+  }
+  .setup-team .link {
+    gap: 4px;
+    font-size: 0.87rem;
+  }
+  .setup-team .tag {
+    font-size: 0.8rem;
+    padding: 3px 6px;
+  }
+  .power-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+  }
+  .power-choice p {
+    font-size: 0.9rem;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  details[open] summary svg:last-child {
+    transform: rotate(180deg);
+  }
+  .search {
+    border-radius: 14px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    padding-inline: 18px;
+    color: var(--muted);
+  }
+  .search input[type='search'] {
+    padding-inline: 0;
+    border: none;
+    min-height: 50px;
+  }
+  .chips .btn {
+    font-size: 0.925rem;
+    min-height: 40px;
+    border-radius: 30px;
+    padding-inline: 14px;
+  }
+  .catalog {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .category {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+    padding: 18px;
+    border-inline-start: 4px solid var(--accent);
+    border-radius: 16px;
+  }
+  .category[aria-pressed='true'] {
+    border-color: var(--gold);
+    background: color-mix(in srgb, var(--gold) 8%, var(--panel));
+  }
+  .category p {
+    font-size: 0.93rem;
+  }
+  .category small {
+    margin-block-start: auto;
+    color: var(--muted);
+    padding-block-start: 6px;
+    font-weight: 500;
+  }
+  .category:disabled,
+  .power-choice:disabled {
+    opacity: 0.77;
+  }
+  .dock {
+    position: fixed;
+    inset-block-end: 0;
+    inset-inline: 0;
+    z-index: 5;
+    padding-block: 14px max(18px, env(safe-area-inset-bottom));
+    box-shadow: 0 -8px 24px #0206172b;
+    border-width: 1px 0 0;
+  }
+  .dock .row {
+    max-width: 1160px;
+    gap: 18px;
+  }
+  .dock > bdi,
+  .dock .row > bdi {
+    font: 800 1.35rem/1.3 var(--font-display);
+    color: var(--gold);
+  }
+  .dock p {
+    text-align: center;
+    margin-block-end: 8px;
+  }
+  .slots {
+    flex: 1;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .slots > * {
+    border: 1px dashed var(--line);
+    border-radius: 12px;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+  }
+  .slots button {
+    background: var(--deep);
+    border-style: solid;
+    padding: 4px;
+    gap: 4px;
+    font-size: 0.9rem;
+  }
+  .slots .symbol {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  @media (max-width: 1050px) {
+    .catalog {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .slots .truncate {
+      display: none;
+    }
+  }
+  @media (max-width: 767px) {
+    .catalog {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .category {
+      padding: 12px;
+      gap: 8px;
+    }
+    .category h3 {
+      font-size: 1rem;
+    }
+    .category p,
+    .category small {
+      font-size: 0.84rem;
+    }
+    .setup {
+      padding-block-end: 180px;
+    }
+    .setup .panel > .row > .btn,
+    .setup > div > .btn:has(.lucide-shuffle) {
+      width: 100%;
+    }
+    .chips {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-block: 6px;
+    }
+    .chips .btn {
+      flex: none;
+    }
+    .dock .row {
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .dock .primary {
+      width: 100%;
+      min-height: 46px;
+    }
+    .slots {
+      gap: 4px;
+    }
+    .slots button {
+      position: relative;
+      padding: 1px;
+    }
+    .slots button > svg {
+      position: absolute;
+      inset-block-start: -4px;
+      inset-inline-end: -2px;
+      background: var(--panel);
+      border-radius: 50%;
+      width: 14px;
+      height: 14px;
+    }
+  }
+}

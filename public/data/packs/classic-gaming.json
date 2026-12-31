@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "classic-gaming",
+    "groupId": "anime-gaming",
+    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "titleAr": "ألعاب الفيديو الكلاسيكية",
+    "descriptionAr": "ماريو وسونيك وبوكيمون وأجهزة اللعب التاريخية",
+    "icon": "Gamepad2",
+    "accentColor": "#6366F1",
+    "liveSource": "pokeapi"
+  },
+  "questions": [
+    {
+      "uid": 286,
+      "slug": "cg-pokemon-bulbasaur-silhouette",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو بوكيمون البداية الكلاسيكي (رقم 001) الظاهر بظلّه في الصورة؟",
+      "answerAr": "بولباسور",
+      "acceptedAnswers": [
+        "بولباسور",
+        "Bulbasaur"
+      ],
+      "choicesAr": [
+        "سكويرتل",
+        "بولباسور",
+        "تشارماندر",
+        "بيكاتشو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+        "altAr": "بوكيمون بولباسور",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "يحمل الرقم الأول في موسوعة البوكيمون (بوكيدكس)، وهو من النوع العشبي والسام.",
+        "تبرز فوق ظهره بصلة نباتية خضراء تنمو معه كلما تطور."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 287,
+      "slug": "cg-mario-brother-luigi",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم شقيق «سوبر ماريو» التوأم الذي يرتدي القبعة والملابس الخضراء؟",
+      "answerAr": "لويجي",
+      "acceptedAnswers": [
+        "لويجي",
+        "Luigi"
+      ],
+      "choicesAr": [
+        "لويجي",
+        "واريو",
+        "تود",
+        "يوشي"
+      ],
+      "hintsAr": [
+        "أطول قليلاً من ماريو ويقفز أعلى منه في عدة أجزاء من السلسلة.",
+        "بطل سلسلة الألعاب الشهيرة «Luigi's Mansion» لصيد الأشباح."
+      ],
+      "source": "Nintendo Super Mario Encyclopedia"
+    },
+    {
+      "uid": 288,
+      "slug": "cg-sonic-company-sega",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم الشركة اليابانية التي ابتكرت شخصية القنفذ الأزرق فائق السرعة «سونيك» عام 1991؟",
+      "answerAr": "سيغا",
+      "acceptedAnswers": [
+        "سيغا",
+        "سيجا",
+        "Sega"
+      ],
+      "choicesAr": [
+        "نينتندو",
+        "كابكوم",
+        "سيغا",
+        "سوني"
+      ],
+      "hintsAr": [
+        "أطلقت أجهزة منزلية شهيرة مثل «ميغا درايف» (جينيسيس) و«دريم كاست».",
+        "نافس قنفذها الأزرق شخصية «سوبر ماريو» بقوة خلال حقبة التسعينيات."
+      ],
+      "source": "SEGA Official History"
+    },
+    {
+      "uid": 289,
+      "slug": "cg-pacman-ghosts-count",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في لعبة الأركيد الكلاسيكية «باك-مان» (Pac-Man) الصادرة عام 1980، كم عدد الأشباح الملونة التي تطارد اللاعب داخل المتاهة؟",
+      "answerAr": "4 أشباح",
+      "acceptedAnswers": [
+        "4 أشباح",
+        "4",
+        "أربعة أشباح",
+        "أربعة"
+      ],
+      "choicesAr": [
+        "شبحان",
+        "3 أشباح",
+        "5 أشباح",
+        "4 أشباح"
+      ],
+      "hintsAr": [
+        "ألوانها هي الأحمر والوردي والسماوي والبرتقالي.",
+        "أسماؤها الإنجليزية الشهيرة: بلينكي وبينكي وإنكي وكلايد."
+      ],
+      "source": "Bandai Namco Pac-Man Archive"
+    },
+    {
+      "uid": 290,
+      "slug": "cg-mario-princess-peach",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في سلسلة ألعاب «سوبر ماريو»، ما اسم أميرة «مملكة الفطر» التي ينقذها ماريو مراراً من باوزر؟",
+      "answerAr": "الأميرة بيتش",
+      "acceptedAnswers": [
+        "الأميرة بيتش",
+        "بيتش",
+        "Princess Peach",
+        "Peach"
+      ],
+      "choicesAr": [
+        "الأميرة زيلدا",
+        "الأميرة بيتش",
+        "الأميرة ديزي",
+        "روزالينا"
+      ],
+      "hintsAr": [
+        "ترتدي فستاناً وردياً وتاجاً ذهبياً وتعني ترجمة اسمها بالإنجليزية «الخوخ».",
+        "ظهرت لأول مرة عام 1985 في لعبة Super Mario Bros على جهاز NES."
+      ],
+      "source": "Nintendo Super Mario Encyclopedia"
+    },
+    {
+      "uid": 291,
+      "slug": "cg-pokemon-snorlax-silhouette",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون الضخم المعروف بسدّ الطرقات الظاهر بظلّه في الصورة؟",
+      "answerAr": "سنورلاكس",
+      "acceptedAnswers": [
+        "سنورلاكس",
+        "Snorlax"
+      ],
+      "choicesAr": [
+        "سنورلاكس",
+        "غينغار",
+        "لابراس",
+        "جيغليباف"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+        "altAr": "بوكيمون سنورلاكس",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من النوع العادي في الجيل الأول يشتهر بشهيته المفتوحة ونومه العميق.",
+        "يزن 460 كيلوغراماً ويقضي معظم يومه في النوم والأكل في ألعاب كانتو الكلاسيكية."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 292,
+      "slug": "cg-tetris-creator-pajitnov",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من هو مهندس البرمجيات الروسي الذي ابتكر لعبة الألغاز الكلاسيكية «تيتريس» (Tetris) عام 1984؟",
+      "answerAr": "أليكسي باجيتنوف",
+      "acceptedAnswers": [
+        "أليكسي باجيتنوف",
+        "باجيتنوف",
+        "Alexey Pajitnov"
+      ],
+      "choicesAr": [
+        "شيغيرو مياموتو",
+        "تورو إيواتاني",
+        "أليكسي باجيتنوف",
+        "هيديو كوجيما"
+      ],
+      "hintsAr": [
+        "برمج النسخة الأولى منها في مركز الحوسبة التابع لأكاديمية العلوم السوفيتية بموسكو.",
+        "اشتق اسم اللعبة من البادئة اليونانية «تيترا» (أربعة) ورياضته المفضلة التنس."
+      ],
+      "source": "The Tetris Company Official History"
+    },
+    {
+      "uid": 293,
+      "slug": "cg-ps1-release-year",
+      "difficulty": 400,
+      "mode": "closest_wins",
+      "promptAr": "في أي عام أطلقت شركة سوني جهاز «بلايستيشن 1» (PlayStation) لأول مرة في اليابان؟",
+      "answerAr": "1994",
+      "acceptedAnswers": [
+        "1994",
+        "عام 1994"
+      ],
+      "choicesAr": [
+        "1992",
+        "1995",
+        "1996",
+        "1994"
+      ],
+      "numericAnswer": 1994,
+      "numericUnitAr": "عام",
+      "hintsAr": [
+        "طُرح في اليابان يوم 3 ديسمبر قبل إطلاقه في أمريكا وأوروبا في العام التالي.",
+        "صُدر في منتصف التسعينيات ليصبح أول جهاز منزلي يتجاوز 100 مليون وحدة مباعة."
+      ],
+      "source": "Sony Interactive Entertainment History"
+    },
+    {
+      "uid": 294,
+      "slug": "cg-crash-bandicoot-studio",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الاستوديو الأمريكي الذي طوّر ثلاثية «كراش بانديكوت» (Crash Bandicoot) الأصلية على جهاز بلايستيشن 1؟",
+      "answerAr": "نوتي دوغ",
+      "acceptedAnswers": [
+        "نوتي دوغ",
+        "نوتي دوج",
+        "Naughty Dog"
+      ],
+      "choicesAr": [
+        "إنسومنياك غيمز",
+        "نوتي دوغ",
+        "سكوير سوفت",
+        "كابكوم"
+      ],
+      "hintsAr": [
+        "طوّر لاحقاً سلاسل شهيرة أخرى على بلايستيشن مثل «جاك آند داكستر» و«أنشارتد».",
+        "يحمل شعاره صورة أثر مخلب كلب."
+      ],
+      "source": "PlayStation Official History"
+    },
+    {
+      "uid": 295,
+      "slug": "cg-street-fighter-hadouken",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في لعبة القتال الكلاسيكية «ستريت فايتر» (Street Fighter)، ما اسم الحركة القتالية الشهيرة التي يطلق فيها «ريو» كرة طاقة زرقاء؟",
+      "answerAr": "هادوكين",
+      "acceptedAnswers": [
+        "هادوكين",
+        "الهادوكين",
+        "Hadouken"
+      ],
+      "choicesAr": [
+        "هادوكين",
+        "شوريوكين",
+        "سونيك بوم",
+        "سبينينغ بيرد كيك"
+      ],
+      "hintsAr": [
+        "تُنفَّذ بتحريك عصا التحكم ربع دائرة للأمام مع زر اللكمة.",
+        "يتقنها أيضاً صديقه ومنافسه «كين ماسترز» ومعلمهما «غوكين»."
+      ],
+      "source": "Capcom Street Fighter Lore"
+    },
+    {
+      "uid": 296,
+      "slug": "cg-pokemon-gengar-silhouette",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو بوكيمون الشبح الشهير من الجيل الأول الظاهر بظلّه في الصورة؟",
+      "answerAr": "غينغار",
+      "acceptedAnswers": [
+        "غينغار",
+        "جنجار",
+        "Gengar"
+      ],
+      "choicesAr": [
+        "غاستلي",
+        "هونتر",
+        "غينغار",
+        "ميوتو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+        "altAr": "بوكيمون غينغار",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من النوع الشبح والسام، وهو التطور النهائي لـ«غاستلي» و«هونتر».",
+        "لونه أرجواني ويشتهر بابتسامته العريضة وعينيه الحمراوين وأشواكه المدببة."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 297,
+      "slug": "cg-miyamoto-mario-zelda",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من هو مصمم الألعاب الياباني الأسطوري في شركة نينتندو ومبتكر سلسلتي «سوبر ماريو» و«أسطورة زيلدا»؟",
+      "answerAr": "شيغيرو مياموتو",
+      "acceptedAnswers": [
+        "شيغيرو مياموتو",
+        "مياموتو",
+        "Shigeru Miyamoto"
+      ],
+      "choicesAr": [
+        "ساتورو إيواتا",
+        "ماسهيرو ساكوراي",
+        "إيجي أونوما",
+        "شيغيرو مياموتو"
+      ],
+      "hintsAr": [
+        "ابتكر أيضاً شخصيات «دونكي كونغ» و«ستار فوكس» و«بيكمين».",
+        "يُلقّب في صناعة الألعاب بـ«الأب الروحي لألعاب الفيديو الحديثة»."
+      ],
+      "source": "Nintendo Official Biography"
+    },
+    {
+      "uid": 298,
+      "slug": "cg-mario-original-jumpman",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "قبل أن يُطلق عليه اسم «ماريو»، بماذا كان يُسمّى بطل نينتندو عند ظهوره الأول في لعبة الأركيد «دونكي كونغ» عام 1981؟",
+      "answerAr": "جامب مان",
+      "acceptedAnswers": [
+        "جامب مان",
+        "جمب مان",
+        "Jumpman"
+      ],
+      "choicesAr": [
+        "سوبر مان",
+        "جامب مان",
+        "بلمبر مان",
+        "ريد كاب"
+      ],
+      "hintsAr": [
+        "كان يعمل نجاراً في تلك اللعبة وليس سبّاكاً، وكانت مهمته القفز فوق البراميل المتدحرجة.",
+        "يعني اسمه الأصلي بالإنجليزية «الرجل القافز»."
+      ],
+      "source": "Nintendo Arcade History (1981)"
+    },
+    {
+      "uid": 299,
+      "slug": "cg-game-boy-release-1989",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في أي عام أطلقت شركة نينتندو جهاز الألعاب المحمول الشهير «غيم بوي» (Game Boy) لأول مرة في اليابان؟",
+      "answerAr": "1989",
+      "acceptedAnswers": [
+        "1989",
+        "عام 1989"
+      ],
+      "choicesAr": [
+        "1989",
+        "1985",
+        "1991",
+        "1993"
+      ],
+      "hintsAr": [
+        "صمّمه المهندس غونبي يوكوي وطُرح في اليابان يوم 21 أبريل قبل نهاية الثمانينيات.",
+        "حقق انتشاراً عالمياً هائلاً بفضل إرفاق لعبة «تيتريس» معه في الأسواق الغربية."
+      ],
+      "source": "Nintendo Hardware History"
+    },
+    {
+      "uid": 300,
+      "slug": "cg-ps2-top-playstation",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "أي جهاز ألعاب منزلي من سوني حقق أعلى مبيعات في تاريخ أجهزة بلايستيشن (بأكثر من 155 مليون وحدة) منذ إطلاقه عام 2000؟",
+      "answerAr": "بلايستيشن 2",
+      "acceptedAnswers": [
+        "بلايستيشن 2",
+        "PS2",
+        "بلاي ستيشن 2"
+      ],
+      "choicesAr": [
+        "بلايستيشن 1",
+        "بلايستيشن 4",
+        "بلايستيشن 2",
+        "بلايستيشن 3"
+      ],
+      "hintsAr": [
+        "ساهم دعمه المدمج لتشغيل أقراص DVD في انتشاره الواسع داخل ملايين المنازل.",
+        "امتدت فترة تصنيعه رسمياً نحو 13 عاماً حتى مطلع عام 2013."
+      ],
+      "source": "Sony Interactive Entertainment Sales Data"
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "anime-general",
+    "groupId": "anime-gaming",
+    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "titleAr": "أنمي عام",
+    "descriptionAr": "أشهر عوالم وشخصيات الأنمي الياباني المحبوبة",
+    "icon": "Flame",
+    "accentColor": "#8B5CF6",
+    "liveSource": "anilist_anime"
+  },
+  "questions": [
+    {
+      "uid": 241,
+      "slug": "ag-pokemon-pikachu-silhouette",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون الشهير الظاهر بظلّه في الصورة؟",
+      "answerAr": "بيكاتشو",
+      "acceptedAnswers": [
+        "بيكاتشو",
+        "Pikachu"
+      ],
+      "choicesAr": [
+        "رايتشو",
+        "بيكاتشو",
+        "إيفي",
+        "مياوث"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+        "altAr": "بوكيمون بيكاتشو",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون من النوع الكهربائي ورفيق آش كيتشام الدائم في رحلاته.",
+        "يتميز بأذنين طويلتين بطرف أسود وذيل يشبه صاعقة البرق."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 242,
+      "slug": "ag-naruto-village",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم القرية التي ينتمي إليها بطل أنمي «ناروتو» ويحلم بأن يصبح «هوكاجي» لها؟",
+      "answerAr": "قرية الورق المخفية",
+      "acceptedAnswers": [
+        "قرية الورق المخفية",
+        "كونوها",
+        "قرية الورق",
+        "قرية كونوها"
+      ],
+      "choicesAr": [
+        "قرية الورق المخفية",
+        "قرية الرمل المخفية",
+        "قرية الضباب المخفية",
+        "قرية السحاب المخفية"
+      ],
+      "hintsAr": [
+        "تُعرف باليابانية باسم «كونوهاغاكوري» وتقع في أرض النار.",
+        "تُنحت وجوه قادتها «الهوكاجي» على الجبل الصخري المطلّ عليها."
+      ],
+      "source": "Naruto Official Databook"
+    },
+    {
+      "uid": 243,
+      "slug": "ag-dragon-ball-seven",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "كم عدد كرات التنين «دراغون بول» التي يجب جمعها لاستدعاء التنين شينرون وتحقيق الأمنية؟",
+      "answerAr": "7 كرات",
+      "acceptedAnswers": [
+        "7 كرات",
+        "7",
+        "سبع كرات",
+        "سبعة"
+      ],
+      "choicesAr": [
+        "5 كرات",
+        "6 كرات",
+        "7 كرات",
+        "9 كرات"
+      ],
+      "hintsAr": [
+        "تحتوي كل كرة على عدد مختلف من النجوم الحمراء تبدأ من نجمة واحدة.",
+        "بعد تحقيق الأمنية تتناثر الكرات مجدداً في أنحاء العالم وتتحول إلى حجارة لعام كامل."
+      ],
+      "source": "Dragon Ball Encyclopedia"
+    },
+    {
+      "uid": 244,
+      "slug": "ag-aot-eren-yeager",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما اسم البطل الرئيسي في أنمي «هجوم العمالقة» (Attack on Titan) الذي ينضم إلى فيلق الاستطلاع؟",
+      "answerAr": "إيرين ييغر",
+      "acceptedAnswers": [
+        "إيرين ييغر",
+        "إيرين",
+        "إيرين ياغر",
+        "Eren Yeager"
+      ],
+      "choicesAr": [
+        "ليفاي أكرمان",
+        "أرمين أرليرت",
+        "إروين سميث",
+        "إيرين ييغر"
+      ],
+      "hintsAr": [
+        "نشأ في مقاطعة شيغانشينا مع صديقَي طفولته ميكاسا وأرمين.",
+        "اكتشف لاحقاً امتلاكه لقدرة التحول إلى «العملاق المهاجم»."
+      ],
+      "source": "Attack on Titan Official Guidebook"
+    },
+    {
+      "uid": 245,
+      "slug": "ag-demon-slayer-nezuko",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في أنمي «قاتل الشياطين» (Demon Slayer)، ما اسم أخت البطل تانجيرو كامادو التي يسعى لإعادتها إلى هيئتها البشرية؟",
+      "answerAr": "نيزوكو",
+      "acceptedAnswers": [
+        "نيزوكو",
+        "نيزوكو كامادو",
+        "Nezuko"
+      ],
+      "choicesAr": [
+        "شينوبو",
+        "نيزوكو",
+        "كاناو",
+        "ميتسوري"
+      ],
+      "hintsAr": [
+        "يحملها شقيقها خلال النهار داخل صندوق خشبي على ظهره لحمايتها من أشعة الشمس.",
+        "تشتهر بقطعة الخيزران الخضراء التي تضعها في فمها."
+      ],
+      "source": "Kimetsu no Yaiba Official Fanbook"
+    },
+    {
+      "uid": 246,
+      "slug": "ag-pokemon-charizard-silhouette",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على هذا البوكيمون الناري الشهير من الجيل الأول من خلال ظله فقط:",
+      "answerAr": "تشاريزارد",
+      "acceptedAnswers": [
+        "تشاريزارد",
+        "Charizard"
+      ],
+      "choicesAr": [
+        "تشاريزارد",
+        "دراغونايت",
+        "تشارماندر",
+        "أركاناين"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+        "altAr": "بوكيمون تشاريزارد",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "التطور النهائي لبوكيمون البداية الناري في إقليم كانتو، وهو من النوع الناري والطائر.",
+        "يشبه التنين المجنّح وتشتعل شعلة متوهجة في طرف ذيله."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 247,
+      "slug": "ag-death-note-l",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في أنمي «مذكرة الموت» (Death Note)، ما الحرف الذي يُعرف به المحقق العبقري الغامض الذي يطارد «كيرا»؟",
+      "answerAr": "إل (L)",
+      "acceptedAnswers": [
+        "إل (L)",
+        "L",
+        "إل",
+        "ال"
+      ],
+      "choicesAr": [
+        "إن (N)",
+        "إم (M)",
+        "إل (L)",
+        "كيه (K)"
+      ],
+      "hintsAr": [
+        "يشتهر بطريقته الغريبة في الجلوس على الكرسي وحبه الشديد للحلويات.",
+        "يقود التحقيق العالمي لكشف هوية لايت ياغامي الحقيقية."
+      ],
+      "source": "Death Note How to Read 13"
+    },
+    {
+      "uid": 248,
+      "slug": "ag-fma-alphonse-elric",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الشقيق الأصغر لـ«إدوارد إلريك» في أنمي «الخيميائي الفولاذي» (Fullmetal Alchemist) الذي ارتبطت روحه بدرع معدني ضخم؟",
+      "answerAr": "ألفونس إلريك",
+      "acceptedAnswers": [
+        "ألفونس إلريك",
+        "ألفونس",
+        "Alphonse Elric"
+      ],
+      "choicesAr": [
+        "روي موستانغ",
+        "مايس هيوز",
+        "فان هوهنهايم",
+        "ألفونس إلريك"
+      ],
+      "hintsAr": [
+        "يسافر مع أخيه بحثاً عن حجر الفلاسفة لاستعادة جسديهما.",
+        "يعتقد الناس خطأً بسبب ضخامة درعه أنه هو «الخيميائي الفولاذي»."
+      ],
+      "source": "Fullmetal Alchemist Official Guide"
+    },
+    {
+      "uid": 249,
+      "slug": "ag-mha-one-for-all",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "في أنمي «أكاديمية بطلي» (My Hero Academia)، ما اسم القدرة (Quirk) التي ورثها إيزوكو ميدوريا من البطل الأسطوري «أول مايت»؟",
+      "answerAr": "الواحد للجميع",
+      "acceptedAnswers": [
+        "الواحد للجميع",
+        "ون فور أول",
+        "One For All"
+      ],
+      "choicesAr": [
+        "الجميع للواحد",
+        "الواحد للجميع",
+        "الانفجار",
+        "نصف بارد نصف حار"
+      ],
+      "hintsAr": [
+        "قدرة تتوارثها الأجيال وتراكم قوة جميع حامليها السابقين.",
+        "مضادة تماماً في الاسم والهدف لقدرة الشرير الرئيسي في القصة."
+      ],
+      "source": "My Hero Academia Official Character Book"
+    },
+    {
+      "uid": 250,
+      "slug": "ag-ghibli-miyazaki",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من هو المخرج الياباني الأسطوري وأحد مؤسسي «استوديو غيبلي» الذي أخرج فيلمَي «المخطوفة» (Spirited Away) و«جاري توتورو»؟",
+      "answerAr": "هاياو ميازاكي",
+      "acceptedAnswers": [
+        "هاياو ميازاكي",
+        "ميازاكي",
+        "Hayao Miyazaki"
+      ],
+      "choicesAr": [
+        "هاياو ميازاكي",
+        "ماكوتو شينكاي",
+        "أكيرا تورياما",
+        "ماساشي كيشيموتو"
+      ],
+      "hintsAr": [
+        "أخرج أيضاً رائعة «عدنان ولينا» في بداياته وأفلاماً مثل «قلعة هاول المتحركة».",
+        "فاز بجائزتي أوسكار عن «المخطوفة» وعن «الفتى ومالك الحزين»."
+      ],
+      "source": "Studio Ghibli Official Filmography"
+    },
+    {
+      "uid": 251,
+      "slug": "ag-pokemon-mewtwo-silhouette",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هو البوكيمون الأسطوري الظاهر بظلّه في الصورة؟",
+      "answerAr": "ميوتو",
+      "acceptedAnswers": [
+        "ميوتو",
+        "Mewtwo"
+      ],
+      "choicesAr": [
+        "ميو",
+        "ألاكازام",
+        "ميوتو",
+        "لوكاريو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+        "altAr": "بوكيمون ميوتو",
+        "effect": "silhouette",
+        "isTransparent": true
+      },
+      "hintsAr": [
+        "بوكيمون أسطوري من الجيل الأول ذو قدرات نفسية خارقة ورقمه في البوكيدكس 150.",
+        "ابتُكر بالهندسة الوراثية انطلاقاً من الحمض النووي لبوكيمون ميو."
+      ],
+      "source": "PokéAPI Official Artwork"
+    },
+    {
+      "uid": 252,
+      "slug": "ag-jjk-gojo-domain",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في أنمي «جوجوتسو كايسن» (Jujutsu Kaisen)، ما اسم «توسيع المجال» (Domain Expansion) الخاص بالمعلم ساتورو غوجو؟",
+      "answerAr": "الفراغ اللامحدود",
+      "acceptedAnswers": [
+        "الفراغ اللامحدود",
+        "Unlimited Void",
+        "موريوكوشو"
+      ],
+      "choicesAr": [
+        "الضريح الخبيث",
+        "حديقة الظلال الخيالية",
+        "التجسّد الذاتي للكمال",
+        "الفراغ اللامحدود"
+      ],
+      "hintsAr": [
+        "يُغرق الخصم بكمية لا متناهية من المعلومات الحسية فيشّل حركته تماماً.",
+        "تترافق التقنية مع إشارة تقاطع إصبعي السبابة والوسطى لدى غوجو."
+      ],
+      "source": "Jujutsu Kaisen Official Fanbook"
+    },
+    {
+      "uid": 253,
+      "slug": "ag-bleach-zangetsu",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "في أنمي «بليتش» (Bleach)، ما اسم سيف الـ«زانباكتو» الخاص بالبطل إيتشيغو كوروساكي؟",
+      "answerAr": "زانجيتسو",
+      "acceptedAnswers": [
+        "زانجيتسو",
+        "زانغيتسو",
+        "Zangetsu"
+      ],
+      "choicesAr": [
+        "زابيمارو",
+        "زانجيتسو",
+        "سينبونزاكورا",
+        "هيورينمارو"
+      ],
+      "hintsAr": [
+        "يعني اسمه باليابانية «القمر القاطع» ويُطلق منه تقنية «غيتسوغا تينشو».",
+        "يظهر في هيئته الأولى كسيف ضخم يشبه الساطور الأسود."
+      ],
+      "source": "Bleach Official Character Book"
+    },
+    {
+      "uid": 254,
+      "slug": "ag-haikyuu-karasuno",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم المدرسة الثانوية التي يلعب لفريقها للكرة الطائرة البطل شويو هيناتا وتوبيو كاغياما في أنمي «هايكيو!!» (Haikyuu!!)?",
+      "answerAr": "كاراسونو",
+      "acceptedAnswers": [
+        "كاراسونو",
+        "ثانوية كاراسونو",
+        "Karasuno"
+      ],
+      "choicesAr": [
+        "كاراسونو",
+        "نيكوما",
+        "أوبا جوساي",
+        "شيراتوريزاوا"
+      ],
+      "hintsAr": [
+        "يرتدي لاعبوها اللونين الأسود والبرتقالي ويُلقّب فريقهم بـ«الغربان».",
+        "يُرفع في صالتهم الرياضية الشعار الشهير «حلّقوا» (Fly)."
+      ],
+      "source": "Haikyuu!! Official Guidebook"
+    },
+    {
+      "uid": 255,
+      "slug": "ag-spirited-away-oscar",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في أي عام فاز فيلم استوديو غيبلي «المخطوفة» (Spirited Away) بجائزة الأوسكار لأفضل فيلم رسوم متحركة ليصبح أول أنمي ياباني يحقق ذلك؟",
+      "answerAr": "2003",
+      "acceptedAnswers": [
+        "2003",
+        "عام 2003"
+      ],
+      "choicesAr": [
+        "2001",
+        "2002",
+        "2003",
+        "2005"
+      ],
+      "hintsAr": [
+        "عُرض الفيلم أول مرة في اليابان عام 2001 ونال الأوسكار في الحفل الخامس والسبعين بعد عرض نسخته العالمية.",
+        "حصل على الجائزة في شهر مارس من العام الذي تلا عرضه في الولايات المتحدة (2002)."
+      ],
+      "source": "Academy Awards (75th Oscars, 2003)"
+    }
+  ]
+}
