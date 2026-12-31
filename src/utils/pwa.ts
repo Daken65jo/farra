@@ -7,6 +7,12 @@ export const LIVE_API_BYPASS_HOSTS = [
   'raw.githubusercontent.com',
   'flagcdn.com',
   '0.peerjs.com',
+  'shared.fastly.steamstatic.com',
+  'cdn.akamai.steamstatic.com',
+  'www.youtube-nocookie.com',
+  'youtube-nocookie.com',
+  'www.youtube.com',
+  'youtube.com',
 ] as const;
 
 interface NavigatorLike {

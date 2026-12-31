@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:42:48.281Z",
+  "generatedAt": "2026-12-31T20:00:18.183Z",
   "groups": [
     {
       "id": "islamic",
@@ -350,11 +350,11 @@
       "icon": "Tv",
       "accentColor": "#A855F7",
       "packPath": "./data/packs/spacetoon-classics.json",
-      "questionCount": 30,
+      "questionCount": 45,
       "difficultyCounts": {
-        "200": 10,
-        "400": 10,
-        "600": 10
+        "200": 15,
+        "400": 15,
+        "600": 15
       }
     },
     {
@@ -882,6 +882,39 @@
       "icon": "Landmark",
       "accentColor": "#D97706",
       "packPath": "./data/packs/jordan.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "game-covers",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "غلاف الألعاب",
+      "descriptionAr": "تعرّف على الاسم الكامل للعبة وإصدارها من الغلاف الفني الخالي من العنوان",
+      "icon": "Image",
+      "accentColor": "#0EA5E9",
+      "isVisual": true,
+      "packPath": "./data/packs/game-covers.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "game-clips",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "مقاطع ألعاب",
+      "descriptionAr": "شاهد مقطع لعب قصير وحدّد اسم اللعبة أو الحدث المعروض بدقة",
+      "icon": "Clapperboard",
+      "accentColor": "#EF4444",
+      "packPath": "./data/packs/game-clips.json",
       "questionCount": 30,
       "difficultyCounts": {
         "200": 10,

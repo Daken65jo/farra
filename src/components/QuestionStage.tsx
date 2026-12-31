@@ -32,6 +32,7 @@ import { isArabicAnswerMatch, parseArabicNumber } from '../utils/arabic';
 import { ActingStage, BuzzResult } from './RoomControls';
 import { useRoom } from '../context/RoomContext';
 import { CategoryIcon, Modal } from './UI';
+import { AudioDialogueStage, VideoClipStage } from './MediaWidgets';
 import { VisualTriviaStage } from './VisualTriviaStage';
 
 type Props = { state: GameState; turn: ActiveTurnState };
@@ -581,7 +582,7 @@ export function QuestionStage({ state, turn }: Props) {
           {q.promptAr}
         </h1>
       )}
-      <div className={q.media ? 'split' : ''}>
+      <div className={q.media || q.videoClip || q.audioDialogue ? 'split' : ''}>
         {q.media && (
           <VisualTriviaStage
             media={q.media}
@@ -590,6 +591,8 @@ export function QuestionStage({ state, turn }: Props) {
             onLoadingChange={(loading) => dispatch({ type: 'SET_MEDIA_READY', ready: !loading })}
           />
         )}
+        {q.videoClip && <VideoClipStage clip={q.videoClip} isRevealed={revealed} />}
+        {q.audioDialogue && <AudioDialogueStage dialogue={q.audioDialogue} />}
         <div className="stack">
           {q.mode === 'closest_wins' && <Guesses teams={teams} turn={turn} />}
           {!acting && (turn.choicesUnlocked || state.config.familyMode) && (

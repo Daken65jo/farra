@@ -24,6 +24,7 @@ export const EFFECT_LABELS_AR: Record<string, string> = {
   zoom: 'تكبير',
   pixelate: 'بيكسلة',
   silhouette: 'ظل أسود',
+  none: 'غلاف كامل',
 };
 
 export function VisualTriviaStage({
@@ -160,7 +161,7 @@ export function VisualTriviaStage({
 
   const alt = isRevealed ? media.altAr : 'صورة التحدي البصري';
   return (
-    <figure className="visual" data-transparent={media.isTransparent}>
+    <figure className="visual" data-transparent={media.isTransparent} data-effect={effectiveEffect}>
       <figcaption data-hidden={!isRevealed}>
         {isRevealed ? 'الصورة الكاملة' : EFFECT_LABELS_AR[effectiveEffect]}
       </figcaption>

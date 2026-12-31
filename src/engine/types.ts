@@ -1,4 +1,6 @@
-import type { CategoryMeta, Difficulty, Question } from '../schema/pack';
+import type { AudioDialogue, CategoryMeta, Difficulty, Question, VideoClip } from '../schema/pack';
+
+export type { AudioDialogue, VideoClip };
 
 export type CharadesQuestion = Extract<Question, { mode: 'charades' }>;
 

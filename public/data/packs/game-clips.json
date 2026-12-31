@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "game-clips",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "مقاطع ألعاب",
+    "descriptionAr": "شاهد مقطع لعب قصير وحدّد اسم اللعبة أو الحدث المعروض بدقة",
+    "icon": "Clapperboard",
+    "accentColor": "#EF4444"
+  },
+  "questions": [
+    {
+      "uid": 1591,
+      "slug": "game-clips-minecraft",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب القصير؛ ما اسم هذه اللعبة العالمية الأكثر مبيعاً في التاريخ؟",
+      "answerAr": "ماينكرافت (Minecraft)",
+      "acceptedAnswers": [
+        "ماينكرافت (Minecraft)",
+        "ماينكرافت",
+        "Minecraft"
+      ],
+      "choicesAr": [
+        "ماينكرافت (Minecraft)",
+        "تيراريا (Terraria)",
+        "روبلوكس (Roblox)",
+        "ليغو وورلدز (LEGO Worlds)"
+      ],
+      "videoClip": {
+        "youtubeId": "MmB9b5njVbA",
+        "startSeconds": 16,
+        "endSeconds": 32
+      },
+      "hintsAr": [
+        "عالم مفتوح يتكوّن بالكامل من مكعبات يمكن تكسيرها وبناؤها بحرية.",
+        "طوّرها استوديو Mojang وتضم مخلوقات شهيرة مثل الـCreeper ووحش التنين Ender Dragon."
+      ],
+      "source": "Official Minecraft Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1592,
+      "slug": "game-clips-fortnite",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب القصير؛ ما اسم لعبة الباتل رويال الشهيرة التي يظهر فيها البناء والقتال؟",
+      "answerAr": "فورتنايت (Fortnite)",
+      "acceptedAnswers": [
+        "فورتنايت (Fortnite)",
+        "فورتنايت",
+        "Fortnite",
+        "Fortnite Battle Royale"
+      ],
+      "choicesAr": [
+        "أبيكس ليجندز (Apex Legends)",
+        "فورتنايت (Fortnite)",
+        "ببجي (PUBG)",
+        "وارزون (Warzone)"
+      ],
+      "videoClip": {
+        "youtubeId": "WJW-bzXZM8M",
+        "startSeconds": 25,
+        "endSeconds": 41
+      },
+      "hintsAr": [
+        "لعبة باتل رويال مجانية لـ100 لاعب يقفزون من حافلة المعركة الطائرة فوق الجزيرة.",
+        "من تطوير شركة Epic Games وتتميز ببناء الجدران والمنحدرات السريع أثناء المواجهات."
+      ],
+      "source": "PlayStation Official Fortnite Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1593,
+      "slug": "game-clips-super-mario-odyssey",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل لهذا الإصدار من سلسلة «سوبر ماريو» على نينتندو سويتش؟",
+      "answerAr": "سوبر ماريو أوديسي (Super Mario Odyssey)",
+      "acceptedAnswers": [
+        "سوبر ماريو أوديسي (Super Mario Odyssey)",
+        "سوبر ماريو أوديسي",
+        "Super Mario Odyssey"
+      ],
+      "choicesAr": [
+        "سوبر ماريو جالاكسي (Super Mario Galaxy)",
+        "سوبر ماريو أوديسي (Super Mario Odyssey)",
+        "سوبر ماريو 3D وورلد (Super Mario 3D World)",
+        "سوبر ماريو وندر (Super Mario Bros. Wonder)"
+      ],
+      "videoClip": {
+        "youtubeId": "wGQHQc_3ycE",
+        "startSeconds": 42,
+        "endSeconds": 58
+      },
+      "hintsAr": [
+        "يستخدم البطل فيها قبعته الحية «كابي» للتحكم بالأعداء والمخلوقات حول الممالك المختلفة.",
+        "يسافر فيها بسفينته الطائرة التي تشبه القبعة لجمع «أقمار القوة» وإنقاذ الأميرة بيتش."
+      ],
+      "source": "Nintendo of America E3 2017 Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1594,
+      "slug": "game-clips-rocket-league",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة كرة القدم بالسيارات الصاروخية الظاهرة في العرض؟",
+      "answerAr": "روكيت ليغ (Rocket League)",
+      "acceptedAnswers": [
+        "روكيت ليغ (Rocket League)",
+        "روكيت ليغ",
+        "روكيت ليج",
+        "Rocket League"
+      ],
+      "choicesAr": [
+        "روكيت ليغ (Rocket League)",
+        "نيد فور سبيد (Need for Speed)",
+        "تراك مانيا (Trackmania)",
+        "ديستراكشن أول ستارز (Destruction AllStars)"
+      ],
+      "videoClip": {
+        "youtubeId": "SgSX3gOrj60",
+        "startSeconds": 28,
+        "endSeconds": 44
+      },
+      "hintsAr": [
+        "تجمع بين سباقات السيارات الطائرة وتسجيل الأهداف بكرة عملاقة داخل ساحة مغلقة.",
+        "طوّرها استوديو Psyonix وأصبحت مجانية للعب على جميع المنصات."
+      ],
+      "source": "Rocket League Official Free To Play Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1595,
+      "slug": "game-clips-among-us",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "شاهد المقطع؛ ما اسم اللعبة الجماعية التي يتعاون فيها الطاقم لكشف «المحتال»؟",
+      "answerAr": "أمونغ أس (Among Us)",
+      "acceptedAnswers": [
+        "أمونغ أس (Among Us)",
+        "أمونغ أس",
+        "امونج اس",
+        "Among Us"
+      ],
+      "choicesAr": [
+        "فول غايز (Fall Guys)",
+        "أمونغ أس (Among Us)",
+        "ليثال كومباني (Lethal Company)",
+        "غوس غوس داك (Goose Goose Duck)"
+      ],
+      "videoClip": {
+        "youtubeId": "9pyYq9lpjls",
+        "startSeconds": 25,
+        "endSeconds": 41
+      },
+      "hintsAr": [
+        "تشتهر بالاجتماعات الطارئة للتصويت على طرد المشتبه به من السفينة الفضائية.",
+        "تضم أدواراً إضافية مثل العالم والمهندس والملاك الحارس والمتنكّر."
+      ],
+      "source": "Among Us Official Roles Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1596,
+      "slug": "game-clips-ea-fc-24",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب؛ ما الاسم الجديد لسلسلة كرة القدم من EA في أول إصدار بعد انتهاء اسم FIFA؟",
+      "answerAr": "إي إيه سبورتس إف سي 24 (EA SPORTS FC 24)",
+      "acceptedAnswers": [
+        "إي إيه سبورتس إف سي 24 (EA SPORTS FC 24)",
+        "إي إيه سبورتس إف سي 24",
+        "إف سي 24",
+        "EA SPORTS FC 24",
+        "FC 24"
+      ],
+      "choicesAr": [
+        "فيفا 23 (FIFA 23)",
+        "إي إيه سبورتس إف سي 24 (EA SPORTS FC 24)",
+        "إي فوتبول 2024 (eFootball 2024)",
+        "فوتبول مانجر 24 (Football Manager 24)"
+      ],
+      "videoClip": {
+        "youtubeId": "XhP3Xh4LMA8",
+        "startSeconds": 30,
+        "endSeconds": 46
+      },
+      "hintsAr": [
+        "صدر عام 2023 وظهر على غلافه النجم النرويجي «إيرلينغ هالاند».",
+        "قدّم تقنية HyperMotionV وأساليب اللعب PlayStyles في ملاعب كرة القدم."
+      ],
+      "source": "EA SPORTS FC 24 Official Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1597,
+      "slug": "game-clips-zelda-botw",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل لإصدار «ذا ليجند أوف زيلدا» الذي أُطلق مع نينتندو سويتش عام 2017؟",
+      "answerAr": "ذا ليجند أوف زيلدا: بريث أوف ذا وايلد (Breath of the Wild)",
+      "acceptedAnswers": [
+        "ذا ليجند أوف زيلدا: بريث أوف ذا وايلد (Breath of the Wild)",
+        "ذا ليجند أوف زيلدا: بريث أوف ذا وايلد",
+        "بريث أوف ذا وايلد",
+        "Breath of the Wild",
+        "The Legend of Zelda: Breath of the Wild"
+      ],
+      "choicesAr": [
+        "ذا ليجند أوف زيلدا: بريث أوف ذا وايلد (Breath of the Wild)",
+        "ذا ليجند أوف زيلدا: تيرز أوف ذا كينغدوم (Tears of the Kingdom)",
+        "ذا ليجند أوف زيلدا: سكايوورد سورد (Skyward Sword)",
+        "غينشين إمباكت (Genshin Impact)"
+      ],
+      "videoClip": {
+        "youtubeId": "zw47_q9wbBE",
+        "startSeconds": 64,
+        "endSeconds": 80
+      },
+      "hintsAr": [
+        "يستيقظ فيها البطل «لينك» بعد نوم دام 100 عام لاستكشاف مملكة «هايرول» المفتوحة.",
+        "فازت بجائزة لعبة العام 2017 ويستخدم فيها البطل لوح الـSheikah Slate."
+      ],
+      "source": "Nintendo Switch Presentation 2017 Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1598,
+      "slug": "game-clips-red-dead-2",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب؛ ما اسم هذه اللعبة الضخمة في الغرب الأمريكي من روكستار؟",
+      "answerAr": "ريد ديد ريدمبشن 2 (Red Dead Redemption 2)",
+      "acceptedAnswers": [
+        "ريد ديد ريدمبشن 2 (Red Dead Redemption 2)",
+        "ريد ديد ريدمبشن 2",
+        "ريد ديد 2",
+        "Red Dead Redemption 2",
+        "RDR2"
+      ],
+      "choicesAr": [
+        "جراند ثيفت أوتو 5 (GTA V)",
+        "ريد ديد ريدمبشن 2 (Red Dead Redemption 2)",
+        "مافيا (Mafia)",
+        "ويستلاند 3 (Wasteland 3)"
+      ],
+      "videoClip": {
+        "youtubeId": "RQhwEgHri1s",
+        "startSeconds": 102,
+        "endSeconds": 118
+      },
+      "hintsAr": [
+        "تجري أحداثها عام 1899 حول راعي البقر «آرثر مورغان» ورفاقه في عصابة فان دير ليند.",
+        "تتميز بتفاصيل واقعية مذهلة للخيول والصيد والمخيمات في أمريكا القديمة."
+      ],
+      "source": "Red Dead Redemption 2 Official Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1599,
+      "slug": "game-clips-spider-man-2",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب على بلايستيشن 5؛ ما الاسم الكامل لهذا الإصدار من سلسلة «سبايدرمان»؟",
+      "answerAr": "مارفل سبايدرمان 2 (Marvel’s Spider-Man 2)",
+      "acceptedAnswers": [
+        "مارفل سبايدرمان 2 (Marvel’s Spider-Man 2)",
+        "مارفل سبايدرمان 2",
+        "سبايدرمان 2",
+        "Marvel's Spider-Man 2",
+        "Spider-Man 2"
+      ],
+      "choicesAr": [
+        "مارفل سبايدرمان (2018)",
+        "سبايدرمان: مايلز موراليس (Miles Morales)",
+        "مارفل سبايدرمان 2 (Marvel’s Spider-Man 2)",
+        "باتمان: أركام نايت (Batman: Arkham Knight)"
+      ],
+      "videoClip": {
+        "youtubeId": "ZRhJT2nmvA4",
+        "startSeconds": 182,
+        "endSeconds": 198
+      },
+      "hintsAr": [
+        "تتيح التبديل الفوري بين «بيتر باركر» ببدلة السيمبيوت السوداء و«مايلز موراليس».",
+        "صدرت عام 2023 من تطوير Insomniac Games وظهر فيها «كرافن الصياد» و«فينوم»."
+      ],
+      "source": "PlayStation Marvel’s Spider-Man 2 Gameplay Reveal (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1600,
+      "slug": "game-clips-mario-kart-8",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل للعبة السباقات العائلية الأكثر مبيعاً على نينتندو سويتش؟",
+      "answerAr": "ماريو كارت 8 ديلوكس (Mario Kart 8 Deluxe)",
+      "acceptedAnswers": [
+        "ماريو كارت 8 ديلوكس (Mario Kart 8 Deluxe)",
+        "ماريو كارت 8 ديلوكس",
+        "ماريو كارت 8",
+        "Mario Kart 8 Deluxe"
+      ],
+      "choicesAr": [
+        "ماريو كارت 8 ديلوكس (Mario Kart 8 Deluxe)",
+        "كراش تيم ريسينغ (Crash Team Racing)",
+        "سونيك تيم ريسينغ (Team Sonic Racing)",
+        "ماريو كارت تور (Mario Kart Tour)"
+      ],
+      "videoClip": {
+        "youtubeId": "tKlRN2YpxRE",
+        "startSeconds": 25,
+        "endSeconds": 41
+      },
+      "hintsAr": [
+        "تشتهر بالسباق على مسارات مضادة للجاذبية واستخدام القذائف الزرقاء وقشور الموز.",
+        "باعت أكثر من 60 مليون نسخة عالمياً لتتصدر مبيعات ألعاب نينتندو سويتش."
+      ],
+      "source": "Nintendo Mario Kart 8 Deluxe Presentation Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1601,
+      "slug": "game-clips-elden-ring",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب؛ ما اسم لعبة الأكشن والعالم المفتوح التي أخرجها هيديتاكا ميازاكي عام 2022؟",
+      "answerAr": "إلدن رينغ (Elden Ring)",
+      "acceptedAnswers": [
+        "إلدن رينغ (Elden Ring)",
+        "إلدن رينغ",
+        "الدن رينج",
+        "Elden Ring"
+      ],
+      "choicesAr": [
+        "دارك سولز 3 (Dark Souls III)",
+        "إلدن رينغ (Elden Ring)",
+        "بلودبورن (Bloodborne)",
+        "سكايرم (Skyrim)"
+      ],
+      "videoClip": {
+        "youtubeId": "E3Huy2cdih0",
+        "startSeconds": 50,
+        "endSeconds": 66
+      },
+      "hintsAr": [
+        "يتنقل فيها اللاعب على ظهر الجواد الروحي «تورنت» لمواجهة زعماء مثل «مارغيت» و«مالينيا».",
+        "شارك الكاتب جورج آر. آر. مارتن في بناء أساطير عالمها المعروف بالأراضي الوسطى."
+      ],
+      "source": "Bandai Namco ELDEN RING Gameplay Reveal (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1602,
+      "slug": "game-clips-god-of-war-ragnarok",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد العرض الرسمي؛ ما الاسم الكامل لهذا الجزء الثاني من ملحمة كريتوس الإسكندنافية؟",
+      "answerAr": "غود أوف وور راغناروك (God of War Ragnarök)",
+      "acceptedAnswers": [
+        "غود أوف وور راغناروك (God of War Ragnarök)",
+        "غود أوف وور راغناروك",
+        "غود أوف وور راجناروك",
+        "God of War Ragnarök",
+        "God of War Ragnarok"
+      ],
+      "choicesAr": [
+        "غود أوف وور (2018)",
+        "غود أوف وور راغناروك (God of War Ragnarök)",
+        "غود أوف وور 3 (God of War III)",
+        "أساسنز كريد فالهالا (Valhalla)"
+      ],
+      "videoClip": {
+        "youtubeId": "QiP38EbKEIs",
+        "startSeconds": 50,
+        "endSeconds": 66
+      },
+      "hintsAr": [
+        "صدر عام 2022 واستكمل رحلة كريتوس وابنه أتريوس عبر العوالم التسعة لمواجهة ثور وأودين.",
+        "يُضاف فيه سلاح ثالث جديد بجانب الفأس والشفرات هو «رمح دروبنير»."
+      ],
+      "source": "PlayStation Arabia God of War Ragnarök Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1603,
+      "slug": "game-clips-hollow-knight",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة الميترويدفينيا المستقلة ذات الرسوم اليدوية القاتمة؟",
+      "answerAr": "هولو نايت (Hollow Knight)",
+      "acceptedAnswers": [
+        "هولو نايت (Hollow Knight)",
+        "هولو نايت",
+        "Hollow Knight"
+      ],
+      "choicesAr": [
+        "هولو نايت (Hollow Knight)",
+        "أوري أند ذا ويل أوف ذا ويسبس (Ori)",
+        "بلاسفيموس (Blasphemous)",
+        "ديد سيلز (Dead Cells)"
+      ],
+      "videoClip": {
+        "youtubeId": "UAO2urG23S4",
+        "startSeconds": 34,
+        "endSeconds": 50
+      },
+      "hintsAr": [
+        "تستكشف فيها أنفاق وأطلال مملكة الحشرات القديمة «هالونست».",
+        "طوّرها فريق صغير من ثلاثة أشخاص في أستراليا يُدعى Team Cherry عام 2017."
+      ],
+      "source": "Team Cherry Hollow Knight Release Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1604,
+      "slug": "game-clips-cuphead",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة قتال الزعماء المرسومة يدوياً بأسلوب رسوم الثلاثينيات؟",
+      "answerAr": "كاب هيد (Cuphead)",
+      "acceptedAnswers": [
+        "كاب هيد (Cuphead)",
+        "كاب هيد",
+        "كب هيد",
+        "Cuphead"
+      ],
+      "choicesAr": [
+        "كاب هيد (Cuphead)",
+        "ميكي إبيك (Epic Mickey)",
+        "رايمان ليجندز (Rayman Legends)",
+        "شانتاي (Shantae)"
+      ],
+      "videoClip": {
+        "youtubeId": "KAriv93tzI0",
+        "startSeconds": 15,
+        "endSeconds": 31
+      },
+      "hintsAr": [
+        "تشتهر بصعوبتها العالية ومواجهاتها المتواصلة مع زعماء متتابعين على جزر «إنكويل».",
+        "تدعم اللعب التعاوني المحلي بشخصيتي كاب هيد وماغمان."
+      ],
+      "source": "Studio MDHR Cuphead Launch Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1605,
+      "slug": "game-clips-sekiro",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل للعبة الشينوبي والساموراي الفائزة بلعبة العام 2019؟",
+      "answerAr": "سيكيرو: شادوز داي توايس (Sekiro: Shadows Die Twice)",
+      "acceptedAnswers": [
+        "سيكيرو: شادوز داي توايس (Sekiro: Shadows Die Twice)",
+        "سيكيرو: شادوز داي توايس",
+        "سيكيرو",
+        "Sekiro: Shadows Die Twice",
+        "Sekiro"
+      ],
+      "choicesAr": [
+        "غوست أوف تسوشيما (Ghost of Tsushima)",
+        "سيكيرو: شادوز داي توايس (Sekiro: Shadows Die Twice)",
+        "نيوه (Nioh)",
+        "رايز أوف ذا رونين (Rise of the Ronin)"
+      ],
+      "videoClip": {
+        "youtubeId": "4OgoTZXPACo",
+        "startSeconds": 41,
+        "endSeconds": 57
+      },
+      "hintsAr": [
+        "يستخدم البطل «الذئب» خطاف التسلق وذراعه الصناعية لحماية سيده الشاب «كورو» في اليابان القديمة.",
+        "طوّرتها شركة FromSoftware ونشرتها Activision بميكانيكية كسر التوازن (Posture)."
+      ],
+      "source": "Sekiro Official E3 2018 Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1606,
+      "slug": "game-clips-zelda-totk",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل لجزء عام 2023 الذي أضاف الجزر السماوية والتركيب الإبداعي لعالم هايرول؟",
+      "answerAr": "ذا ليجند أوف زيلدا: تيرز أوف ذا كينغدوم (Tears of the Kingdom)",
+      "acceptedAnswers": [
+        "ذا ليجند أوف زيلدا: تيرز أوف ذا كينغدوم (Tears of the Kingdom)",
+        "ذا ليجند أوف زيلدا: تيرز أوف ذا كينغدوم",
+        "تيرز أوف ذا كينغدوم",
+        "Tears of the Kingdom",
+        "The Legend of Zelda: Tears of the Kingdom"
+      ],
+      "choicesAr": [
+        "ذا ليجند أوف زيلدا: بريث أوف ذا وايلد (Breath of the Wild)",
+        "ذا ليجند أوف زيلدا: تيرز أوف ذا كينغدوم (Tears of the Kingdom)",
+        "هايرول واريورز (Hyrule Warriors)",
+        "إيمورتالز فينيكس رايزينغ (Immortals Fenyx Rising)"
+      ],
+      "videoClip": {
+        "youtubeId": "uHGShqcAHlQ",
+        "startSeconds": 65,
+        "endSeconds": 81
+      },
+      "hintsAr": [
+        "تمنح لينك قدرات جديدة مثل Ultrahand وFuse لبناء مركبات وأسلحة مبتكرة.",
+        "تمتد خريطتها عبر ثلاثة مستويات: الجزر السماوية، سطح هايرول، والأعماق السفلية."
+      ],
+      "source": "Nintendo Tears of the Kingdom Official Trailer #3 (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1607,
+      "slug": "game-clips-it-takes-two",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة المغامرة التعاونية الإجبارية التي فازت بجائزة لعبة العام 2021؟",
+      "answerAr": "إت تيكس تو (It Takes Two)",
+      "acceptedAnswers": [
+        "إت تيكس تو (It Takes Two)",
+        "إت تيكس تو",
+        "ات تيكس تو",
+        "It Takes Two"
+      ],
+      "choicesAr": [
+        "أواي أوت (A Way Out)",
+        "إت تيكس تو (It Takes Two)",
+        "أنرافل 2 (Unravel Two)",
+        "ساكبوي (Sackboy)"
+      ],
+      "videoClip": {
+        "youtubeId": "GAWHzGNcTEw",
+        "startSeconds": 48,
+        "endSeconds": 64
+      },
+      "hintsAr": [
+        "من إخراج جوزيف فارس واستوديو Hazelight، وتُلعب بشاشة منقسمة دائماً بين لاعبين فقط.",
+        "يتحوّل فيها الزوجان «كودي» و«ماي» إلى دميتين صغيرتين في عالم خيالي مليء بالألغاز المتجددة."
+      ],
+      "source": "EA It Takes Two Official Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1608,
+      "slug": "game-clips-overwatch-2",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب الجماعي؛ ما اسم لعبة التصويب بالفرق والأبطال (5 ضد 5) من Blizzard؟",
+      "answerAr": "أوفرواتش 2 (Overwatch 2)",
+      "acceptedAnswers": [
+        "أوفرواتش 2 (Overwatch 2)",
+        "أوفرواتش 2",
+        "Overwatch 2"
+      ],
+      "choicesAr": [
+        "أوفرواتش 2 (Overwatch 2)",
+        "بالادينز (Paladins)",
+        "تيم فورتريس 2 (Team Fortress 2)",
+        "مارفل رايفلز (Marvel Rivals)"
+      ],
+      "videoClip": {
+        "youtubeId": "dZl1yGUetjI",
+        "startSeconds": 51,
+        "endSeconds": 67
+      },
+      "hintsAr": [
+        "تضم أبطالاً شهيرين مثل «تريسر» و«راينهارت» و«غينجي» و«ميرسي».",
+        "انتقلت من 6 ضد 6 إلى 5 ضد 5 وأصبحت مجانية للعب عام 2022."
+      ],
+      "source": "PlayOverwatch Official Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1609,
+      "slug": "game-clips-valorant",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع اللعب التكتيكي؛ ما اسم لعبة التصويب بالعملاء والقدرات من شركة Riot Games؟",
+      "answerAr": "فالورانت (VALORANT)",
+      "acceptedAnswers": [
+        "فالورانت (VALORANT)",
+        "فالورانت",
+        "VALORANT",
+        "Valorant"
+      ],
+      "choicesAr": [
+        "كاونتر سترايك 2 (CS2)",
+        "فالورانت (VALORANT)",
+        "رينبو سيكس سيج (Rainbow Six Siege)",
+        "أبيكس ليجندز (Apex Legends)"
+      ],
+      "videoClip": {
+        "youtubeId": "IhhjcB2ZjIM",
+        "startSeconds": 30,
+        "endSeconds": 46
+      },
+      "hintsAr": [
+        "تجمع بين دقة التصويب الكلاسيكي وقدرات عملاء مثل «جيت» و«سوفا» و«فيونكس» و«سيج».",
+        "يدور طورها الرئيسي حول زرع أو إبطال جهاز الـSpike في جولات 5 ضد 5."
+      ],
+      "source": "VALORANT Official Launch Gameplay Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1610,
+      "slug": "game-clips-forza-horizon-5",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع القيادة؛ ما الاسم الكامل للعبة سباقات العالم المفتوح التي تجري في المكسيك؟",
+      "answerAr": "فورزا هورايزن 5 (Forza Horizon 5)",
+      "acceptedAnswers": [
+        "فورزا هورايزن 5 (Forza Horizon 5)",
+        "فورزا هورايزن 5",
+        "Forza Horizon 5",
+        "FH5"
+      ],
+      "choicesAr": [
+        "فورزا هورايزن 4 (Forza Horizon 4)",
+        "فورزا هورايزن 5 (Forza Horizon 5)",
+        "غران توريزمو 7 (Gran Turismo 7)",
+        "ذا كرو 2 (The Crew 2)"
+      ],
+      "videoClip": {
+        "youtubeId": "d_20X1YM28U",
+        "startSeconds": 119,
+        "endSeconds": 135
+      },
+      "hintsAr": [
+        "أكبر خريطة في تاريخ سلسلة Horizon وتضم العواصف الرملية وبركان Gran Caldera.",
+        "طوّرها استوديو Playground Games وصدرت عام 2021 على أجهزة Xbox والحاسب."
+      ],
+      "source": "Xbox Forza Horizon 5 Official Gameplay Demo (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1611,
+      "slug": "game-clips-portal-2",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل للعبة الألغاز الكلاسيكية من Valve التي يظهر فيها هذا المختبر؟",
+      "answerAr": "بورتال 2 (Portal 2)",
+      "acceptedAnswers": [
+        "بورتال 2 (Portal 2)",
+        "بورتال 2",
+        "Portal 2"
+      ],
+      "choicesAr": [
+        "بورتال (Portal)",
+        "بورتال 2 (Portal 2)",
+        "سوبرليمنال (Superliminal)",
+        "ستانلي بارابل (The Stanley Parable)"
+      ],
+      "videoClip": {
+        "youtubeId": "tax4e4hBBZc",
+        "startSeconds": 16,
+        "endSeconds": 32
+      },
+      "hintsAr": [
+        "أضافت إلى بندقية البوابات سوائل فيزيائية (Gels) للقفز والسرعة وشخصية «ويتلي» الساخرة.",
+        "صدرت عام 2011 وتُعد من أعلى الألعاب تقييماً في تاريخ منصة Steam."
+      ],
+      "source": "Valve Portal 2 Official Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1612,
+      "slug": "game-clips-hades",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع القتال السريع؛ ما اسم لعبة الروغلايك الإغريقية من استوديو Supergiant Games؟",
+      "answerAr": "هاديس (Hades)",
+      "acceptedAnswers": [
+        "هاديس (Hades)",
+        "هاديس",
+        "Hades"
+      ],
+      "choicesAr": [
+        "هاديس (Hades)",
+        "ديابلو 4 (Diablo IV)",
+        "كيرس أوف ذا ديد غودز (Curse of the Dead Gods)",
+        "باستيون (Bastion)"
+      ],
+      "videoClip": {
+        "youtubeId": "Bz8l935Bv0Y",
+        "startSeconds": 25,
+        "endSeconds": 41
+      },
+      "hintsAr": [
+        "يحاول فيها الأمير «زاغريوس» الخروج من العالم السفلي عبر غرف متغيّرة مع كل محاولة.",
+        "تمنحك قدرات قتالية متنوعة من شخصيات أوليمبوس مثل زيوس وبوسايدون وأثينا."
+      ],
+      "source": "Supergiant Games Hades v1.0 Launch Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1613,
+      "slug": "game-clips-celeste",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع المنصات السريع؛ ما اسم اللعبة المستقلة التي تتسلق فيها البطلة جبلاً ثلجياً شاهقاً؟",
+      "answerAr": "سيليست (Celeste)",
+      "acceptedAnswers": [
+        "سيليست (Celeste)",
+        "سيليست",
+        "Celeste"
+      ],
+      "choicesAr": [
+        "سوبر ميت بوي (Super Meat Boy)",
+        "سيليست (Celeste)",
+        "كاتانا زيرو (Katana ZERO)",
+        "تاور فول (TowerFall)"
+      ],
+      "videoClip": {
+        "youtubeId": "70d9irlxiB4",
+        "startSeconds": 24,
+        "endSeconds": 40
+      },
+      "hintsAr": [
+        "تُرشّحها مراجعات النقاد كإحدى أتقن ألعاب المنصات ثنائية الأبعاد ورُشّحت للعبة العام 2018.",
+        "تجمع فيها البطلة «مادلين» ثمار الفراولة المخبّأة في المراحل الصعبة."
+      ],
+      "source": "PlayStation Celeste Launch Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1614,
+      "slug": "game-clips-subnautica",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع تحت الماء؛ ما اسم لعبة البقاء والاستكشاف في أعماق كوكب محيطي فضائي؟",
+      "answerAr": "سابنوتيكا (Subnautica)",
+      "acceptedAnswers": [
+        "سابنوتيكا (Subnautica)",
+        "سابنوتيكا",
+        "Subnautica"
+      ],
+      "choicesAr": [
+        "سابنوتيكا (Subnautica)",
+        "رافت (Raft)",
+        "ستراندد ديب (Stranded Deep)",
+        "باروتروما (Barotrauma)"
+      ],
+      "videoClip": {
+        "youtubeId": "Rz2SNm8VguE",
+        "startSeconds": 26,
+        "endSeconds": 42
+      },
+      "hintsAr": [
+        "طوّرها استوديو Unknown Worlds وتبدأ بسقوط كبسولة النجاة رقم 5 في بحر واسع.",
+        "تواجه في الأعماق السحيقة مخلوقات بحرية ضخمة تُعرف بالـLeviathans."
+      ],
+      "source": "Subnautica Official Cinematic Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1615,
+      "slug": "game-clips-outer-wilds",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة الاستكشاف والغموض الفضائي المبنية على حلقة زمنية مدتها 22 دقيقة؟",
+      "answerAr": "أوتر وايلدز (Outer Wilds)",
+      "acceptedAnswers": [
+        "أوتر وايلدز (Outer Wilds)",
+        "أوتر وايلدز",
+        "Outer Wilds"
+      ],
+      "choicesAr": [
+        "أوتر وايلدز (Outer Wilds)",
+        "نو مانز سكاي (No Man’s Sky)",
+        "كيربال سبيس بروغرام (Kerbal Space Program)",
+        "ذا أوتر وورلدز (The Outer Worlds)"
+      ],
+      "videoClip": {
+        "youtubeId": "ZKJUMMCJvGM",
+        "startSeconds": 19,
+        "endSeconds": 35
+      },
+      "hintsAr": [
+        "من تطوير Mobius Digital ونشر Annapurna Interactive وتفوز فيها بالمعرفة وحدها لا بترقية الأسلحة.",
+        "تنطلق بمركبتك الخشبية من كوكب Timber Hearth قبل أن تنفجر الشمس في نهاية الدورة."
+      ],
+      "source": "Annapurna Interactive Outer Wilds Launch Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1616,
+      "slug": "game-clips-ori-wisps",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع الفني؛ ما الاسم الكامل للجزء الثاني من سلسلة المنصات البصرية «أوري»؟",
+      "answerAr": "أوري أند ذا ويل أوف ذا ويسبس (Ori and the Will of the Wisps)",
+      "acceptedAnswers": [
+        "أوري أند ذا ويل أوف ذا ويسبس (Ori and the Will of the Wisps)",
+        "أوري أند ذا ويل أوف ذا ويسبس",
+        "أوري 2",
+        "Ori and the Will of the Wisps"
+      ],
+      "choicesAr": [
+        "أوري أند ذا بلايند فورست (Ori and the Blind Forest)",
+        "أوري أند ذا ويل أوف ذا ويسبس (Ori and the Will of the Wisps)",
+        "هولو نايت (Hollow Knight)",
+        "ترين 4 (Trine 4)"
+      ],
+      "videoClip": {
+        "youtubeId": "NJoWjtp-EIc",
+        "startSeconds": 18,
+        "endSeconds": 34
+      },
+      "hintsAr": [
+        "صدر عام 2020 من Moon Studios وقدّم نظام قتال جديد بالسيف الروحي والقوس الضوئي.",
+        "يُعد استكمالاً مباشراً لجزء «الغابة العمياء» وتدور قصته في غابة نيوين."
+      ],
+      "source": "Xbox Ori and the Will of the Wisps Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1617,
+      "slug": "game-clips-crash-bandicoot-trilogy",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "شاهد مقطع اللعب؛ ما الاسم الكامل لحزمة إعادة صناعة ثلاثية «كراش» الكلاسيكية عام 2017؟",
+      "answerAr": "كراش بانديكوت إن. سين تريلوجي (Crash Bandicoot N. Sane Trilogy)",
+      "acceptedAnswers": [
+        "كراش بانديكوت إن. سين تريلوجي (Crash Bandicoot N. Sane Trilogy)",
+        "كراش بانديكوت إن. سين تريلوجي",
+        "كراش بانديكوت تريلوجي",
+        "Crash Bandicoot N. Sane Trilogy"
+      ],
+      "choicesAr": [
+        "كراش بانديكوت 4 (Crash Bandicoot 4)",
+        "كراش بانديكوت إن. سين تريلوجي (Crash Bandicoot N. Sane Trilogy)",
+        "كراش تيم ريسينغ نيترو فيولد (CTR Nitro-Fueled)",
+        "سبايرو ريغنايتد تريلوجي (Spyro Reignited Trilogy)"
+      ],
+      "videoClip": {
+        "youtubeId": "3VjBaR59WYQ",
+        "startSeconds": 19,
+        "endSeconds": 35
+      },
+      "hintsAr": [
+        "أعاد فيها استوديو Vicarious Visions بناء الأجزاء الثلاثة الأولى بالكامل برسومات حديثة.",
+        "تضم مغامرات كراش وشقيقته كوكو ضد الدكتور نيو كورتكس مع القناع الخشبي «أكو أكو»."
+      ],
+      "source": "Crash Bandicoot N. Sane Trilogy E3 2017 Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1618,
+      "slug": "game-clips-tekken-8",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد مقطع القتال؛ ما الاسم الكامل ورقم هذا الإصدار الأحدث من سلسلة القتال ثلاثية الأبعاد من Bandai Namco؟",
+      "answerAr": "تيكن 8 (Tekken 8)",
+      "acceptedAnswers": [
+        "تيكن 8 (Tekken 8)",
+        "تيكن 8",
+        "Tekken 8"
+      ],
+      "choicesAr": [
+        "تيكن 7 (Tekken 7)",
+        "تيكن 8 (Tekken 8)",
+        "ستريت فايتر 6 (Street Fighter 6)",
+        "مورتال كومبات 1 (Mortal Kombat 1)"
+      ],
+      "videoClip": {
+        "youtubeId": "3pwiP6oEMmw",
+        "startSeconds": 30,
+        "endSeconds": 46
+      },
+      "hintsAr": [
+        "قدّمت نظام القتال الهجومي الجديد «Heat System» وصمّمت بمحرك Unreal Engine 5 عام 2024.",
+        "يبرز فيها الصراع العائلي بين «جين كازاما» و«كازويا ميشيما» بمشاركة المقاتل العربي «شاهين»."
+      ],
+      "source": "Bandai Namco TEKKEN 8 Official Launch Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1619,
+      "slug": "game-clips-stardew-valley",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما اسم لعبة الزراعة والمغامرة المستقلة برسومات البكسل التي طوّرها مطوّر واحد؟",
+      "answerAr": "ستاردو فالي (Stardew Valley)",
+      "acceptedAnswers": [
+        "ستاردو فالي (Stardew Valley)",
+        "ستاردو فالي",
+        "Stardew Valley"
+      ],
+      "choicesAr": [
+        "ستاردو فالي (Stardew Valley)",
+        "تيراريا (Terraria)",
+        "صن هافن (Sun Haven)",
+        "هارفست مون (Harvest Moon)"
+      ],
+      "videoClip": {
+        "youtubeId": "ot7uXNQskhs",
+        "startSeconds": 52,
+        "endSeconds": 68
+      },
+      "hintsAr": [
+        "صدرت عام 2016 وباعت أكثر من 30 مليون نسخة حول العالم من تطوير ConcernedApe.",
+        "تجمع بين الزراعة وتربية الحيوانات وصيد الأسماك واستكشاف المناجم وتكوين صداقات القرية."
+      ],
+      "source": "ConcernedApe Stardew Valley Official Trailer (YouTube oEmbed Verified)"
+    },
+    {
+      "uid": 1620,
+      "slug": "game-clips-monster-hunter-world",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "شاهد المقطع؛ ما الاسم الكامل لإصدار «مونستر هنتر» الذي أطلقته كابكوم عام 2018 وحطّم أرقامها القياسية؟",
+      "answerAr": "مونستر هنتر: وورلد (Monster Hunter: World)",
+      "acceptedAnswers": [
+        "مونستر هنتر: وورلد (Monster Hunter: World)",
+        "مونستر هنتر: وورلد",
+        "مونستر هنتر وورلد",
+        "Monster Hunter: World",
+        "Monster Hunter World"
+      ],
+      "choicesAr": [
+        "مونستر هنتر: وورلد (Monster Hunter: World)",
+        "مونستر هنتر رايز (Monster Hunter Rise)",
+        "هورايزن زيرو دون (Horizon Zero Dawn)",
+        "إلدن رينغ (Elden Ring)"
+      ],
+      "videoClip": {
+        "youtubeId": "OotQrKEqe94",
+        "startSeconds": 19,
+        "endSeconds": 35
+      },
+      "hintsAr": [
+        "قدّمت خرائط متصلة دون شاشات تحميل ورافقها لاحقاً التوسعة الضخمة «Iceborne».",
+        "ينطلق الصيادون برفقة قطط الـPalico لملاحقة وحوش عملاقة كالتنانين القديمة."
+      ],
+      "source": "Capcom Monster Hunter: World Launch Trailer (YouTube oEmbed Verified)"
+    }
+  ]
+}

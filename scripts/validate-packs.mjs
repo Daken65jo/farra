@@ -106,8 +106,8 @@ function main() {
     ) {
       errors.push('Inconsistent group metadata in ' + entry.id);
     }
-    if (pack.questions.length !== 30) {
-      errors.push(`Expected exactly 30 questions in ${entry.id}, got ${pack.questions.length}`);
+    if (pack.questions.length < 30) {
+      errors.push(`Expected at least 30 questions in ${entry.id}, got ${pack.questions.length}`);
     }
     const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
@@ -152,8 +152,37 @@ function main() {
       // Family-safe zero music guard
       const textToScan = `${q.promptAr} ${q.answerAr} ${q.hintsAr.join(' ')}`;
       const extra = q.mode === 'charades' ? [q.hint, q.categoryLabel] : [];
-      if (FORBIDDEN_MUSIC_REGEX.test([textToScan, ...extra, ...q.choicesAr].join(' '))) {
+      const dialogueText = q.audioDialogue
+        ? [q.audioDialogue.script, q.audioDialogue.speakerHint ?? '']
+        : [];
+      if (
+        FORBIDDEN_MUSIC_REGEX.test(
+          [textToScan, ...extra, ...dialogueText, ...q.choicesAr].join(' '),
+        )
+      ) {
         errors.push(`${entry.id}/${q.slug}: flagged forbidden music/song term`);
+      }
+
+      if (q.videoClip) {
+        if (!/^[a-zA-Z0-9_-]{11}$/.test(q.videoClip.youtubeId)) {
+          errors.push(`${entry.id}/${q.slug}: invalid videoClip.youtubeId`);
+        }
+        if (q.videoClip.endSeconds <= q.videoClip.startSeconds) {
+          errors.push(`${entry.id}/${q.slug}: videoClip endSeconds must be > startSeconds`);
+        }
+      }
+
+      if (q.audioDialogue) {
+        if (!q.audioDialogue.script || q.audioDialogue.script.trim().length < 4) {
+          errors.push(`${entry.id}/${q.slug}: audioDialogue.script is too short`);
+        }
+        if (q.audioDialogue.audioUrl) {
+          validateMediaSrc(
+            q.audioDialogue.audioUrl,
+            `${entry.id}/${q.slug} audioDialogue.audioUrl`,
+            errors,
+          );
+        }
       }
 
       // Validate media URLs / local files
@@ -175,9 +204,13 @@ function main() {
       }
     }
 
-    if (diffCounts[200] !== 10 || diffCounts[400] !== 10 || diffCounts[600] !== 10) {
+    if (
+      diffCounts[200] < 10 ||
+      diffCounts[200] !== diffCounts[400] ||
+      diffCounts[400] !== diffCounts[600]
+    ) {
       errors.push(
-        `${entry.id}: expected exact 10/10/10 difficulty balance (got 200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]})`,
+        `${entry.id}: expected equal difficulty tiers >= 10 each (got 200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]})`,
       );
     }
 
@@ -192,9 +225,9 @@ function main() {
     }
   }
 
-  if (manifest.categories.length !== 52 || totalQuestions !== 1560) {
+  if (manifest.categories.length !== 54 || totalQuestions !== 1635) {
     errors.push(
-      `Expected 52 packs / 1,560 total questions, got ${manifest.categories.length} packs / ${totalQuestions} questions`,
+      `Expected 54 packs / 1,635 total questions, got ${manifest.categories.length} packs / ${totalQuestions} questions`,
     );
   }
 

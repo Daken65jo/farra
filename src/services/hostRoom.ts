@@ -56,10 +56,22 @@ const questionVisualSnapshot = z.object({
   imageUrl: z.string(),
   fallbackUrl: z.string().nullish(),
   altAr: z.string(),
-  effect: z.enum(['blur', 'zoom', 'pixelate', 'silhouette']),
+  effect: z.enum(['blur', 'zoom', 'pixelate', 'silhouette', 'none']),
   isTransparent: z.boolean(),
   focusPoint: z.object({ x: z.number(), y: z.number() }).nullish(),
   revealStage: z.number().int().min(0).max(3),
+});
+
+const questionVideoClipSnapshot = z.object({
+  youtubeId: z.string(),
+  startSeconds: z.number().int().min(0),
+  endSeconds: z.number().int().positive(),
+});
+
+const questionAudioDialogueSnapshot = z.object({
+  script: z.string(),
+  audioUrl: z.string().nullish(),
+  speakerHint: z.string().nullish(),
 });
 
 const liveQuestionSnapshot = z.object({
@@ -72,6 +84,8 @@ const liveQuestionSnapshot = z.object({
   prompt: z.string(),
   letter: z.string().nullish(),
   visual: questionVisualSnapshot.nullable(),
+  videoClip: questionVideoClipSnapshot.nullish(),
+  audioDialogue: questionAudioDialogueSnapshot.nullish(),
   hintsRevealed: z.array(z.string()),
   choicesVisible: z.boolean(),
   choices: z.array(z.string()),
@@ -242,6 +256,22 @@ function buildQuestionSnapshot(game: GameState): LiveQuestionSnapshot | null {
       }
     : null;
 
+  const videoClip = q.videoClip
+    ? {
+        youtubeId: q.videoClip.youtubeId,
+        startSeconds: q.videoClip.startSeconds,
+        endSeconds: q.videoClip.endSeconds,
+      }
+    : null;
+
+  const audioDialogue = q.audioDialogue
+    ? {
+        script: q.audioDialogue.script,
+        audioUrl: q.audioDialogue.audioUrl ?? null,
+        speakerHint: q.audioDialogue.speakerHint ?? null,
+      }
+    : null;
+
   return {
     tileId: turn.tileId,
     categoryTitle: column?.category.titleAr ?? (turn.isTiebreaker ? 'كسر التعادل' : 'سؤال'),
@@ -252,6 +282,8 @@ function buildQuestionSnapshot(game: GameState): LiveQuestionSnapshot | null {
     prompt: q.mode === 'charades' ? 'ولا كلمة' : q.promptAr,
     letter: q.letter ?? null,
     visual,
+    videoClip,
+    audioDialogue,
     hintsRevealed: q.mode === 'charades' ? [] : q.hintsAr.slice(0, turn.hintsRevealed),
     choicesVisible,
     choices: choicesVisible ? [...q.choicesAr] : [],

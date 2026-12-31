@@ -235,3 +235,132 @@ it('starts a 5-second buzzer countdown on buzz, ticks down to 0, and clears on r
   expect(hub.state.buzzerState.winner).toBeNull();
   expect(hub.state.buzzerState.countdownSec).toBeNull();
 });
+
+it('syncs visual effect "none", videoClip, and audioDialogue snapshots with PeerJS BinaryPack null-safety', () => {
+  const { hub, a } = setup();
+  const baseCategory = {
+    id: 'media-test',
+    groupId: 'gaming' as const,
+    groupTitleAr: 'ألعاب فيديو',
+    titleAr: 'وسائط تجريبية',
+    descriptionAr: 'فئة اختبار',
+    icon: 'Gamepad2',
+    accentColor: '#3B82F6',
+  };
+  const makeQuestion = (
+    uid: number,
+    difficulty: 200 | 400 | 600,
+    extra: Record<string, unknown>,
+  ) => ({
+    uid,
+    slug: `media-q-${uid}`,
+    difficulty,
+    mode: extra.media ? ('visual' as const) : ('direct' as const),
+    promptAr: 'ما الاسم الكامل لهذه اللعبة؟',
+    answerAr: 'بورتال 2',
+    acceptedAnswers: ['بورتال 2'],
+    choicesAr: ['بورتال 2', 'تيراريا', 'إلدن رينغ', 'هاديس'] as [
+      string,
+      string,
+      string,
+      string,
+    ],
+    hintsAr: ['تلميح 1', 'تلميح 2'] as [string, string],
+    source: 'Test',
+    ...extra,
+  });
+
+  const mediaQuestions = [
+    makeQuestion(9001, 200, {
+      media: {
+        type: 'image',
+        src: 'https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_hero.jpg',
+        altAr: 'بورتال 2',
+        effect: 'none',
+        isTransparent: false,
+      },
+    }),
+    makeQuestion(9002, 200, {
+      videoClip: { youtubeId: 'MmB9b5njVbA', startSeconds: 16, endSeconds: 32 },
+    }),
+    makeQuestion(9003, 400, {
+      audioDialogue: {
+        script: 'الحقيقة دائماً واحدة مهما اختفت الآثار!',
+        speakerHint: 'محقق صغير ذكي',
+      },
+    }),
+    makeQuestion(9004, 400, {}),
+    makeQuestion(9005, 600, {}),
+    makeQuestion(9006, 600, {}),
+  ];
+
+  const categories = Array.from({ length: 6 }, (_, i) => ({
+    category: { ...baseCategory, id: `media-test-${i}` },
+    questions: mediaQuestions.map((q, j) => ({
+      ...q,
+      uid: 9000 + i * 10 + j + 1,
+      slug: `media-q-${i}-${j}`,
+    })),
+  }));
+
+  const match = createMatchState({
+    teams: teams.map((t) => ({ ...t, selectedPowerUps: DEFAULT_TEAM_POWER_UPS })),
+    categories,
+    config: { timerPreset: 60 },
+  });
+
+  // 1. Visual effect 'none' tile (index 0)
+  const coverSelected = gameReducer(match, {
+    type: 'SELECT_TILE',
+    tileId: match.board[0].tiles[0].id,
+  });
+  const coverRevealed = gameReducer(coverSelected, { type: 'REVEAL_QUESTION' });
+  hub.sync(coverRevealed);
+  expect(hub.state.question?.visual?.effect).toBe('none');
+  expect(hub.state.question?.visual?.altAr).toBe('صورة التحدي البصري');
+  expect(hub.state.question?.videoClip).toBeNull();
+  expect(hub.state.question?.audioDialogue).toBeNull();
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+
+  // 2. VideoClip tile (index 1)
+  const clipSelected = gameReducer(match, {
+    type: 'SELECT_TILE',
+    tileId: match.board[0].tiles[1].id,
+  });
+  const clipRevealed = gameReducer(clipSelected, { type: 'REVEAL_QUESTION' });
+  hub.sync(clipRevealed);
+  expect(hub.state.question?.videoClip).toEqual({
+    youtubeId: 'MmB9b5njVbA',
+    startSeconds: 16,
+    endSeconds: 32,
+  });
+  expect(hub.state.question?.revealedAnswer).toBeUndefined();
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+
+  // 3. AudioDialogue tile (index 2)
+  const audioSelected = gameReducer(match, {
+    type: 'SELECT_TILE',
+    tileId: match.board[0].tiles[2].id,
+  });
+  const audioRevealed = gameReducer(audioSelected, { type: 'REVEAL_QUESTION' });
+  hub.sync(audioRevealed);
+  expect(hub.state.question?.audioDialogue).toEqual({
+    script: 'الحقيقة دائماً واحدة مهما اختفت الآثار!',
+    audioUrl: null,
+    speakerHint: 'محقق صغير ذكي',
+  });
+  expect(hub.state.question?.revealedAnswer).toBeUndefined();
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+});

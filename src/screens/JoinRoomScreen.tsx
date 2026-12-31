@@ -20,6 +20,7 @@ import {
   type Snapshot,
 } from '../services/hostRoom';
 import { BuzzResult } from '../components/RoomControls';
+import { AudioDialogueStage, VideoClipStage } from '../components/MediaWidgets';
 import { accent, CategoryIcon } from '../components/UI';
 import { VisualTriviaStage } from '../components/VisualTriviaStage';
 import { isArabicAnswerMatch } from '../utils/arabic';
@@ -177,6 +178,20 @@ function QuestionMirror({ question }: { question: LiveQuestionSnapshot }) {
           }}
           hintsRevealed={question.visual.revealStage}
           isRevealed={question.answerRevealed}
+        />
+      )}
+
+      {question.videoClip && (
+        <VideoClipStage clip={question.videoClip} isRevealed={question.answerRevealed} />
+      )}
+
+      {question.audioDialogue && (
+        <AudioDialogueStage
+          dialogue={{
+            script: question.audioDialogue.script,
+            audioUrl: question.audioDialogue.audioUrl ?? undefined,
+            speakerHint: question.audioDialogue.speakerHint ?? undefined,
+          }}
         />
       )}
 

@@ -13,8 +13,29 @@ export const QuestionModeSchema = z.enum([
 ]);
 export type QuestionMode = z.infer<typeof QuestionModeSchema>;
 
-export const VisualEffectSchema = z.enum(['blur', 'zoom', 'pixelate', 'silhouette']);
+export const VisualEffectSchema = z.enum(['blur', 'zoom', 'pixelate', 'silhouette', 'none']);
 export type VisualEffect = z.infer<typeof VisualEffectSchema>;
+
+export const VideoClipSchema = z
+  .object({
+    youtubeId: z
+      .string()
+      .regex(/^[a-zA-Z0-9_-]{11}$/, 'YouTube ID must be an 11-character video identifier'),
+    startSeconds: z.number().int().min(0),
+    endSeconds: z.number().int().positive(),
+  })
+  .refine((clip) => clip.endSeconds > clip.startSeconds, {
+    message: 'videoClip.endSeconds must be greater than startSeconds',
+    path: ['endSeconds'],
+  });
+export type VideoClip = z.infer<typeof VideoClipSchema>;
+
+export const AudioDialogueSchema = z.object({
+  script: z.string().trim().min(4),
+  audioUrl: z.string().min(1).optional(),
+  speakerHint: z.string().trim().min(1).optional(),
+});
+export type AudioDialogue = z.infer<typeof AudioDialogueSchema>;
 
 export const FocusPointSchema = z.object({
   x: z.number().min(0).max(100),
@@ -53,6 +74,8 @@ const StandardQuestion = z.object({
   numericAnswer: z.number().finite().optional(),
   numericUnitAr: z.string().min(1).optional(),
   media: QuestionMediaSchema.optional(),
+  videoClip: VideoClipSchema.optional(),
+  audioDialogue: AudioDialogueSchema.optional(),
   hintsAr: z.tuple([z.string().min(1), z.string().min(1)]),
   source: z.string().min(2),
 });
@@ -68,6 +91,8 @@ const CharadesQuestion = StandardQuestion.extend({
   acceptedAnswers: z.array(z.string()).default([]),
   hintsAr: z.array(z.string().max(180)).default([]),
   media: z.never().optional(),
+  videoClip: z.never().optional(),
+  audioDialogue: z.never().optional(),
 });
 
 export const QuestionSchema = z

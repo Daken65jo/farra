@@ -73,7 +73,7 @@ describe('PWA Service Worker, Icons & iOS Safari 7-Day ITP Helper', () => {
     const swPath = path.resolve(process.cwd(), 'public', 'sw.js');
     expect(fs.existsSync(swPath)).toBe(true);
     const swSource = fs.readFileSync(swPath, 'utf8');
-    expect(swSource).toContain("CACHE_NAME = 'farra-v6'");
+    expect(swSource).toContain("CACHE_NAME = 'farra-v7'");
     for (const host of LIVE_API_BYPASS_HOSTS) {
       expect(swSource).toContain(host);
     }

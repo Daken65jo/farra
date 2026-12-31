@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v6';
+const CACHE_NAME = 'farra-v7';
 
 const APP_SHELL_URLS = [
   './',
@@ -8,11 +8,11 @@ const APP_SHELL_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './data/manifest.json?groups=4',
+  './data/manifest.json?groups=5',
   /* VITE_SHELL_ASSETS */
 ];
 
-// External live APIs MUST bypass cache strictly (network-only)
+// External live APIs & specialty media CDNs MUST bypass cache strictly (network-only)
 const LIVE_API_BYPASS_HOSTS = new Set([
   'graphql.anilist.co',
   's4.anilist.co',
@@ -20,6 +20,12 @@ const LIVE_API_BYPASS_HOSTS = new Set([
   'raw.githubusercontent.com',
   'flagcdn.com',
   '0.peerjs.com',
+  'shared.fastly.steamstatic.com',
+  'cdn.akamai.steamstatic.com',
+  'www.youtube-nocookie.com',
+  'youtube-nocookie.com',
+  'www.youtube.com',
+  'youtube.com',
 ]);
 
 self.addEventListener('install', (event) => {

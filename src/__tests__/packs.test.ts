@@ -7,14 +7,14 @@ import { normalizeArabicForMatch } from '../utils/arabic';
 const publicDir = path.resolve(process.cwd(), 'public');
 const manifestPath = path.join(publicDir, 'data', 'manifest.json');
 
-describe('52-Category Content Packs & Zod Schema Validation', () => {
-  it('validates manifest.json and all 52 category packs with 1,560 unique verified questions (30 each)', () => {
+describe('54-Category Content Packs & Zod Schema Validation', () => {
+  it('validates manifest.json and all 54 category packs with 1,635 unique verified questions (>= 30 each, balanced tiers)', () => {
     expect(fs.existsSync(manifestPath)).toBe(true);
     const manifestRaw = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
     const manifest = ManifestSchema.parse(manifestRaw);
 
     expect(manifest.groups).toHaveLength(9);
-    expect(manifest.categories).toHaveLength(52);
+    expect(manifest.categories).toHaveLength(54);
 
     const seenUids = new Set<number>();
     const seenSlugs = new Set<string>();
@@ -28,7 +28,7 @@ describe('52-Category Content Packs & Zod Schema Validation', () => {
       const pack = CategoryPackSchema.parse(packRaw);
 
       expect(pack.category.id).toBe(entry.id);
-      expect(pack.questions).toHaveLength(30);
+      expect(pack.questions.length).toBeGreaterThanOrEqual(30);
 
       const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
@@ -65,11 +65,11 @@ describe('52-Category Content Packs & Zod Schema Validation', () => {
         }
       }
 
-      expect(diffCounts[200]).toBe(10);
-      expect(diffCounts[400]).toBe(10);
-      expect(diffCounts[600]).toBe(10);
+      expect(diffCounts[200]).toBeGreaterThanOrEqual(10);
+      expect(diffCounts[200]).toBe(diffCounts[400]);
+      expect(diffCounts[400]).toBe(diffCounts[600]);
     }
 
-    expect(totalQuestions).toBe(1560);
+    expect(totalQuestions).toBe(1635);
   });
 });

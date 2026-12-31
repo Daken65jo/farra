@@ -321,7 +321,11 @@ export function LiveVisualScreen() {
                 <>
                   <div className="row flex-wrap justify-center chips">
                     {(Object.keys(EFFECT_LABELS_AR) as VisualEffect[])
-                      .filter((e) => e !== 'silhouette' || question.media!.isTransparent)
+                      .filter(
+                        (e) =>
+                          e !== 'none' &&
+                          (e !== 'silhouette' || question.media!.isTransparent),
+                      )
                       .map((e) => (
                         <button
                           key={e}
