@@ -32,13 +32,14 @@ function makeQuestion(
   };
 }
 
-function makeSixCategories(
+function makeCategories(
+  count: number,
   questionMutator?: (catIdx: number, slotIdx: number, q: Question) => Question,
 ): Array<{ category: CategoryMeta; questions: Question[] }> {
   let uid = 1;
   const diffs: Difficulty[] = [200, 200, 400, 400, 600, 600];
 
-  return Array.from({ length: 6 }, (_, catIdx) => {
+  return Array.from({ length: count * 3 }, (_, catIdx) => {
     const category: CategoryMeta = {
       id: `cat-${catIdx + 1}`,
       groupId: 'islamic',
@@ -82,10 +83,10 @@ function createTestMatch(options?: {
 }): GameState {
   return createMatchState({
     teams: makeTeams(options?.teamCount ?? 3, options?.powerUps),
-    categories: makeSixCategories(options?.questionMutator),
+    categories: makeCategories(options?.teamCount ?? 3, options?.questionMutator),
     config: {
       timerPreset: 60,
-      stealTimerSec: 30,
+      stealTimerSec: 10,
       pitMode: options?.pitMode ?? 'balanced',
       familyMode: options?.familyMode ?? false,
       hatTrickBonus: options?.hatTrickBonus ?? true,
@@ -97,7 +98,7 @@ function createTestMatch(options?: {
 
 describe('Farra Game Engine & Balance Rules', () => {
   it('initializes a 6x6 board totaling exactly 14,400 base points', () => {
-    const state = createTestMatch({ teamCount: 4, hiddenTreasure: false });
+    const state = createTestMatch({ teamCount: 2, hiddenTreasure: false });
     const allTiles = state.board.flatMap((col) => col.tiles);
     expect(allTiles).toHaveLength(36);
     const total = allTiles.reduce((sum, tile) => sum + tile.difficulty, 0);
@@ -330,7 +331,7 @@ describe('Farra Game Engine & Balance Rules', () => {
     // 1-click Steal timer transition
     state = gameReducer(state, { type: 'START_STEAL_TIMER' });
     expect(state.activeTurn?.timer.stage).toBe('steal');
-    expect(state.activeTurn?.timer.remainingSec).toBe(30);
+    expect(state.activeTurn?.timer.remainingSec).toBe(10);
   });
 
   it('scales Visual / Hint Ladder points 100% -> 67% -> 33%, free hint preserves points, and 4-choice applies -50% unless Family Mode', () => {
@@ -416,4 +417,58 @@ describe('Farra Game Engine & Balance Rules', () => {
     expect(state.phase).toBe('tiebreaker');
     expect(state.tiedTeamIds).toEqual(['t1', 't2']);
   });
+});
+
+describe('Board scaling and rapid steals', () => {
+  for (const n of [2, 3, 4] as const) {
+    it(`requires ${3 * n} distinct categories for ${n} teams`, () => {
+      const teams = makeTeams(n);
+      const categories = makeCategories(n);
+      const game = createMatchState({ teams, categories });
+      expect(game.board.flatMap((c) => c.tiles)).toHaveLength(n * 18);
+      expect(game.config.stealTimerSec).toBe(10);
+      expect(() => createMatchState({ teams, categories: categories.slice(1) })).toThrow();
+      expect(() =>
+        createMatchState({ teams, categories: [categories[1], ...categories.slice(1)] }),
+      ).toThrow();
+    });
+    for (let start = 0; start < n; start++) {
+      it(`visits each opponent once from seat ${start + 1} of ${n} and keeps the original rotation`, () => {
+        const sec = start % 2 ? 15 : 10;
+        let game = createMatchState({
+          teams: makeTeams(n),
+          categories: makeCategories(n),
+          startingTeamIndex: start,
+          config: { stealTimerSec: sec },
+        });
+        const pass = { type: 'START_STEAL_TIMER' } as const;
+        game = gameReducer(game, { type: 'SELECT_TILE', tileId: game.board[0].tiles[0].id });
+        expect(gameReducer(game, pass)).toBe(game);
+        game = gameReducer(game, { type: 'REVEAL_QUESTION' });
+        for (let j = 1; j < n; j++) {
+          game = gameReducer(game, pass);
+          expect(game.activeTurn?.rapidTeamId).toBe(game.teams[(start + j) % n].id);
+          expect(game.activeTurn?.timer).toMatchObject({
+            stage: 'steal',
+            remainingSec: sec,
+            isPaused: false,
+          });
+          for (let s = 0; s < sec; s++) game = gameReducer(game, { type: 'TICK_TIMER' });
+          expect(game.activeTurn?.timer.stage).toBe('ended');
+        }
+        expect(gameReducer(game, pass)).toBe(game);
+        game = gameReducer(game, { type: 'REVEAL_ANSWER' });
+        expect(gameReducer(game, pass)).toBe(game);
+        const winner = (start + n - 1) % n;
+        game = gameReducer(game, {
+          type: 'JUDGE_QUESTION',
+          awardType: 'steal',
+          winnerTeamId: game.teams[winner].id,
+        });
+        expect(game.teams[winner].stats.stealCount).toBe(1);
+        expect(game.activeTeamIndex).toBe((start + 1) % n);
+        expect(gameReducer(game, { type: 'UNDO_LAST_TURN' }).activeTeamIndex).toBe(start);
+      });
+    }
+  }
 });

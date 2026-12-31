@@ -10,14 +10,18 @@ export function CharadesCode({
   question: CharadesQuestion;
   category: string;
 }) {
+  const url = revealUrl({
+    w: question.answerAr,
+    c: question.categoryLabel ?? category,
+    h: question.hint ?? question.hintsAr[0] ?? '',
+  });
+  return <QrCode url={url} label="رمز الاستعراض السري للاعب" />;
+}
+
+export function QrCode({ url, label }: { url: string; label: string }) {
   // Keep the encoded link out of the accessibility tree and text on the shared display.
   const code = useMemo(() => {
     try {
-      const url = revealUrl({
-        w: question.answerAr,
-        c: question.categoryLabel ?? category,
-        h: question.hint ?? question.hintsAr[0] ?? '',
-      });
       const { modules } = QRCode.create(url, { errorCorrectionLevel: 'M' });
       const { size, data } = modules;
       let path = '';
@@ -28,13 +32,13 @@ export function CharadesCode({
     } catch {
       return null;
     }
-  }, [question, category]);
-  if (!code) return <p role="alert">تعذّر إنشاء الرمز. يمكنك تخطّي السؤال دون منح نقاط.</p>;
+  }, [url]);
+  if (!code) return <p role="alert">تعذّر إنشاء الرمز.</p>;
   return (
     <svg
       className="charades-code"
       role="img"
-      aria-label="رمز الاستعراض السري للاعب"
+      aria-label={label}
       viewBox={code.viewBox}
       shapeRendering="crispEdges"
     >

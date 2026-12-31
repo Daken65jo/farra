@@ -17,6 +17,7 @@ import {
 import { sfx } from '../audio/sfx';
 import { useMatch } from '../context/MatchContext';
 import { accent, CategoryIcon, Modal } from '../components/UI';
+import { RoomControls } from '../components/RoomControls';
 import { QuestionStage } from '../components/QuestionStage';
 import type { GameState } from '../engine';
 import { parseArabicNumber } from '../utils/arabic';
@@ -124,9 +125,11 @@ function Board({ state }: { state: GameState }) {
       <div className={'row turn-title ' + team.color}>
         <Crown />
         <h2>دور فريق {team.name}</h2>
-        <span className="ms-auto">السؤال {state.turnNumber} من 36</span>
+        <span className="ms-auto">
+          السؤال {state.turnNumber} من {state.board.length * 6}
+        </span>
       </div>
-      <div className="board">
+      <div className="board" data-columns={state.board.length}>
         {state.board.map(({ category, tiles }) => (
           <section className="column" key={category.id} style={accent(category.accentColor)}>
             <h3>
@@ -199,7 +202,7 @@ export function GameScreen({
     if (!running) return;
     const interval = window.setInterval(() => dispatch({ type: 'TICK_TIMER' }), 1000);
     return () => clearInterval(interval);
-  }, [running, dispatch, timer?.stage, turn?.tileId]);
+  }, [running, dispatch, timer?.stage, turn?.rapidTeamId, turn?.tileId]);
   useEffect(() => {
     if (running && timer.remainingSec <= 5) sfx.playTick(timer.remainingSec);
     if (timer?.stage === 'ended') sfx.playWrong();
@@ -267,7 +270,11 @@ export function GameScreen({
               key={t.id}
               className={'score ' + t.color}
               data-active={
-                turn?.isTiebreaker ? state.tiedTeamIds.includes(t.id) : i === state.activeTeamIndex
+                turn?.isTiebreaker
+                  ? state.tiedTeamIds.includes(t.id)
+                  : turn?.rapidTeamId
+                    ? turn.rapidTeamId === t.id
+                    : i === state.activeTeamIndex
               }
             >
               <i className="dot" />
@@ -284,6 +291,7 @@ export function GameScreen({
               الرئيسية
             </button>
           )}
+          <RoomControls compact />
           <ScoreControls state={state} />
           <button
             className="btn tv-button"

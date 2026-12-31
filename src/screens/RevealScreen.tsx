@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { EyeOff, Home, ScanLine, ShieldCheck } from 'lucide-react';
 import { decodeCharadesPayload, type CharadesPayload } from '../utils/charades';
 
-function SecretCard({ payload }: { payload: CharadesPayload }) {
+export function SecretCard({ payload }: { payload: CharadesPayload }) {
   const [visible, setVisible] = useState(false);
   useEffect(() => {
     const hide = () => setVisible(false);

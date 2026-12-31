@@ -3,6 +3,9 @@
     padding-block-end: 126px;
     max-width: 1160px;
   }
+  .setup:has(.slots > :nth-child(7)) {
+    padding-block-end: 225px;
+  }
   .setup .panel h2 svg,
   .setup summary svg:first-child {
     color: var(--gold);

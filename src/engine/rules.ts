@@ -1,6 +1,13 @@
 import { POWER_UPS_BY_ID } from './constants';
 import type { GameState, PowerUpId } from './types';
 
+export function rapidStealOrder({ teams, activeTeamIndex }: GameState) {
+  return Array.from(
+    { length: teams.length - 1 },
+    (_, i) => teams[(activeTeamIndex + i + 1) % teams.length],
+  );
+}
+
 export type PowerUpRejectionCode =
   | 'NO_ACTIVE_TURN'
   | 'TIEBREAKER_DISABLED'
@@ -81,7 +88,7 @@ export function canActivatePowerUp(
   }
 
   // جاوب جوابين is strictly active team only (cannot be triggered during steal phase)
-  if (powerUpId === 'two_shots' && turn.timer.stage === 'steal') {
+  if (powerUpId === 'two_shots' && (turn.rapidTeamId || turn.timer.stage === 'steal')) {
     return {
       allowed: false,
       code: 'STEAL_STAGE_RESTRICTED',

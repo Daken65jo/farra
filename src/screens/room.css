@@ -1,0 +1,121 @@
+@layer screens {
+  .room-invite,
+  .room-roster,
+  .phone-teams {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .room-invite {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    margin-inline: auto;
+    gap: 24px;
+    text-align: center;
+    max-width: 100%;
+  }
+  .room-invite strong,
+  .join h1 {
+    font: 800 clamp(1.55rem, 5vw, 2rem)/1.3 var(--font-display);
+    color: var(--gold);
+  }
+  .room-invite .charades-code {
+    width: 180px;
+    max-width: 100%;
+  }
+  .room-lobby,
+  .join,
+  .buzz-result {
+    overflow-wrap: anywhere;
+  }
+  .room-roster section,
+  .buzz-result {
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--deep);
+    border-inline-start: 4px solid var(--accent);
+  }
+  .room-roster .row {
+    margin-block-start: 10px;
+  }
+  .room-roster small {
+    display: block;
+    color: var(--muted);
+  }
+  .room-roster select {
+    max-width: 45%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--panel);
+    padding: 8px;
+  }
+  dialog .room-roster {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .buzz-result {
+    color: var(--gold);
+    font-size: 1.2rem;
+  }
+  .buzz-result strong {
+    font: 800 1.55rem/1.3 var(--font-display);
+  }
+  .join {
+    max-width: 550px;
+  }
+  .join label input {
+    margin-block-start: 8px;
+  }
+  .join .score {
+    min-width: 0;
+    align-items: center;
+  }
+  .join .tag {
+    display: inline-flex;
+    vertical-align: middle;
+  }
+  .join .secret-card {
+    align-self: center;
+    padding-block: 22px;
+  }
+  .join .phone-buzzer {
+    flex-direction: column;
+    width: 100%;
+    min-height: clamp(160px, 31svh, 300px);
+    border-radius: 40px;
+    font-size: 2.2rem;
+    box-shadow: 0 8px 0 #95601a;
+    touch-action: manipulation;
+  }
+  .phone-buzzer svg {
+    width: 2em;
+    height: 2em;
+  }
+  .phone-buzzer:active {
+    transform: translateY(6px);
+  }
+  @media (max-width: 620px) {
+    .room-roster,
+    .room-invite {
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: stretch;
+    }
+    .room-invite {
+      gap: 12px;
+    }
+    .room-invite svg {
+      justify-self: center;
+    }
+    .room-invite .stack {
+      gap: 10px;
+    }
+    .rapid-chain,
+    .rapid-chain span {
+      gap: 4px;
+    }
+    .rapid-chain b {
+      padding: 3px 5px;
+      font-size: 0.9rem;
+    }
+  }
+}

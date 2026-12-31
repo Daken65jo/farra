@@ -3,6 +3,7 @@
 @import './screens/home.css';
 @import './screens/setup.css';
 @import './screens/play.css';
+@import './screens/room.css';
 
 @theme {
   --font-display: 'Cairo Variable', system-ui, sans-serif;

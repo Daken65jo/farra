@@ -18,6 +18,7 @@ import {
   calculateAwardPoints,
   canActivatePowerUp,
   evaluateClosestWins,
+  rapidStealOrder,
   POWER_UP_LIST,
   POWER_UPS_BY_ID,
   type ActiveTurnState,
@@ -27,7 +28,8 @@ import {
 } from '../engine';
 import { sfx } from '../audio/sfx';
 import { isArabicAnswerMatch, parseArabicNumber } from '../utils/arabic';
-import { CharadesCode } from './CharadesCode';
+import { ActingStage, BuzzResult } from './RoomControls';
+import { useRoom } from '../context/RoomContext';
 import { CategoryIcon, Modal } from './UI';
 import { VisualTriviaStage } from './VisualTriviaStage';
 
@@ -210,6 +212,8 @@ function Clock({ state, turn }: Props) {
     waitingForMedia,
     pausedPrimaryRemainingSec,
   } = turn.timer;
+  const order = rapidStealOrder(state);
+  const current = order.findIndex((t) => t.id === turn.rapidTeamId);
   const pauseLabel = isPaused ? 'استئناف المؤقت' : 'إيقاف المؤقت مؤقتًا';
   return (
     <div className="row clock flex-wrap">
@@ -257,14 +261,29 @@ function Clock({ state, turn }: Props) {
           )}
         </>
       )}
-      {!turn.isTiebreaker && stage !== 'phone' && stage !== 'steal' && (
-        <button
-          className="btn"
-          disabled={waitingForMedia}
-          onClick={() => dispatch({ type: 'START_STEAL_TIMER' })}
-        >
-          فرصة السرقة ({state.config.stealTimerSec} ث)
-        </button>
+      {!turn.isTiebreaker && stage !== 'phone' && (
+        <>
+          {current < order.length - 1 && (
+            <button
+              className="btn"
+              disabled={waitingForMedia}
+              onClick={() => dispatch({ type: 'START_STEAL_TIMER' })}
+            >
+              ختم السرعة: مرّر للفريق التالي ({state.config.stealTimerSec === 15 ? 15 : 10} ث)
+            </button>
+          )}
+          <div className="rapid-chain row flex-wrap" aria-label="ترتيب السرقة" aria-live="polite">
+            {order.map((t, i) => (
+              <span key={t.id} className={'row ' + t.color}>
+                {i > 0 && <span aria-hidden="true">←</span>}
+                <b aria-current={i === current} data-past={i < current}>
+                  <i className="dot" />
+                  {t.name}
+                </b>
+              </span>
+            ))}
+          </div>
+        </>
       )}
     </div>
   );
@@ -387,13 +406,15 @@ function Judgment({
 
 export function QuestionStage({ state, turn }: Props) {
   const { dispatch } = useMatch();
+  const room = useRoom();
+  const hub = room?.active ? room.hub : null;
   const [choice, setChoice] = useState('');
   const column = state.board.find((c) => c.category.id === turn.categoryId);
   const tile = column?.tiles.find((t) => t.id === turn.tileId);
   const teams = state.teams
     .filter((t) => !turn.isTiebreaker || state.tiedTeamIds.includes(t.id))
     .sort((a, b) => Number(b.id === turn.answeringTeamId) - Number(a.id === turn.answeringTeamId));
-  const team = teams.find((t) => t.id === turn.answeringTeamId)!;
+  const team = teams.find((t) => t.id === (turn.rapidTeamId ?? turn.answeringTeamId))!;
   const q = turn.question;
   const acting = q.mode === 'charades';
   const revealed = turn.isAnswerRevealed;
@@ -411,7 +432,15 @@ export function QuestionStage({ state, turn }: Props) {
         </h3>
         <p>يمكنك استخدام وسيلة واحدة في هذا الدور. بعد كشف السؤال يُغلق الدبل والحفرة.</p>
         <Powers state={state} turn={turn} />
-        <button className="btn primary" onClick={() => dispatch({ type: 'REVEAL_QUESTION' })}>
+        <button
+          className="btn primary"
+          onClick={() =>
+            dispatch({
+              type: 'REVEAL_QUESTION',
+              awaitActor: acting && hub?.players.some((p) => p.connected),
+            })
+          }
+        >
           <Eye />
           اكشف السؤال
         </button>
@@ -451,18 +480,18 @@ export function QuestionStage({ state, turn }: Props) {
               الكنز
             </>
           )}
-          {points(false)} نقطة
+          {points(Boolean(turn.rapidTeamId))} نقطة
         </b>
       </div>
+      {!revealed && hub && <BuzzResult state={hub.state} reopen={() => hub.setBuzzer(true)} />}
       {!revealed && <Clock state={state} turn={turn} />}
       {acting ? (
         !revealed && (
-          <div className="charades-stage">
-            <CharadesCode question={q} category={column?.category.titleAr ?? 'ولا كلمة'} />
-            <h1 className="prompt">
-              يمثّل اللاعب الكلمة بالإشارة بدون كلام — امسح رمز QR بجوالك لكشف الكلمة سراً
-            </h1>
-          </div>
+          <ActingStage
+            question={q}
+            category={column?.category.titleAr ?? 'ولا كلمة'}
+            rapid={!!turn.rapidTeamId}
+          />
         )
       ) : (
         <h1 className="prompt">

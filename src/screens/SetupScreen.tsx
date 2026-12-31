@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useRoom } from '../context/RoomContext';
+import { RoomControls } from '../components/RoomControls';
+import { useEffect, useState, useLayoutEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -15,6 +17,7 @@ import {
 import { accent, CategoryIcon, Modal } from '../components/UI';
 import { useMatch } from '../context/MatchContext';
 import {
+  requiredCategoryCount,
   DEFAULT_GAME_CONFIG,
   DEFAULT_TEAM_POWER_UPS,
   POWER_UP_LIST,
@@ -71,15 +74,15 @@ function Settings({
         </div>
         {config.timerPreset === 'graded' && <p>45 أو 60 أو 90 ثانية حسب صعوبة السؤال.</p>}
         <div className="row flex-wrap">
-          <b>فرصة السرقة</b>
-          {([15, 30] as const).map((n) => (
+          <b>ختم السرعة · وقت كل فريق</b>
+          {([10, 15] as const).map((n) => (
             <button
               className="btn"
               key={n}
               aria-pressed={config.stealTimerSec === n}
               onClick={() => update({ stealTimerSec: n })}
             >
-              {n} ثانية
+              {n === 10 ? '10 ثوانٍ' : '15 ثانية'}
             </button>
           ))}
         </div>
@@ -132,7 +135,17 @@ export function SetupScreen() {
       powers: [...DEFAULT_TEAM_POWER_UPS],
     })),
   );
+  const required = requiredCategoryCount(count);
   const [first, setFirst] = useState(0);
+  const hub = useRoom()?.hub;
+  useLayoutEffect(() => {
+    hub?.sync(
+      null,
+      teams
+        .slice(0, count)
+        .map((t, i) => ({ color: t.color, name: t.name.trim() || names[i], score: 0 })),
+    );
+  }, [hub, teams, count]);
   const [rolling, setRolling] = useState(false);
   const [editing, setEditing] = useState<number | null>(null);
   const [choices, setChoices] = useState<PowerUpId[]>([]);
@@ -193,12 +206,14 @@ export function SetupScreen() {
       ),
   );
   function randomize() {
-    // Draw without replacement so future groups participate without expanding the board.
+    // Draw one fresh pack per group before starting another pass.
     const remaining = [...groups];
     const chosen: string[] = [];
-    while (remaining.length && chosen.length < 6) {
+    while (chosen.length < required && chosen.length < categories.length) {
+      if (!remaining.length) remaining.push(...groups);
       const [draw] = remaining.splice(Math.floor(Math.random() * remaining.length), 1);
-      const pool = categories.filter((c) => c.groupId === draw.id);
+      const pool = categories.filter((c) => c.groupId === draw.id && !chosen.includes(c.id));
+      if (!pool.length) continue;
       const fresh = pool.filter((c) => c.fresh);
       const candidates = fresh.length ? fresh : pool;
       chosen.push(candidates[Math.floor(Math.random() * candidates.length)].id);
@@ -209,7 +224,11 @@ export function SetupScreen() {
   }
   function toggle(id: string) {
     setIds((prev) =>
-      prev.includes(id) ? prev.filter((x) => x !== id) : prev.length < 6 ? [...prev, id] : prev,
+      prev.includes(id)
+        ? prev.filter((x) => x !== id)
+        : prev.length < required
+          ? [...prev, id]
+          : prev,
     );
   }
   async function start() {
@@ -223,7 +242,8 @@ export function SetupScreen() {
         selectedPowerUps: t.powers as TeamSetupInput['selectedPowerUps'],
       }));
       await startMatch({
-        teams: [...lineup.slice(first), ...lineup.slice(0, first)],
+        teams: lineup,
+        startingTeamIndex: first,
         categoryIds: ids,
         config,
       });
@@ -252,6 +272,7 @@ export function SetupScreen() {
                 aria-pressed={count === n}
                 onClick={() => {
                   setCount(n);
+                  setIds((prev) => prev.slice(0, requiredCategoryCount(n)));
                   setFirst(0);
                 }}
               >
@@ -296,12 +317,16 @@ export function SetupScreen() {
           ))}
         </div>
       </section>
+      <RoomControls />
       <Settings config={config} update={(patch) => setConfig({ ...config, ...patch })} />
       <div className="row flex-wrap mt-3">
-        <h2>اختر 6 فئات {manifest && 'من أصل ' + categories.length}</h2>
+        <h2>
+          اختر {required} {required === 12 ? 'فئة' : 'فئات'}{' '}
+          {manifest && 'من أصل ' + categories.length}
+        </h2>
         <button className="btn ms-auto" disabled={!manifest} onClick={randomize}>
           <Shuffle />
-          اختيار عشوائي ذكي (6 فئات)
+          اختيار عشوائي ذكي ({required} {required === 12 ? 'فئة' : 'فئات'})
         </button>
       </div>
       <label className="row search">
@@ -372,7 +397,7 @@ export function SetupScreen() {
                     key={c.id}
                     className="panel category text-start"
                     style={accent(c.accentColor)}
-                    disabled={!on && ids.length === 6}
+                    disabled={!on && ids.length === required}
                     aria-pressed={on}
                     onClick={() => toggle(c.id)}
                   >
@@ -393,9 +418,11 @@ export function SetupScreen() {
       <div className="dock">
         {error && <p role="alert">{error}</p>}
         <div className="row wrap-width">
-          <bdi dir="ltr">{ids.length}/6</bdi>
+          <bdi dir="ltr">
+            {ids.length}/{required}
+          </bdi>
           <div className="slots">
-            {Array.from({ length: 6 }, (_, i) =>
+            {Array.from({ length: required }, (_, i) =>
               selected[i] ? (
                 <button
                   key={i}
@@ -414,7 +441,7 @@ export function SetupScreen() {
           </div>
           <button
             className="btn primary"
-            disabled={busy || rolling || ids.length !== 6}
+            disabled={busy || rolling || ids.length !== required}
             onClick={() => (active ? setReplace(true) : void start())}
           >
             {busy ? 'جارٍ التحضير…' : 'انطلاق الجولة'}

@@ -25,7 +25,7 @@ export interface PowerUpDefinition {
 }
 
 export type TimerPreset = 30 | 60 | 90 | 120 | 'off' | 'graded';
-export type StealTimerPreset = 30 | 15;
+export type StealTimerPreset = 10 | 15;
 export type PitMode = 'balanced' | 'classic';
 
 export interface GameConfig {
@@ -103,6 +103,7 @@ export interface ActiveTurnState {
   isTiebreaker: boolean;
   pickerTeamId: string;
   answeringTeamId: string;
+  rapidTeamId?: string;
   isQuestionRevealed: boolean;
   isAnswerRevealed: boolean;
   activePowerUp: PowerUpId | null;
@@ -176,12 +177,13 @@ export type GameAction =
       targetTeamId?: string;
       hintOrTimeChoice?: 'free_hint' | 'extra_time';
     }
-  | { type: 'REVEAL_QUESTION' }
+  | { type: 'REVEAL_QUESTION'; awaitActor?: boolean }
   | { type: 'SET_MEDIA_READY'; ready: boolean }
   | { type: 'TICK_TIMER' }
   | { type: 'TOGGLE_PAUSE_TIMER' }
   | { type: 'ADD_TIMER_SECONDS'; seconds?: number }
   | { type: 'START_STEAL_TIMER' }
+  | { type: 'START_CHARADES_TIMER' }
   | { type: 'END_PHONE_TIMER' }
   | { type: 'REVEAL_HINT' }
   | { type: 'UNLOCK_CHOICES' }

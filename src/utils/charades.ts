@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-const payloadSchema = z
+export const payloadSchema = z
   .object({
     w: z.string().trim().min(1).max(100),
     c: z.string().trim().min(1).max(100),

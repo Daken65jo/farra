@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v4';
+const CACHE_NAME = 'farra-v5';
 
 const APP_SHELL_URLS = [
   './',
@@ -19,6 +19,7 @@ const LIVE_API_BYPASS_HOSTS = new Set([
   'pokeapi.co',
   'raw.githubusercontent.com',
   'flagcdn.com',
+  '0.peerjs.com',
 ]);
 
 self.addEventListener('install', (event) => {

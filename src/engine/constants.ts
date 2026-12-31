@@ -124,7 +124,7 @@ export const DEFAULT_TEAM_POWER_UPS: [PowerUpId, PowerUpId, PowerUpId] = [
 
 export const DEFAULT_GAME_CONFIG: GameConfig = {
   timerPreset: 60,
-  stealTimerSec: 30,
+  stealTimerSec: 10,
   pitMode: 'balanced',
   hatTrickBonus: true,
   hiddenTreasure: true,
@@ -144,5 +144,7 @@ export const GRADED_TIMER_SECONDS: Record<Difficulty, number> = {
   400: 60,
   600: 90,
 };
+
+export const requiredCategoryCount = (teamCount: number) => teamCount * 3;
 
 export const BASE_BOARD_TOTAL_POINTS = 14400; // 6 categories * (2*200 + 2*400 + 2*600)

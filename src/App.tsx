@@ -20,6 +20,8 @@ import {
   VolumeX,
   X,
 } from 'lucide-react';
+import { RoomProvider } from './context/RoomContext';
+import { JoinRoomScreen } from './screens/JoinRoomScreen';
 import { MatchProvider, useMatch } from './context/MatchContext';
 import { RevealScreen } from './screens/RevealScreen';
 import { GameScreen } from './screens/GameScreen';
@@ -243,7 +245,7 @@ function Shell() {
               <HistorySync />
             ) : (
               <ol className="stack list-decimal ps-5">
-                <li>كوّنوا فريقين إلى أربعة فرق، واختاروا ست فئات وثلاث وسائل مساعدة لكل فريق.</li>
+                <li>كوّنوا فريقين إلى أربعة فرق، واختاروا لكل فريق ثلاث فئات وثلاث وسائل مساعدة.</li>
                 <li>
                   يختار صاحب الدور سؤالًا بقيمة 200 أو 400 أو 600 نقطة. استخدموا الدبل أو الحفرة قبل
                   كشف السؤال فقط.
@@ -253,10 +255,14 @@ function Shell() {
                   الخيارات الإضافية تخصم النصف خارج الوضع العائلي.
                 </li>
                 <li>
-                  إذا تعثّر الفريق، امنحوا المنافسين فرصة السرقة. اكشفوا الإجابة ثم حدّدوا من يستحق
-                  النقاط. ينتقل الدور إلى الفريق التالي دائمًا.
+                  إذا تعثّر الفريق، استخدموا «ختم السرعة» لتمرير فرصة السرقة إلى المنافسين بالترتيب.
+                  اكشفوا الإجابة ثم حدّدوا من يستحق النقاط. ينتقل الدور إلى الفريق التالي دائمًا.
                 </li>
-                <li>بعد 36 سؤالًا يفوز صاحب أعلى رصيد. عند التعادل يحسم سؤال إضافي النتيجة.</li>
+                <li>
+                  للمشاركة بالهواتف، افتحوا غرفة الهوست وشاركوا رمزها. في «سين جرس» تُعطى الأولوية
+                  لأول ضغطة تصل إلى الهوست. وفي «ولا كلمة» يختار الهوست الممثّل لتصله الكلمة سرًّا.
+                </li>
+                <li>بعد اكتمال اللوحة يفوز صاحب أعلى رصيد. عند التعادل يحسم سؤال إضافي النتيجة.</li>
                 <li>
                   في وضع التلفاز، يوقف مفتاح المسافة المؤقت ويستأنفه، ويكشف مفتاح الإدخال الإجابة.
                 </li>
@@ -277,6 +283,7 @@ function Shell() {
           />
           <Route path="/results" element={<ResultsScreen />} />
           <Route path="/reveal" element={<RevealScreen />} />
+          <Route path="/join/:roomCode?" element={<JoinRoomScreen />} />
           <Route path="/live" element={<LiveVisualScreen />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
@@ -293,7 +300,9 @@ export default function App() {
   return (
     <MatchProvider>
       <HashRouter>
-        <Shell />
+        <RoomProvider>
+          <Shell />
+        </RoomProvider>
       </HashRouter>
     </MatchProvider>
   );

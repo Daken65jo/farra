@@ -127,17 +127,21 @@ export function HomeScreen() {
             ٢–٤ فرق
           </span>
           <span>
-            <LayoutGrid />٦ فئات
+            <LayoutGrid />
+            ٦–١٢ فئة
           </span>
           <span>
             <Layers />
-            ٣٦ سؤالًا
+            ٣٦–٧٢ سؤالًا
           </span>
         </div>
         <Link to="/setup" className="btn primary start">
           <Play className="fill-current rtl:rotate-180" />
           ابدأ جولة جديدة
           <ArrowLeft className="ms-auto" />
+        </Link>
+        <Link to="/join" className="link">
+          انضم إلى غرفة
         </Link>
         {state && (
           <div className="panel resume row">
@@ -152,7 +156,10 @@ export function HomeScreen() {
                 ))}
               </div>
               {!results && (
-                <small>الأسئلة المتبقية {36 - state.playedUidsInMatch.length} من 36</small>
+                <small>
+                  الأسئلة المتبقية {state.board.length * 6 - state.playedUidsInMatch.length} من{' '}
+                  {state.board.length * 6}
+                </small>
               )}
             </Link>
             <button

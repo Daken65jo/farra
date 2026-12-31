@@ -28,6 +28,7 @@ import { countBitsInBitset } from '../utils/bitset';
 import { prefetchCategoryMedia } from '../utils/visualEffects';
 
 interface StartMatchOptions {
+  startingTeamIndex?: number;
   teams: TeamSetupInput[];
   categoryIds: string[];
   config: GameConfig;
@@ -136,7 +137,7 @@ export function MatchProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const startMatch = useCallback(
-    async ({ teams, categoryIds, config, liveOverrides }: StartMatchOptions) => {
+    async ({ teams, categoryIds, config, liveOverrides, startingTeamIndex }: StartMatchOptions) => {
       sfx.unlock();
       const packs = await loadCategoryPacks(categoryIds);
 
@@ -176,10 +177,11 @@ export function MatchProvider({ children }: { children: ReactNode }) {
       const matchState = createMatchState({
         teams,
         categories: selectedCategories,
+        startingTeamIndex,
         config,
       });
 
-      // Prefetch all visual media for the 6 chosen categories immediately at match start
+      // Prefetch all visual media for the chosen categories immediately at match start
       const allSelectedQuestions = selectedCategories.flatMap((c) => c.questions);
       prefetchCategoryMedia(allSelectedQuestions);
 

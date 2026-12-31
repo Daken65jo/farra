@@ -1,5 +1,6 @@
 import type { CategoryMeta, Question } from '../schema/pack';
 import {
+  requiredCategoryCount,
   DEFAULT_EXTRA_TIME_SECONDS,
   DEFAULT_GAME_CONFIG,
   HAT_TRICK_BONUS_POINTS,
@@ -7,7 +8,7 @@ import {
   PHONE_FRIEND_SECONDS,
   POWER_UP_EXTRA_TIME_SECONDS,
 } from './constants';
-import { canActivatePowerUp } from './rules';
+import { canActivatePowerUp, rapidStealOrder } from './rules';
 import {
   applyFlooredScoreDelta,
   calculateAwardPoints,
@@ -35,6 +36,7 @@ export interface CreateMatchParams {
     questions: Question[]; // 6 questions: 2x200, 2x400, 2x600
   }>;
   config?: Partial<GameConfig>;
+  startingTeamIndex?: number;
   rng?: () => number;
 }
 
@@ -58,10 +60,7 @@ function cloneBoard(board: readonly BoardCategoryColumn[]): BoardCategoryColumn[
   }));
 }
 
-function findTile(
-  board: readonly BoardCategoryColumn[],
-  tileId: string,
-): BoardTile | null {
+function findTile(board: readonly BoardCategoryColumn[], tileId: string): BoardTile | null {
   for (const col of board) {
     for (const tile of col.tiles) {
       if (tile.id === tileId) return tile;
@@ -88,9 +87,15 @@ export function createMatchState(params: CreateMatchParams): GameState {
   if (teamInputs.length < 2 || teamInputs.length > 4) {
     throw new Error('Farra requires between 2 and 4 teams.');
   }
-  if (categories.length !== 6) {
-    throw new Error('Farra board requires exactly 6 categories.');
+  const required = requiredCategoryCount(teamInputs.length);
+  if (
+    categories.length !== required ||
+    new Set(categories.map((c) => c.category.id)).size !== required
+  ) {
+    throw new Error(`Farra board requires exactly ${required} distinct categories.`);
   }
+  const first = params.startingTeamIndex ?? 0;
+  if (!Number.isInteger(first) || !teamInputs[first]) throw new Error('Invalid starting team.');
 
   const config: GameConfig = {
     ...DEFAULT_GAME_CONFIG,
@@ -161,7 +166,7 @@ export function createMatchState(params: CreateMatchParams): GameState {
     phase: 'board',
     config,
     teams,
-    activeTeamIndex: 0,
+    activeTeamIndex: first,
     board,
     activeTurn: null,
     lastOutcome: null,
@@ -340,6 +345,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
 
       const hasMedia = Boolean(state.activeTurn.question.media);
       const timerOff = state.config.timerPreset === 'off';
+      const awaitActor = action.awaitActor && state.activeTurn.question.mode === 'charades';
 
       return {
         ...state,
@@ -349,8 +355,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           isQuestionRevealed: true,
           timer: {
             ...state.activeTurn.timer,
-            stage: timerOff ? 'idle' : 'primary',
-            isPaused: timerOff,
+            stage: timerOff && !awaitActor ? 'idle' : 'primary',
+            isPaused: timerOff || !!awaitActor,
+            ...(awaitActor ? { totalSec: 60, remainingSec: 60 } : {}),
             waitingForMedia: hasMedia,
           },
         },
@@ -395,7 +402,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       // Timer hit 0
       if (t.stage === 'phone') {
         const resumedPrimary = t.pausedPrimaryRemainingSec ?? 0;
-        const nextStage = state.config.timerPreset === 'off' ? 'idle' : resumedPrimary > 0 ? 'primary' : 'ended';
+        const nextStage =
+          state.config.timerPreset === 'off' ? 'idle' : resumedPrimary > 0 ? 'primary' : 'ended';
         return {
           ...state,
           activeTurn: {
@@ -445,7 +453,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (!state.activeTurn) return state;
       const extra = action.seconds ?? DEFAULT_EXTRA_TIME_SECONDS;
       const t = state.activeTurn.timer;
-      const nextStage = t.stage === 'ended' ? 'primary' : t.stage;
+      const nextStage =
+        t.stage === 'ended' ? (state.activeTurn.rapidTeamId ? 'steal' : 'primary') : t.stage;
       return {
         ...state,
         activeTurn: {
@@ -461,13 +470,46 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       };
     }
 
-    case 'START_STEAL_TIMER': {
-      if (!state.activeTurn || state.phase !== 'question') return state;
-      const stealSec = state.config.stealTimerSec;
+    case 'START_CHARADES_TIMER': {
+      const turn = state.activeTurn;
+      if (state.phase !== 'question' || turn?.question.mode !== 'charades' || turn.rapidTeamId)
+        return state;
       return {
         ...state,
         activeTurn: {
-          ...state.activeTurn,
+          ...turn,
+          timer: {
+            stage: 'primary',
+            totalSec: 60,
+            remainingSec: 60,
+            isPaused: false,
+            waitingForMedia: false,
+            pausedPrimaryRemainingSec: null,
+          },
+        },
+      };
+    }
+
+    case 'START_STEAL_TIMER': {
+      const turn = state.activeTurn;
+      if (
+        !turn ||
+        state.phase !== 'question' ||
+        turn.isTiebreaker ||
+        turn.timer.waitingForMedia ||
+        turn.timer.stage === 'phone'
+      )
+        return state;
+      const order = rapidStealOrder(state);
+      const next = order[order.findIndex((t) => t.id === turn.rapidTeamId) + 1];
+      if (!next) return state;
+      // Older saved games may still specify the original 30-second steal.
+      const stealSec = state.config.stealTimerSec === 15 ? 15 : 10;
+      return {
+        ...state,
+        activeTurn: {
+          ...turn,
+          rapidTeamId: next.id,
           timer: {
             stage: 'steal',
             totalSec: stealSec,
@@ -568,10 +610,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
 
     case 'JUDGE_QUESTION': {
-      if (
-        !state.activeTurn ||
-        (state.phase !== 'question' && state.phase !== 'answer_revealed')
-      ) {
+      if (!state.activeTurn || (state.phase !== 'question' && state.phase !== 'answer_revealed')) {
         return state;
       }
 
@@ -580,9 +619,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       // Tiebreaker questions resolve via RESOLVE_TIEBREAKER
       if (turn.isTiebreaker) {
         const winnerId =
-          action.awardType === 'nobody'
-            ? null
-            : action.winnerTeamId ?? turn.answeringTeamId;
+          action.awardType === 'nobody' ? null : (action.winnerTeamId ?? turn.answeringTeamId);
         return gameReducer(state, { type: 'RESOLVE_TIEBREAKER', winnerTeamId: winnerId });
       }
 

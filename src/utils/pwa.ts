@@ -6,6 +6,7 @@ export const LIVE_API_BYPASS_HOSTS = [
   'pokeapi.co',
   'raw.githubusercontent.com',
   'flagcdn.com',
+  '0.peerjs.com',
 ] as const;
 
 interface NavigatorLike {
