@@ -1,11 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T20:00:18.183Z",
+  "generatedAt": "2026-12-31T20:22:10.440Z",
   "groups": [
     {
       "id": "islamic",
       "titleAr": "إسلاميات وتراث",
       "icon": "BookOpen"
+    },
+    {
+      "id": "jordan",
+      "titleAr": "الأردن",
+      "icon": "Landmark"
     },
     {
       "id": "geography",
@@ -875,8 +880,8 @@
     },
     {
       "id": "jordan",
-      "groupId": "geography",
-      "groupTitleAr": "دول وخرائط وتاريخ",
+      "groupId": "jordan",
+      "groupTitleAr": "الأردن",
       "titleAr": "الأردن",
       "descriptionAr": "محافظات الأردن وتاريخه ومعالم البتراء وجرش ووادي رم وتراثه وجغرافيته",
       "icon": "Landmark",
@@ -915,6 +920,118 @@
       "icon": "Clapperboard",
       "accentColor": "#EF4444",
       "packPath": "./data/packs/game-clips.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "jordan-places",
+      "groupId": "jordan",
+      "groupTitleAr": "الأردن",
+      "titleAr": "وين بالأردن؟",
+      "descriptionAr": "المدن والأودية والقلاع والمحميات والمعالم الشهيرة في محافظات الأردن",
+      "icon": "Map",
+      "accentColor": "#EA580C",
+      "packPath": "./data/packs/jordan-places.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "jordan-brands",
+      "groupId": "jordan",
+      "groupTitleAr": "الأردن",
+      "titleAr": "شعارات ومنتجات أردنية",
+      "descriptionAr": "أشهر العلامات التجارية والمنتجات المحلية والبنوك والمؤسسات الوطنية الأردنية",
+      "icon": "Award",
+      "accentColor": "#DC2626",
+      "packPath": "./data/packs/jordan-brands.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "jordan-heritage",
+      "groupId": "jordan",
+      "groupTitleAr": "الأردن",
+      "titleAr": "تراث ولهجة أردنية",
+      "descriptionAr": "الأمثال الشعبية والمفردات الأردنية الأصيلة والأكلات التراثية والعادات",
+      "icon": "Sparkles",
+      "accentColor": "#B45309",
+      "packPath": "./data/packs/jordan-heritage.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "flag-colors",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
+      "titleAr": "لون العلم",
+      "descriptionAr": "حدّد الدولة من ألوان علمها وترتيب خطوطها ورموزها المميزة بدقة",
+      "icon": "Flag",
+      "accentColor": "#E11D48",
+      "packPath": "./data/packs/flag-colors.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "anime-outfits",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
+      "titleAr": "طقم أنمي",
+      "descriptionAr": "تعرّف على شخصيات الأنمي الشهيرة من ملابسها وعباءاتها وإكسسواراتها المميزة فقط",
+      "icon": "Sparkles",
+      "accentColor": "#9333EA",
+      "packPath": "./data/packs/anime-outfits.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "gaming-outfits",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "طقم ألعاب",
+      "descriptionAr": "تعرّف على أبطال ألعاب الفيديو من دروعهم وخوذاتهم وأطقمهم القتالية المميزة فقط",
+      "icon": "Shield",
+      "accentColor": "#14B8A6",
+      "packPath": "./data/packs/gaming-outfits.json",
+      "questionCount": 30,
+      "difficultyCounts": {
+        "200": 10,
+        "400": 10,
+        "600": 10
+      }
+    },
+    {
+      "id": "overwatch",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
+      "titleAr": "أوفرواتش",
+      "descriptionAr": "أبطال أوفرواتش وقدراتهم القصوى وأدوارهم وخرائطهم الشهيرة وقصص عالم اللعبة",
+      "icon": "Rocket",
+      "accentColor": "#F97316",
+      "packPath": "./data/packs/overwatch.json",
       "questionCount": 30,
       "difficultyCounts": {
         "200": 10,

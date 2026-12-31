@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "overwatch",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
+    "titleAr": "أوفرواتش",
+    "descriptionAr": "أبطال أوفرواتش وقدراتهم القصوى وأدوارهم وخرائطهم الشهيرة وقصص عالم اللعبة",
+    "icon": "Rocket",
+    "accentColor": "#F97316"
+  },
+  "questions": [
+    {
+      "uid": 1816,
+      "slug": "overwatch-developer-blizzard",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "ما الشركة المطوّرة والناشرة للعبة التصويب الجماعية «أوفرواتش» (Overwatch) وجزئها الثاني؟",
+      "answerAr": "بليزارد إنترتينمنت",
+      "acceptedAnswers": [
+        "بليزارد إنترتينمنت",
+        "بليزارد انترتينمنت",
+        "بليزارد",
+        "Blizzard",
+        "Blizzard Entertainment"
+      ],
+      "choicesAr": [
+        "رايوت غيمز",
+        "بليزارد إنترتينمنت",
+        "فالف",
+        "إيبك غيمز"
+      ],
+      "hintsAr": [
+        "شركة ألعاب أمريكية تقع في كاليفورنيا وتشتهر أيضاً بسلسلتَي «ووركرافت» و«ستاركرافت».",
+        "أصدرت الجزء الأول من «أوفرواتش» في مايو عام 2016."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1817,
+      "slug": "overwatch-ow2-team-size",
+      "difficulty": 200,
+      "mode": "closest_wins",
+      "promptAr": "بعد الانتقال من نظام «6 ضد 6» في الجزء الأول، كم عدد اللاعبين في كل فريق داخل المباريات القياسية في «أوفرواتش 2»؟",
+      "answerAr": "5",
+      "acceptedAnswers": [
+        "5",
+        "٥",
+        "خمسة",
+        "5 لاعبين",
+        "5 ضد 5",
+        "5v5"
+      ],
+      "choicesAr": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "numericAnswer": 5,
+      "numericUnitAr": "لاعبين",
+      "hintsAr": [
+        "قلّص الجزء الثاني عدد أبطال «التانك» في كل فريق إلى بطل واحد فقط بدلاً من بطلين.",
+        "يتكون الفريق القياسي من تانك واحد وبطلَي ضرر وبطلَي دعم."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1818,
+      "slug": "overwatch-three-roles",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في نظام اختيار الأدوار (Role Queue) في «أوفرواتش»، تنقسم جميع شخصيات اللعبة إلى ثلاثة أدوار رئيسية، فما هي؟",
+      "answerAr": "تانك ودمج وسبورت",
+      "acceptedAnswers": [
+        "تانك ودمج وسبورت",
+        "تانك، دمج، سبورت",
+        "تانك وضرر ودعم",
+        "Tank Damage Support",
+        "Tank, Damage, Support"
+      ],
+      "choicesAr": [
+        "تانك ودمج وسبورت",
+        "هجومي ودفاعي وتسلل",
+        "قناص ومدفعجي وطبيب",
+        "قائد ومساعد وحارس"
+      ],
+      "hintsAr": [
+        "الدور الأول يحمي الفريق ويفتح المساحة، والثاني يلحق الضرر، والثالث يعالج الحلفاء ويساندهم.",
+        "تُعرف الأدوار الثلاثة بالإنجليزية باسم Tank وDamage وSupport."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1819,
+      "slug": "overwatch-tracer-cover-hero",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من البطلة البريطانية التي تصدّرت غلاف الجزء الأول من «أوفرواتش»، وتستخدم قدرات «Blink» و«Recall» وقدرتها القصوى «Pulse Bomb»؟",
+      "answerAr": "تريسر",
+      "acceptedAnswers": [
+        "تريسر",
+        "لينا أوكستون",
+        "Tracer",
+        "Lena Oxton"
+      ],
+      "choicesAr": [
+        "سوجورن",
+        "فرح",
+        "تريسر",
+        "سومبرا"
+      ],
+      "hintsAr": [
+        "اسمها الحقيقي لينا أوكستون وتتحكم بوقتها بفضل جهاز المسرّع الزمني على صدرها.",
+        "تقاتل بمسدسَي نبض سريعَين وتشتهر بعبارتها «Cheers, love! The cavalry's here!»."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1820,
+      "slug": "overwatch-reinhardt-tank",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "من بطل «التانك» الألماني المخضرم في «أوفرواتش» الذي يحمل درع طاقة ضخماً ومطرقة صاروخية، وقدرته القصوى «Earthshatter»؟",
+      "answerAr": "راينهارت",
+      "acceptedAnswers": [
+        "راينهارت",
+        "راينهاردت",
+        "راينهارت فيلهلم",
+        "Reinhardt",
+        "Reinhardt Wilhelm"
+      ],
+      "choicesAr": [
+        "راينهارت",
+        "وينستون",
+        "رودهوغ",
+        "زاريا"
+      ],
+      "hintsAr": [
+        "يرتدي درعاً صليبياً ضخماً ويندفع نحو الخصوم بقدرة «Charge» ليصطدم بهم بالحائط.",
+        "رافقته مهندسة الدروع «بريغيت» في رحلاته بعد حلّ منظمة أوفرواتش."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1821,
+      "slug": "overwatch-mercy-support",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من الطبيبة السويسرية (أنجيلا زيغلر) في فئة الدعم التي تعيد إحياء الحلفاء بقدرة «Resurrect» وتحلّق بقدرتها القصوى «Valkyrie»؟",
+      "answerAr": "مرسي",
+      "acceptedAnswers": [
+        "مرسي",
+        "ميرسي",
+        "Mercy"
+      ],
+      "choicesAr": [
+        "مويرا",
+        "آنا",
+        "مرسي",
+        "كيريكو"
+      ],
+      "hintsAr": [
+        "ترتدي بدلة مزودة بأجنحة مضيئة تتيح لها الطيران السريع نحو حلفائها بقدرة «Guardian Angel».",
+        "تحمل عصا «كادوسيوس» للتبديل بين شعاع العلاج الأصفر وشعاع تعزيز الضرر الأزرق."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1822,
+      "slug": "overwatch-genji-dragonblade",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "من الشينوبي السايبورغ الياباني في «أوفرواتش» الذي يرمي نجوم الشوريكن ويعكس طلقات الخصوم بـ«Deflect»، وقدرته القصوى «Dragonblade»؟",
+      "answerAr": "غينجي",
+      "acceptedAnswers": [
+        "غينجي",
+        "قينجي",
+        "جينجي",
+        "غينجي شيمادا",
+        "Genji",
+        "Genji Shimada"
+      ],
+      "choicesAr": [
+        "هانزو",
+        "غينجي",
+        "كيريكو",
+        "ريبر"
+      ],
+      "hintsAr": [
+        "ينتمي لعشيرة «شيمادا» اليابانية وساعده الراهب «زينياتا» على تقبّل جسده الآلي.",
+        "يستل سيفاً أخضر مضيئاً بطاقة التنين عند تفعيل قدرته القصوى."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1823,
+      "slug": "overwatch-dva-meka",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "من بطلة «التانك» الكورية الجنوبية (هانا سونغ) التي تقود مركبتها الآلية «MEKA» وتطلقها لتنفجر بقدرتها القصوى «Self-Destruct»؟",
+      "answerAr": "ديفا",
+      "acceptedAnswers": [
+        "ديفا",
+        "دي فا",
+        "دي.فا",
+        "D.Va",
+        "DVa"
+      ],
+      "choicesAr": [
+        "ديفا",
+        "أوريسا",
+        "جونو",
+        "سيميترا"
+      ],
+      "hintsAr": [
+        "كانت بطلة رياضات إلكترونية قبل تجنيدها في وحدة الدفاع الآلي الكورية.",
+        "تستطيع القتال خارج مركبتها الآلية بمسدس خفيف بعد تدميرها حتى تستدعي مركبة جديدة."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1824,
+      "slug": "overwatch-winston-horizon",
+      "difficulty": 200,
+      "mode": "hint_ladder",
+      "promptAr": "من الغوريلا العالم الذكي الذي نشأ في «مستعمرة القمر هورايزن» (Horizon Lunar Colony) وأطلق نداء إعادة تجميع أبطال «أوفرواتش»؟",
+      "answerAr": "وينستون",
+      "acceptedAnswers": [
+        "وينستون",
+        "ونستون",
+        "Winston"
+      ],
+      "choicesAr": [
+        "هاموند",
+        "توربيورن",
+        "وينستون",
+        "سيغما"
+      ],
+      "hintsAr": [
+        "يرتدي نظارات طبية ويقاتل بمدفع «تيسلا» الكهربائي ويضع حاجزاً قُبّياً واقياً.",
+        "قدرته القصوى هي «Primal Rage» التي تضاعف صحته وتمنحه قفزات وضربات مدمّرة."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1825,
+      "slug": "overwatch-soldier-76-visor",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "ما الاسم القتالي الذي اشتهر به «جاك موريسون» القائد السابق لأوفرواتش، وتتيح قدرته القصوى «Tactical Visor» تصويباً تلقائياً على الأعداء؟",
+      "answerAr": "سولجر 76",
+      "acceptedAnswers": [
+        "سولجر 76",
+        "سولدجر 76",
+        "الجندي 76",
+        "سولجر ٧٦",
+        "Soldier: 76",
+        "Soldier 76"
+      ],
+      "choicesAr": [
+        "كاسيدي",
+        "ريبر",
+        "سولجر 76",
+        "سوجورن"
+      ],
+      "hintsAr": [
+        "يحمل بندقية نبض ثقيلة ويستطيع الركض السريع ووضع حقل علاجي «Biotic Field».",
+        "يرتدي قناعاً مضيئاً يغطي عينيه وسترة زرقاء عليها رقمه من الخلف."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1826,
+      "slug": "overwatch-ana-amari-support",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من القناصة المصرية في فئة الدعم «Support» ووالدة البطلة «فرح»، والتي تشتهر بسهم النوم «Sleep Dart» وقدرتها القصوى «Nano Boost»؟",
+      "answerAr": "آنا",
+      "acceptedAnswers": [
+        "آنا",
+        "انا",
+        "آنا عماري",
+        "انا عماري",
+        "Ana",
+        "Ana Amari"
+      ],
+      "choicesAr": [
+        "آنا",
+        "ويدوميكر",
+        "إيلاري",
+        "آش"
+      ],
+      "hintsAr": [
+        "تُعد من الأعضاء المؤسِّسين لمنظمة «أوفرواتش» وتحمل بندقية حيوية تعالج الحلفاء وتصيب الخصوم.",
+        "تلقي قنبلة «Biotic Grenade» التي تضاعف علاج حلفائها وتمنع شفاء الأعداء مؤقتاً."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1827,
+      "slug": "overwatch-pharah-barrage",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من البطلة المصرية في «أوفرواتش» التي تحلّق في الجو بدرع الطيران القتالي «Raptora» وتطلق وابلاً متواصلاً من الصواريخ بقدرتها القصوى «Barrage»؟",
+      "answerAr": "فرح",
+      "acceptedAnswers": [
+        "فرح",
+        "فارة",
+        "فرح عماري",
+        "فريحة عماري",
+        "Pharah",
+        "Fareeha Amari"
+      ],
+      "choicesAr": [
+        "إيكو",
+        "فرح",
+        "مرسي",
+        "سوجورن"
+      ],
+      "hintsAr": [
+        "هي ابنة القناصة «آنا عماري» وتعمل قائدة أمنية في شركة «هيليكس» في مصر.",
+        "تشتهر عند تفعيل قدرتها القصوى بصيحة «Justice rains from above!»."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1828,
+      "slug": "overwatch-hanzo-dragonstrike",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من الشقيق الأكبر لـ«غينجي» في «أوفرواتش» الذي يقاتل بالقوس والسهام ويطلق تنّينَين يخترقان الجدران بقدرته القصوى «Dragonstrike»؟",
+      "answerAr": "هانزو",
+      "acceptedAnswers": [
+        "هانزو",
+        "هانزو شيمادا",
+        "Hanzo",
+        "Hanzo Shimada"
+      ],
+      "choicesAr": [
+        "هانزو",
+        "كيريكو",
+        "كاسيدي",
+        "آش"
+      ],
+      "hintsAr": [
+        "كان الوريث الأكبر لعشيرة «شيمادا» اليابانية قبل أن يهجرها نادماً على مواجهته مع شقيقه.",
+        "يمتلك سهم «Sonic Arrow» الذي يكشف تحركات الأعداء خلف الجدران."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1829,
+      "slug": "overwatch-reaper-blackwatch",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "من القائد السابق لوحدة «بلاكواتش» السرية (غابرييل رييس) الذي يقاتل ببندقيتَي «Hellfire» وقدرته القصوى الدوّارة «Death Blossom»؟",
+      "answerAr": "ريبر",
+      "acceptedAnswers": [
+        "ريبر",
+        "Reaper"
+      ],
+      "choicesAr": [
+        "دومفيست",
+        "ريبر",
+        "سولجر 76",
+        "راماترا"
+      ],
+      "hintsAr": [
+        "يرتدي قناعاً أبيض ومعطفاً أسود ويتحول إلى هيئة شبحية غير قابلة للإصابة بـ«Wraith Form».",
+        "انضم لاحقاً إلى صفوف مجلس قيادة منظمة «تالون» المعادية لأوفرواتش."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1830,
+      "slug": "overwatch-zenyatta-transcendence",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "من الراهب الأومنيك الطافي الذي يستخدم كرات التناغم «Harmony» والانشقاق «Discord»، وتجعله قدرته القصوى «Transcendence» منيعاً ويعالج فريقه؟",
+      "answerAr": "زينياتا",
+      "acceptedAnswers": [
+        "زينياتا",
+        "زنياتا",
+        "تيكارثا زينياتا",
+        "Zenyatta",
+        "Tekhartha Zenyatta"
+      ],
+      "choicesAr": [
+        "راماترا",
+        "باستيون",
+        "زينياتا",
+        "إيكو"
+      ],
+      "hintsAr": [
+        "كان من رهبان «شامبالي» في جبال نيبال ودرّب «غينجي» على تحقيق التوازن الداخلي.",
+        "تظهر له أذرع مضيئة متعددة عند تفعيل قدرته القصوى ويهتف «Experience tranquility»."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1831,
+      "slug": "overwatch-mei-blizzard",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "من عالمة المناخ الصينية التي تستخدم مدفع التجميد وتطلق روبوتها الطائر «سنوبول» (Snowball) لتجميد الأعداء بقدرتها القصوى «Blizzard»؟",
+      "answerAr": "ماي",
+      "acceptedAnswers": [
+        "ماي",
+        "مي",
+        "ماي لينغ تشو",
+        "Mei",
+        "Mei-Ling Zhou"
+      ],
+      "choicesAr": [
+        "سيميترا",
+        "زاريا",
+        "ماي",
+        "إيكو"
+      ],
+      "hintsAr": [
+        "نجت وحدها من محطة الأبحاث القطبية «Ecopoint: Antarctica» بعد نوم تبريدي دام تسع سنوات.",
+        "تستطيع بناء جدار جليدي وإحاطة نفسها بكتلة ثلجية علاجية بقدرة «Cryo-Freeze»."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1832,
+      "slug": "overwatch-widowmaker-talon",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "من القناصة الفرنسية (أميلي لاكروا) التابعة لمنظمة «تالون» التي تتنقل بخطّافها التسلقّي وتكشف الأعداء عبر الجدران بقدرتها «Infra-Sight»؟",
+      "answerAr": "ويدوميكر",
+      "acceptedAnswers": [
+        "ويدوميكر",
+        "ويدو ميكر",
+        "Widowmaker"
+      ],
+      "choicesAr": [
+        "آش",
+        "سومبرا",
+        "ويدوميكر",
+        "آنا"
+      ],
+      "hintsAr": [
+        "أبطأت منظمة «تالون» نبض قلبها فأصبحت بشرتها مزرقة وتصويبها شديد الدقة.",
+        "تستخدم بندقية «Widow's Kiss» وتزرع لغم السم «Venom Mine» لتنبيهها بموقع الخصوم."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1833,
+      "slug": "overwatch-cassidy-deadeye",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما الاسم الحالي لبطل راعي البقر الأمريكي حامل المسدس الدوّار «Peacekeeper» وصاحب القدرة القصوى «Deadeye» (عُرف سابقاً باسم McCree)؟",
+      "answerAr": "كاسيدي",
+      "acceptedAnswers": [
+        "كاسيدي",
+        "كول كاسيدي",
+        "Cassidy",
+        "Cole Cassidy"
+      ],
+      "choicesAr": [
+        "كاسيدي",
+        "آش",
+        "بوب",
+        "سولجر 76"
+      ],
+      "hintsAr": [
+        "بدأ عضواً في عصابة «ديدلوك» ثم عمل في وحدة «بلاكواتش» قبل أن يصبح حارساً متجولاً.",
+        "يُعرف اسمه الكامل بـ«كول ...» واشتهر عند إطلاق قدرته القصوى بعبارة «It's high noon»."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1834,
+      "slug": "overwatch-bastion-ganymede",
+      "difficulty": 400,
+      "mode": "hint_ladder",
+      "promptAr": "من الروبوت الأومنيك المقاتل الذي يتحول إلى هيئة المدفع الرشاش الثقيل، ويرافقه طائر أصفر صغير يُدعى «غانيميد» (Ganymede)؟",
+      "answerAr": "باستيون",
+      "acceptedAnswers": [
+        "باستيون",
+        "بستيون",
+        "Bastion"
+      ],
+      "choicesAr": [
+        "أوريسا",
+        "زينياتا",
+        "باستيون",
+        "راماترا"
+      ],
+      "hintsAr": [
+        "بقي خاملاً لعقد من الزمن وسط غابة ألمانية بعد أزمة الأومنيك حتى أيقظه طائره الصغير.",
+        "في «أوفرواتش 2» أصبحت قدرته القصوى «Configuration: Artillery» لإطلاق ثلاث قذائف مدفعية."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1835,
+      "slug": "overwatch-kings-row-london",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم خريطة «أوفرواتش» الشهيرة من نوع «Hybrid» التي تدور أحداثها ليلاً في شوارع العاصمة البريطانية لندن؟",
+      "answerAr": "كينغز رو",
+      "acceptedAnswers": [
+        "كينغز رو",
+        "كينجز رو",
+        "King's Row",
+        "Kings Row"
+      ],
+      "choicesAr": [
+        "هوليوود",
+        "أيشنفالد",
+        "نومباني",
+        "كينغز رو"
+      ],
+      "hintsAr": [
+        "تبدأ بالاستيلاء على نقطة أمام تمثال «مونداتا» ثم مرافقة الحمولة نحو مدينة الأومنيك السفلية.",
+        "تظهر في خلفيتها ساعة تشبه «بيغ بن» وحافلات لندن الحمراء بطابقين."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1836,
+      "slug": "overwatch-kiriko-kitsune-rush",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من بطلة الدعم اليابانية القادمة من بلدة «كانيزاكا» (Kanezaka) التي تستدعي ثعلباً روحياً يسرّع حلفاءها بقدرة «Kitsune Rush»؟",
+      "answerAr": "كيريكو",
+      "acceptedAnswers": [
+        "كيريكو",
+        "كيريكو كاموري",
+        "Kiriko",
+        "Kiriko Kamori"
+      ],
+      "choicesAr": [
+        "كيريكو",
+        "جونو",
+        "مرسي",
+        "إيلاري"
+      ],
+      "hintsAr": [
+        "تدرّبت في طفولتها مع «غينجي» و«هانزو» وتستطيع الانتقال عبر الجدران نحو حليف بـ«Swift Step».",
+        "تعالج بأوراق «أوفودا» وترمي خناجر «كوناي» وجرس «Protection Suzu» لإزالة التأثيرات السلبية."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1837,
+      "slug": "overwatch-ramattra-null-sector",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "من قائد منظمة «نال سيكتور» (Null Sector) في «أوفرواتش 2» الذي يبدّل بين هيئة الأومنيك وهيئة «Nemesis Form» القتالية المدرّعة؟",
+      "answerAr": "راماترا",
+      "acceptedAnswers": [
+        "راماترا",
+        "راماتر",
+        "Ramattra"
+      ],
+      "choicesAr": [
+        "دومفيست",
+        "راماترا",
+        "سيغما",
+        "ماوغا"
+      ],
+      "hintsAr": [
+        "كان سابقاً أحد رهبان «شامبالي» وزميلاً لـ«زينياتا» قبل أن يختار القتال لحماية الأومنيك.",
+        "قدرته القصوى هي «Annihilation» التي تطلق سرب طاقة يستمر ما دام الأعداء ضمن نطاقه."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1838,
+      "slug": "overwatch-oasis-iraq-map",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم خريطة السيطرة «Control» العلمية المستقبلية في عالم «أوفرواتش» والتي تقع في صحراء العراق؟",
+      "answerAr": "أواسيس",
+      "acceptedAnswers": [
+        "أواسيس",
+        "اواسيس",
+        "الواحة",
+        "Oasis"
+      ],
+      "choicesAr": [
+        "أواسيس",
+        "إليوس",
+        "نيبال",
+        "بترا"
+      ],
+      "hintsAr": [
+        "تتألف من ثلاث ساحات لعب هي: مركز المدينة (City Center)، والحدائق (Gardens)، والجامعة (University).",
+        "تُعد مقراً لأبرز العلماء في عالم اللعبة ومنهم «مويرا» وزيرة الجينات، وتشتهر بشارع السيارات المسرعة."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1839,
+      "slug": "overwatch-temple-of-anubis",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم الخريطة المصرية الكلاسيكية في «أوفرواتش» الواقعة على هضبة الجيزة، والتي تضم منشأة محروسة تحتوي على ذكاء اصطناعي خطير؟",
+      "answerAr": "معبد أنوبيس",
+      "acceptedAnswers": [
+        "معبد أنوبيس",
+        "معبد انوبيس",
+        "أنوبيس",
+        "Temple of Anubis",
+        "Anubis"
+      ],
+      "choicesAr": [
+        "معبد أنوبيس",
+        "بترا",
+        "نيكروبوليس",
+        "أواسيس"
+      ],
+      "hintsAr": [
+        "كانت من خرائط طور الهجوم الكلاسيكي (Assault) وتشتهر ببوابتها الحجرية الأولى الضيقة.",
+        "تتولى شركة «هيليكس» الأمنية التي تعمل بها «فرح» حماية المنشأة السرية داخلها."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1840,
+      "slug": "overwatch-watchpoint-gibraltar",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "ما اسم قاعدة «أوفرواتش» الساحلية التي أطلق منها «وينستون» نداء عودة الأبطال، وتُعد إحدى خرائط «Escort» الكلاسيكية الشهيرة؟",
+      "answerAr": "نقطة المراقبة: جبل طارق",
+      "acceptedAnswers": [
+        "نقطة المراقبة: جبل طارق",
+        "نقطة المراقبة جبل طارق",
+        "جبل طارق",
+        "Watchpoint: Gibraltar",
+        "Watchpoint Gibraltar",
+        "Gibraltar"
+      ],
+      "choicesAr": [
+        "دورادو",
+        "روت 66",
+        "نقطة المراقبة: جبل طارق",
+        "ريالتو"
+      ],
+      "hintsAr": [
+        "يرافق الفريق المهاجم فيها مكوك قمر صناعي عبر القاعدة حتى منصة الإطلاق الفضائية.",
+        "تقع على المضيق الجغرافي الشهير عند المدخل الغربي للبحر الأبيض المتوسط."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1841,
+      "slug": "overwatch-talon-organization",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم المنظمة الشريرة السرية المنافسة لـ«أوفرواتش»، والتي يضم مجلس قيادتها كلاً من «دومفيست» و«مويرا» و«ريبر»؟",
+      "answerAr": "تالون",
+      "acceptedAnswers": [
+        "تالون",
+        "منظمة تالون",
+        "Talon"
+      ],
+      "choicesAr": [
+        "بلاكواتش",
+        "نال سيكتور",
+        "تالون",
+        "فيشكار"
+      ],
+      "hintsAr": [
+        "تضم في صفوفها أيضاً القناصة «ويدوميكر» والقرصانة «سومبرا» والعالم الهولندي «سيغما».",
+        "يرى زعيمها «دومفيست» أن البشرية لا تصبح أقوى إلا من خلال الصراعات الكبرى."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1842,
+      "slug": "overwatch-omnic-crisis",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "ما اسم الحرب العالمية الكبرى بين البشر والروبوتات الذكية التي تأسّست منظمة «أوفرواتش» الدولية خصيصاً لإيقافها؟",
+      "answerAr": "أزمة الأومنيك",
+      "acceptedAnswers": [
+        "أزمة الأومنيك",
+        "ازمة الاومنيك",
+        "حرب الأومنيك",
+        "Omnic Crisis",
+        "The Omnic Crisis"
+      ],
+      "choicesAr": [
+        "أزمة الأومنيك",
+        "حرب تالون",
+        "انقلاب بلاكواتش",
+        "سقوط هورايزن"
+      ],
+      "hintsAr": [
+        "اندلعت حين عادت مصانع «الأومنيوم» المعطلة للعمل وأنتجت جيوشاً آلية هاجمت دول العالم.",
+        "شكّلت الأمم المتحدة على إثرها فريقاً نخبوياً ضمّ جاك موريسون وغابرييل رييس وراينهارت وآنا."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1843,
+      "slug": "overwatch-ana-nano-boost-stats",
+      "difficulty": 600,
+      "mode": "closest_wins",
+      "promptAr": "عند تفعيل «آنا» لقدرتها القصوى «Nano Boost» على حليف، ما النسبة المئوية لكلٍّ من تضخيم الضرر الذي يُلحقه وتقليل الضرر الذي يتلقّاه؟",
+      "answerAr": "50%",
+      "acceptedAnswers": [
+        "50%",
+        "50",
+        "٥٠٪",
+        "٥٠",
+        "50 بالمئة",
+        "خمسون بالمئة"
+      ],
+      "choicesAr": [
+        "25%",
+        "35%",
+        "50%",
+        "75%"
+      ],
+      "numericAnswer": 50,
+      "numericUnitAr": "%",
+      "hintsAr": [
+        "إلى جانب هذين التأثيرين، تمنح القدرة علاجاً فورياً بمقدار 250 نقطة صحة للحليف المستهدف.",
+        "تساوي هذه النسبة نصف القيمة الكاملة تماماً، فتجعل الحليف أخطر وأصعب في الإقصاء."
+      ],
+      "source": "Blizzard Entertainment / Overwatch 2"
+    },
+    {
+      "uid": 1844,
+      "slug": "overwatch-brigitte-lindholm",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "من بطلة الدعم السويدية ابنة المهندس «توربيورن» ومرافقة «راينهارت»، والتي تقاتل بمضرب صاروخي ودرع وتفعل قدرتها القصوى «Rally»؟",
+      "answerAr": "بريغيت",
+      "acceptedAnswers": [
+        "بريغيت",
+        "بريجيت",
+        "بريغيت ليندهولم",
+        "بريجيت ليندهولم",
+        "Brigitte",
+        "Brigitte Lindholm"
+      ],
+      "choicesAr": [
+        "بريغيت",
+        "مرسي",
+        "مويرا",
+        "زاريا"
+      ],
+      "hintsAr": [
+        "تمنح حلفاءها القريبين علاجاً تلقائياً عند ضرب الأعداء بفضل خاصيتها «Inspire».",
+        "راينهارت هو من اختار لها اسمها وتولت صيانة دروعه خلال رحلاته قبل انضمامها للقتال."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    },
+    {
+      "uid": 1845,
+      "slug": "overwatch-sigma-gravitic-flux",
+      "difficulty": 600,
+      "mode": "hint_ladder",
+      "promptAr": "من عالم الفيزياء الفلكية الهولندي (سيبيرن دي كويبر) في فئة «التانك» الذي يتحكم بالجاذبية وقدرته القصوى «Gravitic Flux»؟",
+      "answerAr": "سيغما",
+      "acceptedAnswers": [
+        "سيغما",
+        "سيجما",
+        "Sigma"
+      ],
+      "choicesAr": [
+        "وينستون",
+        "راماترا",
+        "أوريسا",
+        "سيغما"
+      ],
+      "hintsAr": [
+        "أُصيب باضطراب ذهني بعد تجربة ثقب أسود فاشلة في محطة فضائية واستغلته منظمة «تالون».",
+        "يمتص قذائف الخصوم بقدرة «Kinetic Grasp» ويطلق كرتين ارتداديتين ويضع حاجزاً متحركاً."
+      ],
+      "source": "Blizzard Entertainment / Overwatch"
+    }
+  ]
+}

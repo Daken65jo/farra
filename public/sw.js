@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v7';
+const CACHE_NAME = 'farra-v8';
 
 const APP_SHELL_URLS = [
   './',
@@ -8,7 +8,7 @@ const APP_SHELL_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './data/manifest.json?groups=5',
+  './data/manifest.json?groups=6',
   /* VITE_SHELL_ASSETS */
 ];
 
@@ -60,11 +60,15 @@ function isPackJsonRequest(pathname) {
   return pathname.includes('/data/') && pathname.endsWith('.json');
 }
 
+function isCategoryArtworkRequest(pathname) {
+  return pathname.includes('/assets/categories/') && /\.webp$/i.test(pathname);
+}
+
 function isImmutableStaticAsset(pathname) {
   return (
     pathname.includes('/assets/') ||
     pathname.includes('/icons/') ||
-    /\.(?:woff2?|svg|png|css|js|webmanifest)$/i.test(pathname)
+    /\.(?:woff2?|svg|png|webp|css|js|webmanifest)$/i.test(pathname)
   );
 }
 
@@ -110,6 +114,24 @@ self.addEventListener('fetch', (event) => {
             .catch(() => cached);
 
           return cached || networkPromise;
+        }),
+      ),
+    );
+    return;
+  }
+
+  // Category artwork WebPs: runtime cache-first (not precached during install)
+  if (isCategoryArtworkRequest(url.pathname)) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        cache.match(request).then((cached) => {
+          if (cached) return cached;
+          return fetch(request).then((response) => {
+            if (response && response.ok) {
+              void cache.put(request, response.clone());
+            }
+            return response;
+          });
         }),
       ),
     );

@@ -17,7 +17,7 @@ import {
 import { sfx } from '../audio/sfx';
 import { useMatch } from '../context/MatchContext';
 import { useRoom } from '../context/RoomContext';
-import { accent, CategoryIcon, Modal } from '../components/UI';
+import { accent, CategoryArtwork, Modal } from '../components/UI';
 import { RoomControls } from '../components/RoomControls';
 import { QuestionStage } from '../components/QuestionStage';
 import type { GameState } from '../engine';
@@ -134,7 +134,7 @@ function Board({ state }: { state: GameState }) {
         {state.board.map(({ category, tiles }) => (
           <section className="column" key={category.id} style={accent(category.accentColor)}>
             <h3>
-              <CategoryIcon category={category} />
+              <CategoryArtwork category={category} />
               {category.titleAr}
             </h3>
             <div className="tiles">

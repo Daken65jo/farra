@@ -7,20 +7,27 @@ import { normalizeArabicForMatch } from '../utils/arabic';
 const publicDir = path.resolve(process.cwd(), 'public');
 const manifestPath = path.join(publicDir, 'data', 'manifest.json');
 
-describe('54-Category Content Packs & Zod Schema Validation', () => {
-  it('validates manifest.json and all 54 category packs with 1,635 unique verified questions (>= 30 each, balanced tiers)', () => {
+describe('61-Category Content Packs, Artworks & Zod Schema Validation', () => {
+  it('validates manifest.json, all 61 category packs (1,845 unique verified questions), and 61 category WebP artworks', () => {
     expect(fs.existsSync(manifestPath)).toBe(true);
     const manifestRaw = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
     const manifest = ManifestSchema.parse(manifestRaw);
 
-    expect(manifest.groups).toHaveLength(9);
-    expect(manifest.categories).toHaveLength(54);
+    expect(manifest.groups).toHaveLength(10);
+    expect(manifest.categories).toHaveLength(61);
+    expect(fs.existsSync(path.join(publicDir, 'assets', 'categories', 'category-map.json'))).toBe(
+      false,
+    );
 
     const seenUids = new Set<number>();
     const seenSlugs = new Set<string>();
     let totalQuestions = 0;
 
     for (const entry of manifest.categories) {
+      const artPath = path.join(publicDir, 'assets', 'categories', `${entry.id}.webp`);
+      expect(fs.existsSync(artPath), `Missing category artwork ${artPath}`).toBe(true);
+      expect(fs.statSync(artPath).size, `Empty category artwork ${artPath}`).toBeGreaterThan(0);
+
       const packPath = path.join(publicDir, entry.packPath.replace(/^(\.\/|\/)+/, ''));
       expect(fs.existsSync(packPath), `Missing pack file ${packPath}`).toBe(true);
 
@@ -70,6 +77,6 @@ describe('54-Category Content Packs & Zod Schema Validation', () => {
       expect(diffCounts[400]).toBe(diffCounts[600]);
     }
 
-    expect(totalQuestions).toBe(1635);
+    expect(totalQuestions).toBe(1845);
   });
 });

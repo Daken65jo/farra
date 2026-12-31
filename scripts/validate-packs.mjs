@@ -80,6 +80,11 @@ function main() {
     }
     seenCategoryIds.add(entry.id);
 
+    const artFile = path.join(publicDir, 'assets', 'categories', `${entry.id}.webp`);
+    if (!fs.existsSync(artFile) || fs.statSync(artFile).size === 0) {
+      errors.push(`Missing or empty category artwork at public/assets/categories/${entry.id}.webp`);
+    }
+
     const packFile = path.join(publicDir, entry.packPath.replace(/^(\.\/|\/)+/, ''));
     if (!fs.existsSync(packFile)) {
       errors.push(`Missing pack file for ${entry.id}: ${packFile}`);
@@ -225,10 +230,15 @@ function main() {
     }
   }
 
-  if (manifest.categories.length !== 54 || totalQuestions !== 1635) {
+  if (manifest.groups.length !== 10 || manifest.categories.length !== 61 || totalQuestions !== 1845) {
     errors.push(
-      `Expected 54 packs / 1,635 total questions, got ${manifest.categories.length} packs / ${totalQuestions} questions`,
+      `Expected 61 packs / 10 groups / 1,845 total questions, got ${manifest.categories.length} packs / ${manifest.groups.length} groups / ${totalQuestions} questions`,
     );
+  }
+
+  const categoryMapPath = path.join(publicDir, 'assets', 'categories', 'category-map.json');
+  if (fs.existsSync(categoryMapPath)) {
+    errors.push('Temporary public/assets/categories/category-map.json must be removed before ship');
   }
 
   if (errors.length > 0) {

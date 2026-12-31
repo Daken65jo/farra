@@ -2111,8 +2111,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'jordan',
-      groupId: 'geography',
-      groupTitleAr: 'دول وخرائط وتاريخ',
+      groupId: 'jordan',
+      groupTitleAr: 'الأردن',
       titleAr: 'الأردن',
       descriptionAr: 'محافظات الأردن وتاريخه ومعالم البتراء وجرش ووادي رم وتراثه وجغرافيته',
       icon: 'Landmark',

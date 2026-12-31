@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, type ReactNode, type CSSProperties } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode, type CSSProperties } from 'react';
 import {
   Users,
   Drama,
@@ -84,6 +84,35 @@ export function CategoryIcon({
   return (
     <span className="symbol" style={accent(category.accentColor)}>
       <Icon />
+    </span>
+  );
+}
+
+export function CategoryArtwork({
+  category,
+}: {
+  category: Pick<CategoryMeta, 'id' | 'titleAr' | 'icon' | 'accentColor'>;
+}) {
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    setFailed(false);
+  }, [category.id]);
+
+  if (failed) {
+    return <CategoryIcon category={category} />;
+  }
+
+  return (
+    <span className="cat-art" style={accent(category.accentColor)}>
+      <img
+        src={`${import.meta.env.BASE_URL}assets/categories/${category.id}.webp`}
+        alt={category.titleAr}
+        loading="lazy"
+        decoding="async"
+        draggable={false}
+        onError={() => setFailed(true)}
+      />
     </span>
   );
 }

@@ -118,6 +118,7 @@ export type Question = z.infer<typeof QuestionSchema>;
 
 export const CategoryGroupIdSchema = z.enum([
   'islamic',
+  'jordan',
   'geography',
   'anime',
   'gaming',

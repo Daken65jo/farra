@@ -9,6 +9,7 @@ const manifestOutPath = path.join(rootDir, 'public', 'data', 'manifest.json');
 
 const GROUPS = [
   { id: 'islamic', titleAr: 'إسلاميات وتراث', icon: 'BookOpen' },
+  { id: 'jordan', titleAr: 'الأردن', icon: 'Landmark' },
   { id: 'geography', titleAr: 'دول وخرائط وتاريخ', icon: 'Globe' },
   { id: 'anime', titleAr: 'أنمي وكرتون', icon: 'Tv' },
   { id: 'gaming', titleAr: 'ألعاب فيديو', icon: 'Gamepad2' },
@@ -36,6 +37,9 @@ async function main() {
     eCovers,
     eClips,
     eSpacetoonAudio,
+    fJordan,
+    fFlagsAnime,
+    fGaming,
   ] = await Promise.all([
     import('./data/group1-2.mjs'),
     import('./data/group3-4.mjs'),
@@ -52,6 +56,9 @@ async function main() {
     import('./data/batch-e-game-covers.mjs'),
     import('./data/batch-e-game-clips.mjs'),
     import('./data/batch-e-spacetoon-audio.mjs'),
+    import('./data/batch-f-jordan.mjs'),
+    import('./data/batch-f-flags-anime.mjs'),
+    import('./data/batch-f-gaming.mjs'),
   ]);
 
   const original28 = [...g12.packs, ...g34.packs, ...g56.packs];
@@ -119,7 +126,15 @@ async function main() {
     ...eSpacetoonAudio.spacetoonAudioExpansion.map((q) => ({ uid: nextUid++, ...q })),
   );
 
-  const allPacks = [...builtOriginal28, ...builtBatchB24, ...builtBatchE2];
+  // - Pass 5 (Batch F): 7 brand-new 30-question packs -> UIDs 1636..1845
+  const builtBatchF7 = [...fJordan.packs, ...fFlagsAnime.packs, ...fGaming.packs].map(
+    (rawPack) => ({
+      category: rawPack.category,
+      questions: rawPack.questions.map((q) => ({ uid: nextUid++, ...q })),
+    }),
+  );
+
+  const allPacks = [...builtOriginal28, ...builtBatchB24, ...builtBatchE2, ...builtBatchF7];
   fs.mkdirSync(packsOutDir, { recursive: true });
 
   const manifestCategories = [];

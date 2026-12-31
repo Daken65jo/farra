@@ -14,7 +14,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { accent, CategoryIcon, Modal } from '../components/UI';
+import { accent, CategoryArtwork, CategoryIcon, Modal } from '../components/UI';
 import { useMatch } from '../context/MatchContext';
 import {
   requiredCategoryCount,
@@ -425,7 +425,7 @@ export function SetupScreen() {
                     onClick={() => toggle(c.id)}
                   >
                     <span className="row">
-                      <CategoryIcon category={c} />
+                      <CategoryArtwork category={c} />
                       <span className="box ms-auto">{on && <Check />}</span>
                     </span>
                     <h3>{c.titleAr}</h3>
@@ -453,7 +453,7 @@ export function SetupScreen() {
                   aria-label={'إزالة ' + selected[i].titleAr}
                   onClick={() => toggle(ids[i])}
                 >
-                  <CategoryIcon category={selected[i]} />
+                  <CategoryArtwork category={selected[i]} />
                   <span className="truncate">{selected[i].titleAr}</span>
                   <X />
                 </button>

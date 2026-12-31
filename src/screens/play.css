@@ -295,7 +295,8 @@
     padding: 9px;
     background: color-mix(in srgb, var(--accent) 15%, var(--deep));
   }
-  .column .symbol {
+  .column .symbol,
+  .column .cat-art {
     width: 34px;
     height: 34px;
     border-radius: 10px;

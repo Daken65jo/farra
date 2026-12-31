@@ -8,7 +8,7 @@
 
 ## أبرز المميزات
 
-- **54 فئة عائلية (1,635 سؤالًا مُراجَعًا — 30 سؤالًا لكل فئة، و45 سؤالًا لكلاسيكيات سبيستون)** موزعة على تسع مجموعات: إسلاميات وتراث، ودول وخرائط وتاريخ، وأنمي وكرتون، وألعاب فيديو (شاملة «غلاف الألعاب» و«مقاطع ألعاب»)، وكرة قدم ورياضة، وعلوم وتقنية وسيارات، ومعلومات عامة وجلسات عائلية، وحروف، وولا كلمة (QR) — خالية تمامًا من الموسيقى والأغاني.
+- **61 فئة عائلية (1,845 سؤالًا مُراجَعًا — 30 سؤالًا لكل فئة، و45 سؤالًا لكلاسيكيات سبيستون)** موزعة على عشر مجموعات: إسلاميات وتراث، والأردن، ودول وخرائط وتاريخ، وأنمي وكرتون، وألعاب فيديو (شاملة «غلاف الألعاب» و«مقاطع ألعاب» و«طقم ألعاب» و«أوفرواتش»)، وكرة قدم ورياضة، وعلوم وتقنية وسيارات، ومعلومات عامة وجلسات عائلية، وحروف، وولا كلمة (QR) — ببطاقات فنية مخصّصة لكل فئة، وخالية تمامًا من الموسيقى والأغاني.
 - **لوحة تتسع مع عدد الفرق**. لفريقين 6 فئات و36 سؤالًا، ولثلاثة فرق 9 فئات و54 سؤالًا، ولأربعة فرق 12 فئة و72 سؤالًا. ينتقل الدور بالتناوب حتى لو سرق فريق آخر النقاط.
 - **ختم السرعة**. يمرّر الهوست فرصة الإجابة إلى كل فريق منافس بالترتيب، لمدة 10 أو 15 ثانية لكل فريق، ثم يكشف الإجابة ويمنح النقاط.
 - **غرفة الهوست**. أنشئ غرفة من الإعدادات أو اللوحة، وشارك الرابط أو رمز QR. يمكن للاعبين الانضمام أيضًا من `#/join`. يعرض «سين جرس» أول ضغطة تصل إلى الهوست، وتصل كلمة التمثيل إلى هاتف الممثّل وحده مع مؤقّت دقيقة. يظل خيار QR متاحًا.
@@ -27,7 +27,7 @@
 **Farra (فرّة)** is a free, zero-backend, family-safe Arabic party trivia web game built with React 19, TypeScript, Vite, Tailwind CSS v4, Zod, and Vitest, hosted statically on GitHub Pages.
 
 - **Live Demo:** https://daken65jo.github.io/farra/
-- **Architecture:** Pure state-machine engine (`src/engine/`), 54 Zod-validated JSON content packs (1,635 questions across 9 groups including title-free Steam game covers, verified YouTube gameplay clips, spoken-dialogue cartoon questions, Arabic Letters, and offline QR Charades), resilient `localStorage` + `IndexedDB` storage with Base64 bitset anti-repetition, procedural non-musical Web Audio SFX, browser-native visual effects (Blur, Zoom, Canvas Pixelation, Transparent Silhouette, Clear Cover), live public API trivia (AniList GraphQL, FlagCDN, PokéAPI), and offline-ready PWA service worker.
+- **Architecture:** Pure state-machine engine (`src/engine/`), 61 Zod-validated JSON content packs (1,845 questions across 10 groups including a dedicated Jordan group, flag colors, anime/gaming outfits, Overwatch, title-free Steam game covers, verified YouTube gameplay clips, spoken-dialogue cartoon questions, Arabic Letters, and offline QR Charades) with 61 custom WebP category artworks, resilient `localStorage` + `IndexedDB` storage with Base64 bitset anti-repetition, procedural non-musical Web Audio SFX, browser-native visual effects (Blur, Zoom, Canvas Pixelation, Transparent Silhouette, Clear Cover), live public API trivia (AniList GraphQL, FlagCDN, PokéAPI), and offline-ready PWA service worker.
 
 ## Local Development
 
@@ -36,7 +36,7 @@ Requires **Node.js 22.18+**:
 ```bash
 npm install
 npm run dev              # Start local Vite dev server (/farra/)
-npm run validate:packs   # Validate all 54 JSON packs against Zod schema
+npm run validate:packs   # Validate all 61 JSON packs & category artworks against Zod schema
 npm run test             # Run Vitest unit test suite
 npm run build            # Type-check and build production bundle to dist/
 npm run preview          # Preview production build locally
