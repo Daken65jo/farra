@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Bell, Copy, Radio, UserMinus, Users } from 'lucide-react';
+import { Bell, Check, Copy, Radio, RotateCcw, Timer, UserMinus, Users } from 'lucide-react';
 import { useRoom } from '../context/RoomContext';
 import { useMatch } from '../context/MatchContext';
 import { roomLabels } from '../services/roomTransport';
@@ -159,25 +159,70 @@ export function RoomControls({ compact = false }: { compact?: boolean }) {
   );
 }
 
-export function BuzzResult({ state, reopen }: { state: Snapshot; reopen?: () => void }) {
-  const { winner, enabled, open } = state.buzzerState;
+function formatBuzzerSecondsAr(sec: number | null) {
+  if (sec === null) return '';
+  if (sec <= 0) return 'انتهى وقت الإجابة!';
+  if (sec === 1) return 'ثانية واحدة للإجابة';
+  if (sec === 2) return 'ثانيتان للإجابة';
+  return `${sec} ثوانٍ للإجابة`;
+}
+
+export function BuzzResult({
+  state,
+  points,
+  onCorrect,
+  reopen,
+}: {
+  state: Snapshot;
+  points?: number;
+  onCorrect?: () => void;
+  reopen?: () => void;
+}) {
+  const { winner, enabled, open, countdownSec } = state.buzzerState;
   if (!enabled || (!winner && !open)) return null;
+  const winnerTeam = winner ? state.teams[winner.teamIndex] : null;
+  const urgent = countdownSec !== null && countdownSec <= 2;
+
   return (
-    <div className="buzz-result row flex-wrap justify-center" role="status">
-      <Bell />
-      {winner ? (
-        <>
-          <strong>
-            <bdi>{winner.name}</bdi> · {state.teams[winner.teamIndex]?.name}
-          </strong>
-          {reopen && (
-            <button className="btn" onClick={reopen}>
-              إعادة فتح الجرس
+    <div
+      className={'buzz-result stack ' + (winnerTeam ? winnerTeam.color : '')}
+      data-winner={Boolean(winner)}
+      role="status"
+      aria-live="assertive"
+    >
+      <div className="row flex-wrap justify-center">
+        <Bell />
+        {winner ? (
+          <>
+            <strong>
+              <bdi>{winner.name}</bdi> · {winnerTeam?.name}
+            </strong>
+            {countdownSec !== null && (
+              <span className={'tag buzz-countdown ' + (urgent ? 'urgent' : 'warning')} role="timer">
+                <Timer />
+                {formatBuzzerSecondsAr(countdownSec)}
+              </span>
+            )}
+          </>
+        ) : (
+          <b>سين جرس · الجرس مفتوح</b>
+        )}
+      </div>
+      {winner && (onCorrect || reopen) && (
+        <div className="row flex-wrap justify-center buzz-actions">
+          {onCorrect && (
+            <button className="btn primary" onClick={onCorrect}>
+              <Check />
+              إجابة صحيحة {points !== undefined && <bdi dir="ltr">+{points}</bdi>}
             </button>
           )}
-        </>
-      ) : (
-        <b>سين جرس · الجرس مفتوح</b>
+          {reopen && (
+            <button className="btn" onClick={reopen}>
+              <RotateCcw />
+              خطأ / انتهى الوقت — إعادة فتح الجرس
+            </button>
+          )}
+        </div>
       )}
     </div>
   );

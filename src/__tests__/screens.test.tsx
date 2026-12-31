@@ -4,11 +4,15 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import confetti from 'canvas-confetti';
 import { sfx } from '../audio/sfx';
-import { MatchProvider } from '../context/MatchContext';
+import { MatchProvider, useMatch } from '../context/MatchContext';
+import { RoomProvider } from '../context/RoomContext';
 import { createMatchState, DEFAULT_TEAM_POWER_UPS, type GameState } from '../engine';
 import { QuestionSchema, CategoryPackSchema } from '../schema/pack';
 import { GameScreen } from '../screens/GameScreen';
 import { ResultsScreen } from '../screens/ResultsScreen';
+import { HOST_ANSWER_HIDDEN_KEY } from '../components/QuestionStage';
+import * as roomTransport from '../services/roomTransport';
+import type { RoomHub } from '../services/hostRoom';
 import { storageAdapter } from '../storage/storageAdapter';
 import { readFileSync } from 'node:fs';
 
@@ -76,6 +80,14 @@ beforeEach(() => {
     vi.fn(() => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() })),
   );
   vi.stubGlobal('scrollTo', vi.fn());
+  if (typeof HTMLDialogElement !== 'undefined') {
+    HTMLDialogElement.prototype.showModal = function () {
+      this.setAttribute('open', '');
+    };
+    HTMLDialogElement.prototype.close = function () {
+      this.removeAttribute('open');
+    };
+  }
   root = createRoot(document.body.appendChild(document.createElement('div')));
 });
 afterEach(async () => {
@@ -188,5 +200,97 @@ describe('Arabic game screens', () => {
     await render(state, <ResultsScreen />);
     expect(applause).toHaveBeenCalledOnce();
     expect(confetti).not.toHaveBeenCalled();
+  });
+
+  it('shows private Host Answer preview with toggle and 5s buzzer quick-judge ONLY when Host Room is active', async () => {
+    // 1. Without active Host Room -> no host-answer-bar rendered
+    const localState = fixture();
+    await render(localState);
+    await click('.tile');
+    await click('.gate .primary');
+    expect(document.querySelector('.host-answer-bar')).toBeNull();
+
+    // 2. With active Host Room -> host-answer-bar visible by default, toggleable, and 5s buzzer awards points
+    let capturedHub: RoomHub | null = null;
+    vi.spyOn(roomTransport, 'hostPeer').mockImplementation((hub, update) => {
+      capturedHub = hub;
+      update('connected', 'FARRA-4829');
+      return () => hub.close();
+    });
+
+    const hostState = fixture();
+    const expectedAnswer = hostState.board[0].tiles[0].question.answerAr;
+    vi.spyOn(storageAdapter, 'loadActiveMatch').mockResolvedValue(hostState);
+    vi.spyOn(storageAdapter, 'loadPlayedBitset').mockResolvedValue('');
+    vi.spyOn(storageAdapter, 'saveActiveMatch').mockResolvedValue();
+    vi.spyOn(storageAdapter, 'markUidsPlayed').mockResolvedValue('');
+
+    function HydratedGame() {
+      const { hydrated } = useMatch();
+      return hydrated ? <GameScreen /> : null;
+    }
+
+    await act(async () =>
+      root.render(
+        <MemoryRouter key="host-room-test" initialEntries={['/game']}>
+          <MatchProvider>
+            <RoomProvider>
+              <Routes>
+                <Route path="/game" element={<HydratedGame />} />
+              </Routes>
+            </RoomProvider>
+          </MatchProvider>
+        </MemoryRouter>,
+      ),
+    );
+
+    // Open Host Room modal & create room
+    await click('[aria-label="وضع الهوست واللاعبين"]');
+    await click('dialog .btn.primary');
+    await click('dialog [aria-label="إغلاق"]');
+    expect(capturedHub).toBeTruthy();
+
+    // Enable buzzer and join a player on team 1 (باء)
+    const fakeSend = vi.fn();
+    await act(async () => {
+      capturedHub!.attach(fakeSend);
+      capturedHub!.receive(fakeSend, {
+        type: 'join',
+        name: 'عبد',
+        teamIndex: 1,
+        token: crypto.randomUUID(),
+      });
+      capturedHub!.setBuzzer(true);
+    });
+
+    // Open question tile -> Host Answer strip displays exact answer BEFORE reveal
+    await click('.tile');
+    await click('.gate .primary');
+    expect(document.querySelector('.host-answer-text')?.textContent).toBe(expectedAnswer);
+
+    // Eye toggle hides answer from DOM and persists preference
+    await click('.host-answer-toggle');
+    expect(document.querySelector('.host-answer-text')).toBeNull();
+    expect(document.querySelector('.host-answer-muted')?.textContent).toContain('مخفية');
+
+    // Toggle back on
+    await click('.host-answer-toggle');
+    expect(document.querySelector('.host-answer-text')?.textContent).toBe(expectedAnswer);
+
+    // Player buzzes -> 5-second countdown & quick judge buttons appear
+    await act(async () => {
+      capturedHub!.receive(fakeSend, {
+        type: 'buzz',
+        round: capturedHub!.state.buzzerState.round,
+      });
+    });
+    expect(document.querySelector('.buzz-result')?.textContent).toContain('عبد');
+    expect(document.querySelector('.buzz-countdown')?.textContent).toContain('5 ثوانٍ');
+
+    // Quick judge "إجابة صحيحة" awards points directly to buzzing player's team (باء)
+    await click('.buzz-actions .primary');
+    const scores = Array.from(document.querySelectorAll('.score strong')).map((e) => e.textContent);
+    expect(scores).toEqual(['0', '200']);
+    window.localStorage?.removeItem?.(HOST_ANSWER_HIDDEN_KEY);
   });
 });

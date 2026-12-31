@@ -2,6 +2,7 @@ import { useState } from 'react';
 import {
   Check,
   Eye,
+  EyeOff,
   Flag,
   Gift,
   Lightbulb,
@@ -404,6 +405,59 @@ function Judgment({
   );
 }
 
+export const HOST_ANSWER_HIDDEN_KEY = 'farra.hostAnswerHidden';
+
+function readHostAnswerHidden(): boolean {
+  try {
+    return typeof window !== 'undefined' && window.localStorage?.getItem(HOST_ANSWER_HIDDEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function writeHostAnswerHidden(hidden: boolean): void {
+  try {
+    if (typeof window !== 'undefined') {
+      window.localStorage?.setItem(HOST_ANSWER_HIDDEN_KEY, hidden ? '1' : '0');
+    }
+  } catch {
+    // Session only
+  }
+}
+
+function HostAnswerPreview({ answer }: { answer: string }) {
+  const [hidden, setHidden] = useState<boolean>(readHostAnswerHidden);
+  function toggle() {
+    const next = !hidden;
+    setHidden(next);
+    writeHostAnswerHidden(next);
+  }
+  return (
+    <aside className="host-answer-bar row flex-wrap" aria-label="إجابة الهوست الخاصة">
+      <span className="tag">
+        <ShieldCheck />
+        إجابة الهوست
+      </span>
+      {hidden ? (
+        <span className="host-answer-muted">مخفية عن الشاشة</span>
+      ) : (
+        <b className="host-answer-text" dir="auto">
+          {answer}
+        </b>
+      )}
+      <button
+        type="button"
+        className="btn host-answer-toggle ms-auto"
+        aria-pressed={!hidden}
+        onClick={toggle}
+      >
+        {hidden ? <Eye /> : <EyeOff />}
+        {hidden ? 'إظهار للهوست' : 'إخفاء عن الشاشة'}
+      </button>
+    </aside>
+  );
+}
+
 export function QuestionStage({ state, turn }: Props) {
   const { dispatch } = useMatch();
   const room = useRoom();
@@ -420,6 +474,26 @@ export function QuestionStage({ state, turn }: Props) {
   const revealed = turn.isAnswerRevealed;
   const points = (isSteal: boolean) =>
     tile ? calculateAwardPoints({ tile, turn, config: state.config, isSteal }) : 100;
+
+  const buzzWinner = hub?.state.buzzerState.winner ?? null;
+  const buzzTeam = buzzWinner ? state.teams[buzzWinner.teamIndex] : null;
+  const buzzPoints = buzzTeam
+    ? points(!turn.isTiebreaker && buzzTeam.id !== turn.answeringTeamId)
+    : points(false);
+
+  function awardBuzzerWinner() {
+    if (!buzzTeam) return;
+    sfx.playCorrect();
+    if (turn.isTiebreaker) {
+      dispatch({ type: 'RESOLVE_TIEBREAKER', winnerTeamId: buzzTeam.id });
+    } else {
+      dispatch({
+        type: 'JUDGE_QUESTION',
+        awardType: buzzTeam.id === turn.answeringTeamId ? 'active' : 'steal',
+        winnerTeamId: buzzTeam.id,
+      });
+    }
+  }
   if (!turn.isQuestionRevealed)
     return (
       <section className={'panel gate stack enter ' + team.color}>
@@ -483,7 +557,15 @@ export function QuestionStage({ state, turn }: Props) {
           {points(Boolean(turn.rapidTeamId))} نقطة
         </b>
       </div>
-      {!revealed && hub && <BuzzResult state={hub.state} reopen={() => hub.setBuzzer(true)} />}
+      {!revealed && hub && <HostAnswerPreview answer={q.answerAr} />}
+      {!revealed && hub && (
+        <BuzzResult
+          state={hub.state}
+          points={buzzPoints}
+          onCorrect={buzzTeam ? awardBuzzerWinner : undefined}
+          reopen={() => hub.setBuzzer(true)}
+        />
+      )}
       {!revealed && <Clock state={state} turn={turn} />}
       {acting ? (
         !revealed && (

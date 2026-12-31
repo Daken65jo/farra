@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { sfx } from '../audio/sfx';
 import { useMatch } from '../context/MatchContext';
+import { useRoom } from '../context/RoomContext';
 import { accent, CategoryIcon, Modal } from '../components/UI';
 import { RoomControls } from '../components/RoomControls';
 import { QuestionStage } from '../components/QuestionStage';
@@ -189,11 +190,14 @@ export function GameScreen({
   confirmingHome?: boolean;
 }) {
   const { state, dispatch, muted, toggleMute } = useMatch();
+  const room = useRoom();
   const [tv, setTv] = useState(false);
   const turn = state?.activeTurn;
   const timer = turn?.timer;
+  const buzzerLocked = Boolean(room?.active && room.hub.state.buzzerState.winner);
   const running =
     !confirmingHome &&
+    !buzzerLocked &&
     state?.phase === 'question' &&
     timer &&
     !timer.isPaused &&

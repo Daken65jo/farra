@@ -1,11 +1,227 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Bell, Radio } from 'lucide-react';
+import {
+  Bell,
+  Check,
+  ChevronDown,
+  LayoutGrid,
+  Lightbulb,
+  Pause,
+  Radio,
+  Timer,
+} from 'lucide-react';
 import { joinPeer, roomLabels, type RoomStatus } from '../services/roomTransport';
-import { normalizeRoomCode, type Snapshot, type Player } from '../services/hostRoom';
+import {
+  normalizeRoomCode,
+  type BoardSnapshot,
+  type LiveQuestionSnapshot,
+  type LobbySnapshot,
+  type Player,
+  type Snapshot,
+} from '../services/hostRoom';
 import { BuzzResult } from '../components/RoomControls';
+import { accent, CategoryIcon } from '../components/UI';
+import { VisualTriviaStage } from '../components/VisualTriviaStage';
+import { isArabicAnswerMatch } from '../utils/arabic';
 import type { CharadesPayload } from '../utils/charades';
 import { SecretCard } from './RevealScreen';
+
+function LobbyMirror({ lobby }: { lobby: LobbySnapshot }) {
+  return (
+    <section className="stack phone-lobby" aria-label="معاينة اختيار الفئات">
+      <div className="panel stack">
+        <div className="row flex-wrap">
+          <b>الفئات المختارة</b>
+          <span className="tag ms-auto" dir="ltr">
+            {lobby.selectedTitles.length}/{lobby.requiredCount}
+          </span>
+        </div>
+        {lobby.selectedTitles.length > 0 ? (
+          <div className="row flex-wrap phone-lobby-pills">
+            {lobby.selectedTitles.map((title) => (
+              <span className="tag" key={title}>
+                {title}
+              </span>
+            ))}
+          </div>
+        ) : (
+          <p>بانتظار اختيار الهوست للفئات…</p>
+        )}
+      </div>
+
+      {lobby.catalog.length > 0 && (
+        <details className="panel phone-catalog">
+          <summary className="row">
+            <LayoutGrid />
+            استعراض الفئات المتاحة ({lobby.totalCatalogCount} فئة)
+            <ChevronDown className="ms-auto" />
+          </summary>
+          <p className="mt-3">معاينة للقراءة فقط — اقترح الفئات التي تفضّلها على الهوست.</p>
+          <div className="stack mt-4">
+            {lobby.catalog.map((group) => (
+              <div key={group.groupId} className="stack phone-catalog-group">
+                <h3>
+                  {group.groupTitleAr}{' '}
+                  <small>({group.categories.length})</small>
+                </h3>
+                <div className="phone-catalog-items">
+                  {group.categories.map((cat) => (
+                    <span
+                      key={cat.id}
+                      className="phone-catalog-pill row"
+                      style={accent(cat.accentColor)}
+                    >
+                      <CategoryIcon category={cat} />
+                      <span>{cat.titleAr}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </details>
+      )}
+    </section>
+  );
+}
+
+function BoardMirror({ board, preparing }: { board: BoardSnapshot; preparing: boolean }) {
+  return (
+    <section className="stack phone-board-wrap" aria-label="لوحة الأسئلة للقراءة فقط">
+      <div className="row flex-wrap">
+        <span className="tag">
+          <LayoutGrid />
+          لوحة الأسئلة (للمشاهدة)
+        </span>
+        <small className="ms-auto">
+          المتبقي {board.remainingCount} من {board.totalCount}
+        </small>
+      </div>
+      {preparing && (
+        <p className="panel text-center" role="status">
+          الهوست يجهّز السؤال المختار…
+        </p>
+      )}
+      <div className="phone-board">
+        {board.categories.map((cat) => (
+          <article
+            key={cat.id}
+            className="panel phone-board-cat stack"
+            style={accent(cat.accentColor)}
+          >
+            <h3 className="row">
+              <CategoryIcon category={{ icon: cat.icon, accentColor: cat.accentColor }} />
+              <span>{cat.title}</span>
+            </h3>
+            <div className="phone-board-tiles">
+              {cat.tiles.map((tile) => (
+                <span
+                  key={tile.id}
+                  className={'phone-tile ' + (tile.winnerColor ?? '')}
+                  data-value={tile.value}
+                  data-used={tile.used}
+                  aria-label={cat.title + ' ' + tile.value + (tile.used ? ' مستخدم' : ' متاح')}
+                >
+                  {tile.used ? <Check /> : null}
+                  <span>{tile.value}</span>
+                </span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function QuestionMirror({ question }: { question: LiveQuestionSnapshot }) {
+  const sec = question.timerSeconds;
+  return (
+    <section className="panel stack phone-question enter" aria-label="السؤال الحالي">
+      <div className="row flex-wrap stage-meta">
+        <CategoryIcon
+          category={{ icon: question.categoryIcon, accentColor: question.categoryColor }}
+        />
+        <b>{question.categoryTitle}</b>
+        <span className="tag ms-auto">{question.points} نقطة</span>
+        {sec !== null && (
+          <span
+            className={'tag ' + (sec <= 5 ? 'urgent' : sec <= 15 ? 'warning' : 'good')}
+            role="timer"
+          >
+            {question.timerRunning ? <Timer /> : <Pause />}
+            <bdi dir="ltr">
+              {Math.floor(sec / 60)}:{String(sec % 60).padStart(2, '0')}
+            </bdi>
+          </span>
+        )}
+      </div>
+
+      {question.mode !== 'charades' && (
+        <h2 className="prompt phone-prompt">
+          {question.letter && <span className="letter-badge">حرف «{question.letter}»</span>}
+          {question.prompt}
+        </h2>
+      )}
+
+      {question.visual && (
+        <VisualTriviaStage
+          media={{
+            type: 'image',
+            src: question.visual.imageUrl,
+            fallbackSrc: question.visual.fallbackUrl ?? undefined,
+            altAr: question.visual.altAr,
+            effect: question.visual.effect,
+            isTransparent: question.visual.isTransparent,
+            focusPoint: question.visual.focusPoint ?? undefined,
+          }}
+          hintsRevealed={question.visual.revealStage}
+          isRevealed={question.answerRevealed}
+        />
+      )}
+
+      {question.hintsRevealed.length > 0 && (
+        <div className="stack">
+          {question.hintsRevealed.map((hint, idx) => (
+            <p className="hint enter" key={idx}>
+              <Lightbulb />
+              {hint}
+            </p>
+          ))}
+        </div>
+      )}
+
+      {question.choicesVisible && question.choices.length > 0 && (
+        <div className="phone-options" aria-label="الخيارات">
+          {question.choices.map((option, idx) => {
+            const isCorrect =
+              question.answerRevealed &&
+              Boolean(question.revealedAnswer) &&
+              isArabicAnswerMatch(option, question.revealedAnswer!);
+            return (
+              <div
+                key={idx}
+                className="phone-option row"
+                data-correct={isCorrect}
+              >
+                <b>{'أبجد'[idx]}</b>
+                <span className="grow">{option}</span>
+                {isCorrect && <Check />}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {question.answerRevealed && question.revealedAnswer && (
+        <div className="answer enter" aria-live="polite">
+          <small>الإجابة الصحيحة</small>
+          <h2 dir="auto">{question.revealedAnswer}</h2>
+        </div>
+      )}
+    </section>
+  );
+}
 
 function PlayerRoom({ code }: { code: string }) {
   const connection = useRef<ReturnType<typeof joinPeer> | null>(null);
@@ -16,6 +232,7 @@ function PlayerRoom({ code }: { code: string }) {
   const [me, setMe] = useState<Player | null>(null);
   const [secret, setSecret] = useState<CharadesPayload | null>(null);
   const [pressed, setPressed] = useState(-1);
+
   useEffect(() => {
     const client = joinPeer(
       code,
@@ -42,7 +259,9 @@ function PlayerRoom({ code }: { code: string }) {
       client.close();
     };
   }, [code]);
+
   const selected = view?.teams[index] ? index : 0;
+
   return (
     <main className="page join stack">
       <header className="row flex-wrap">
@@ -54,11 +273,13 @@ function PlayerRoom({ code }: { code: string }) {
           {me ? 'مغادرة' : 'تغيير الرمز'}
         </Link>
       </header>
+
       {status === 'failed' && (
         <button className="btn" onClick={() => connection.current?.retry()}>
           إعادة المحاولة
         </button>
       )}
+
       {view &&
         (!me ? (
           <form
@@ -110,6 +331,7 @@ function PlayerRoom({ code }: { code: string }) {
               <i className="dot" />
               <bdi>{me.name}</bdi> · {view.teams[me.teamIndex].name}
             </div>
+
             <div className="phone-teams">
               {view.teams.map((t, i) => (
                 <div
@@ -124,6 +346,7 @@ function PlayerRoom({ code }: { code: string }) {
                 </div>
               ))}
             </div>
+
             <h2 className="text-center">
               {view.phase === 'lobby'
                 ? 'بانتظار بدء الجولة'
@@ -132,12 +355,22 @@ function PlayerRoom({ code }: { code: string }) {
                   : view.phase === 'tiebreaker'
                     ? 'كسر التعادل'
                     : 'دور فريق ' + view.teams[view.activeTurn].name}
-              {view.seconds !== null && (
+              {!view.question && view.seconds !== null && (
                 <span className="tag ms-2" role="timer">
                   {view.seconds} ث
                 </span>
               )}
             </h2>
+
+            {/* Lobby Read-Only Category Preview & 52-Pack Catalog */}
+            {view.phase === 'lobby' && view.lobby && <LobbyMirror lobby={view.lobby} />}
+
+            {/* Live Board Mirror (Read-Only) */}
+            {(view.phase === 'board' || view.phase === 'pre_reveal') && view.board && (
+              <BoardMirror board={view.board} preparing={view.phase === 'pre_reveal'} />
+            )}
+
+            {/* Charades Private Actor-Only Delivery */}
             {view.actor &&
               (view.actor.id === me.id ? (
                 secret && <SecretCard payload={secret} />
@@ -146,7 +379,17 @@ function PlayerRoom({ code }: { code: string }) {
                   انتظر... <bdi>{view.actor.name}</bdi> يمثّل الكلمة الآن!
                 </h2>
               ))}
+            {view.questionStatus === 'charades' && !view.actor && !view.question && (
+              <p className="panel text-center">بانتظار اختيار الهوست للاعب الممثّل…</p>
+            )}
+
+            {/* Live Buzzer Status & 5s Answer Countdown */}
             <BuzzResult state={view} />
+
+            {/* Live Question Mirror (Synced Real-Time, Zero Unrevealed Answers) */}
+            {view.question && <QuestionMirror question={view.question} />}
+
+            {/* Giant Tactile Buzzer Button right below the live question */}
             {view.buzzerState.open && (
               <button
                 className="btn primary phone-buzzer"
@@ -160,12 +403,6 @@ function PlayerRoom({ code }: { code: string }) {
                 اضغط الجرس!
               </button>
             )}
-            {view.phase === 'question' &&
-              !view.actor &&
-              !view.buzzerState.open &&
-              !view.buzzerState.winner && (
-                <p className="text-center">تابع السؤال على شاشة الهوست.</p>
-              )}
           </>
         ))}
     </main>

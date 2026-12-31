@@ -138,14 +138,6 @@ export function SetupScreen() {
   const required = requiredCategoryCount(count);
   const [first, setFirst] = useState(0);
   const hub = useRoom()?.hub;
-  useLayoutEffect(() => {
-    hub?.sync(
-      null,
-      teams
-        .slice(0, count)
-        .map((t, i) => ({ color: t.color, name: t.name.trim() || names[i], score: 0 })),
-    );
-  }, [hub, teams, count]);
   const [rolling, setRolling] = useState(false);
   const [editing, setEditing] = useState<number | null>(null);
   const [choices, setChoices] = useState<PowerUpId[]>([]);
@@ -155,6 +147,37 @@ export function SetupScreen() {
   const [ids, setIds] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [replace, setReplace] = useState(false);
+
+  useLayoutEffect(() => {
+    if (!hub) return;
+    const roster = teams
+      .slice(0, count)
+      .map((t, i) => ({ color: t.color, name: t.name.trim() || names[i], score: 0 }));
+    const catById = new Map(packs.map((p) => [p.category.id, p.category]));
+    const selectedTitles = ids
+      .map((id) => catById.get(id)?.titleAr)
+      .filter((t): t is string => Boolean(t));
+    const catalogGroups = (manifest?.groups ?? [])
+      .map((g) => ({
+        groupId: g.id,
+        groupTitleAr: g.titleAr,
+        categories: packs
+          .filter((p) => p.category.groupId === g.id)
+          .map((p) => ({
+            id: p.category.id,
+            titleAr: p.category.titleAr,
+            icon: p.category.icon,
+            accentColor: p.category.accentColor,
+          })),
+      }))
+      .filter((g) => g.categories.length > 0);
+    hub.syncLobby(roster, {
+      requiredCount: required,
+      selectedTitles,
+      totalCatalogCount: packs.length,
+      catalog: catalogGroups,
+    });
+  }, [hub, teams, count, required, ids, manifest, packs]);
 
   useEffect(() => {
     let active = true;

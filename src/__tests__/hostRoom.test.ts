@@ -1,6 +1,7 @@
 import { expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
+  BUZZER_ANSWER_SECONDS,
   RoomHub,
   hostMessage,
   normalizeRoomCode,
@@ -118,4 +119,119 @@ it('starts a synchronized minute and delivers the word only to the active actor'
   hub.detach(a.send);
   expect(hub.state.actor).toBeNull();
   expect(hub.selectActor(hub.players[0].id, word)).toBe(false);
+});
+
+it('syncs read-only lobby categories, live board tiles, and live visual question without leaking unrevealed answers', () => {
+  const { hub, a } = setup();
+
+  // 1. Lobby snapshot with selected titles & grouped catalog
+  hub.syncLobby(teams, {
+    requiredCount: 6,
+    selectedTitles: ['أعلام الدول', 'ون بيس'],
+    totalCatalogCount: 52,
+    catalog: [
+      {
+        groupId: 'geography',
+        groupTitleAr: 'دول وخرائط وتاريخ',
+        categories: [{ id: 'world-flags', titleAr: 'أعلام الدول', icon: 'Flag', accentColor: '#D97706' }],
+      },
+    ],
+  });
+  expect(hub.state.lobby?.selectedTitles).toEqual(['أعلام الدول', 'ون بيس']);
+  expect(hub.state.lobby?.totalCatalogCount).toBe(52);
+
+  // 2. Live Board mirror (zero answers leaked)
+  const data = CategoryPackSchema.parse(
+    JSON.parse(readFileSync('public/data/packs/world-flags.json', 'utf8')),
+  );
+  const categories = Array.from({ length: 6 }, (_, i) => ({
+    category: { ...data.category, id: 'flags-' + i },
+    questions: [200, 400, 600].flatMap((d) =>
+      data.questions.filter((q) => q.difficulty === d).slice(0, 2),
+    ),
+  }));
+  const boardState = createMatchState({
+    teams: teams.map((t) => ({ ...t, selectedPowerUps: DEFAULT_TEAM_POWER_UPS })),
+    categories,
+    config: { timerPreset: 60 },
+  });
+  hub.sync(boardState);
+  expect(hub.state.board?.categories).toHaveLength(6);
+  expect(hub.state.board?.remainingCount).toBe(36);
+  expect(hub.state.question).toBeNull();
+  const sampleAnswer = boardState.board[0].tiles[0].question.answerAr;
+  // Simulate PeerJS BinaryPack converting undefined optional fields to null
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+  expect(JSON.stringify(a.log.at(-1))).not.toContain(sampleAnswer);
+
+  // 3. Pre-reveal gate: question still null, answer NOT leaked
+  const preReveal = gameReducer(boardState, {
+    type: 'SELECT_TILE',
+    tileId: boardState.board[0].tiles[0].id,
+  });
+  hub.sync(preReveal);
+  expect(hub.state.question).toBeNull();
+
+  // 4. Question revealed: prompt + blurred visual stage 0 synced, answer strictly omitted
+  let qState = gameReducer(preReveal, { type: 'REVEAL_QUESTION' });
+  hub.sync(qState);
+  expect(hub.state.question?.answerRevealed).toBe(false);
+  expect(hub.state.question?.revealedAnswer).toBeUndefined();
+  expect(hub.state.question?.visual?.revealStage).toBe(0);
+  expect(hub.state.question?.hintsRevealed).toEqual([]);
+  expect(hub.state.question?.choicesVisible).toBe(false);
+  expect(hub.state.question?.choices).toEqual([]);
+  // Simulate PeerJS BinaryPack converting undefined optional fields to null
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+  expect(JSON.stringify(a.log.at(-1))).not.toContain(sampleAnswer);
+
+  // 5. Reveal 1 hint + unlock choices -> synced immediately, answer still unrevealed
+  qState = gameReducer(qState, { type: 'REVEAL_HINT' });
+  qState = gameReducer(qState, { type: 'UNLOCK_CHOICES' });
+  hub.sync(qState);
+  expect(hub.state.question?.visual?.revealStage).toBe(1);
+  expect(hub.state.question?.hintsRevealed).toHaveLength(1);
+  expect(hub.state.question?.choicesVisible).toBe(true);
+  expect(hub.state.question?.choices).toHaveLength(4);
+  expect(hub.state.question?.revealedAnswer).toBeUndefined();
+
+  // 6. Reveal final answer -> revealedAnswer & revealStage 3 broadcast cleanly
+  const revealed = gameReducer(qState, { type: 'REVEAL_ANSWER' });
+  hub.sync(revealed);
+  expect(hub.state.question?.answerRevealed).toBe(true);
+  expect(hub.state.question?.revealedAnswer).toBe(sampleAnswer);
+  expect(hub.state.question?.visual?.revealStage).toBe(3);
+});
+
+it('starts a 5-second buzzer countdown on buzz, ticks down to 0, and clears on reopen', () => {
+  const { hub, a } = setup();
+  hub.setBuzzer(true);
+  const game = open('quran-juz');
+  hub.sync(game);
+
+  expect(hub.state.buzzerState.countdownSec).toBeNull();
+  hub.receive(a.send, { type: 'buzz', round: hub.state.buzzerState.round });
+  expect(hub.state.buzzerState.winner?.id).toBe(hub.players[0].id);
+  expect(hub.state.buzzerState.countdownSec).toBe(BUZZER_ANSWER_SECONDS);
+
+  expect(hub.tickBuzzerCountdown()).toBe(4);
+  expect(hub.tickBuzzerCountdown()).toBe(3);
+  expect(hub.tickBuzzerCountdown()).toBe(2);
+  expect(hub.tickBuzzerCountdown()).toBe(1);
+  expect(hub.tickBuzzerCountdown()).toBe(0);
+  expect(hub.tickBuzzerCountdown()).toBeNull();
+
+  // Reopen buzzer clears winner & countdown and unlocks buzzing
+  hub.setBuzzer(true);
+  expect(hub.state.buzzerState.open).toBe(true);
+  expect(hub.state.buzzerState.winner).toBeNull();
+  expect(hub.state.buzzerState.countdownSec).toBeNull();
 });
