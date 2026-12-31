@@ -9,11 +9,14 @@ const manifestOutPath = path.join(rootDir, 'public', 'data', 'manifest.json');
 
 const GROUPS = [
   { id: 'islamic', titleAr: 'إسلاميات وتراث', icon: 'BookOpen' },
-  { id: 'history-geo', titleAr: 'تاريخ وجغرافيا وعالم', icon: 'Globe' },
-  { id: 'sports', titleAr: 'كرة القدم والرياضة', icon: 'Trophy' },
-  { id: 'anime-gaming', titleAr: 'الأنمي وألعاب الفيديو', icon: 'Gamepad2' },
-  { id: 'science-tech-cars', titleAr: 'علوم وتقنية وسيارات', icon: 'Cpu' },
-  { id: 'family-challenges', titleAr: 'جلسات عائلية وتحديات', icon: 'Users' },
+  { id: 'geography', titleAr: 'دول وخرائط وتاريخ', icon: 'Globe' },
+  { id: 'anime', titleAr: 'أنمي وكرتون', icon: 'Tv' },
+  { id: 'gaming', titleAr: 'ألعاب فيديو', icon: 'Gamepad2' },
+  { id: 'sports', titleAr: 'كرة قدم ورياضة', icon: 'Trophy' },
+  { id: 'science', titleAr: 'علوم وتقنية وسيارات', icon: 'Cpu' },
+  { id: 'general', titleAr: 'معلومات عامة وجلسات عائلية', icon: 'Users' },
+  { id: 'letters', titleAr: 'حروف', icon: 'Languages' },
+  { id: 'charades', titleAr: 'ولا كلمة', icon: 'Drama' },
 ];
 
 async function main() {

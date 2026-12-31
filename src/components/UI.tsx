@@ -1,5 +1,8 @@
 import { useEffect, useId, useRef, type ReactNode, type CSSProperties } from 'react';
 import {
+  Users,
+  Drama,
+  Languages,
   Award,
   Anchor,
   BookOpen,
@@ -35,6 +38,9 @@ import {
 import type { CategoryMeta } from '../schema/pack';
 
 const icons: Record<string, LucideIcon> = {
+  Users,
+  Drama,
+  Languages,
   Award,
   Anchor,
   BookOpen,
@@ -65,7 +71,11 @@ const icons: Record<string, LucideIcon> = {
   Utensils,
 };
 
-export function CategoryIcon({ category }: { category: CategoryMeta }) {
+export function CategoryIcon({
+  category,
+}: {
+  category: Pick<CategoryMeta, 'icon' | 'accentColor'>;
+}) {
   const Icon = icons[category.icon] ?? CircleHelp;
   return (
     <span className="symbol" style={accent(category.accentColor)}>

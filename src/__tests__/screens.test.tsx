@@ -6,7 +6,7 @@ import confetti from 'canvas-confetti';
 import { sfx } from '../audio/sfx';
 import { MatchProvider } from '../context/MatchContext';
 import { createMatchState, DEFAULT_TEAM_POWER_UPS, type GameState } from '../engine';
-import { CategoryPackSchema } from '../schema/pack';
+import { QuestionSchema, CategoryPackSchema } from '../schema/pack';
 import { GameScreen } from '../screens/GameScreen';
 import { ResultsScreen } from '../screens/ResultsScreen';
 import { storageAdapter } from '../storage/storageAdapter';
@@ -106,6 +106,42 @@ describe('Arabic game screens', () => {
     await click('.award');
     expect(document.querySelector('.score strong')?.textContent).toBe('200');
     expect(document.querySelector('.score[data-active=true] b')?.textContent).toBe('باء');
+  });
+
+  it('hides secret words even in family mode, then awards the round normally', async () => {
+    const state = fixture();
+    state.config.familyMode = true;
+    const first = state.board[0].tiles[0];
+    first.question = QuestionSchema.parse({
+      ...first.question,
+      mode: 'charades',
+      promptAr: 'تفاحة',
+      answerAr: 'تفاحة',
+      hint: 'فاكهة',
+      choicesAr: ['تفاحة'],
+    });
+    await render(state);
+    await click('.tile');
+    await click('.gate .primary');
+    expect(document.querySelector('.charades-code path')).toBeTruthy();
+    expect(document.body.textContent).not.toContain('تفاحة');
+    expect(document.body.textContent).not.toContain('فاكهة');
+    expect(document.querySelector('.assists, .options')).toBeNull();
+    expect(document.querySelector('[role=timer]')).toBeTruthy();
+    await click('.reveal');
+    expect(document.querySelector('.answer h2')?.textContent).toBe('تفاحة');
+    await click('.award');
+    expect(document.querySelector('.score strong')?.textContent).toBe('200');
+  });
+
+  it('shows the letter medallion only after opening a question', async () => {
+    const state = fixture();
+    state.board[0].tiles[0].question.letter = 'م';
+    await render(state);
+    await click('.tile');
+    expect(document.querySelector('.letter-badge')).toBeNull();
+    await click('.gate .primary');
+    expect(document.querySelector('.letter-badge')?.textContent).toBe('حرف «م»');
   });
 
   it('removes a cleared Arabic guess before picking the closest team', async () => {

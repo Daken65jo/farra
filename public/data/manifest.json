@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:51:02.327Z",
+  "generatedAt": "2026-12-31T15:57:04.397Z",
   "groups": [
     {
       "id": "islamic",
@@ -8,29 +8,44 @@
       "icon": "BookOpen"
     },
     {
-      "id": "history-geo",
-      "titleAr": "تاريخ وجغرافيا وعالم",
+      "id": "geography",
+      "titleAr": "دول وخرائط وتاريخ",
       "icon": "Globe"
     },
     {
-      "id": "sports",
-      "titleAr": "كرة القدم والرياضة",
-      "icon": "Trophy"
+      "id": "anime",
+      "titleAr": "أنمي وكرتون",
+      "icon": "Tv"
     },
     {
-      "id": "anime-gaming",
-      "titleAr": "الأنمي وألعاب الفيديو",
+      "id": "gaming",
+      "titleAr": "ألعاب فيديو",
       "icon": "Gamepad2"
     },
     {
-      "id": "science-tech-cars",
+      "id": "sports",
+      "titleAr": "كرة قدم ورياضة",
+      "icon": "Trophy"
+    },
+    {
+      "id": "science",
       "titleAr": "علوم وتقنية وسيارات",
       "icon": "Cpu"
     },
     {
-      "id": "family-challenges",
-      "titleAr": "جلسات عائلية وتحديات",
+      "id": "general",
+      "titleAr": "معلومات عامة وجلسات عائلية",
       "icon": "Users"
+    },
+    {
+      "id": "letters",
+      "titleAr": "حروف",
+      "icon": "Languages"
+    },
+    {
+      "id": "charades",
+      "titleAr": "ولا كلمة",
+      "icon": "Drama"
     }
   ],
   "categories": [
@@ -116,8 +131,8 @@
     },
     {
       "id": "arab-islamic-history",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "التاريخ العربي والإسلامي",
       "descriptionAr": "الخلافات والدول والفتوحات والعلماء عبر التاريخ",
       "icon": "Landmark",
@@ -132,8 +147,8 @@
     },
     {
       "id": "world-flags",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "أعلام الدول",
       "descriptionAr": "تحدٍ بصري لأعلام دول العالم مع التمويه والتقريب",
       "icon": "Flag",
@@ -150,8 +165,8 @@
     },
     {
       "id": "world-capitals",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "عواصم الدول",
       "descriptionAr": "اختبر معرفتك بعواصم دول القارات الخمس",
       "icon": "Building2",
@@ -166,8 +181,8 @@
     },
     {
       "id": "maps-borders",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "خرائط وحدود الدول",
       "descriptionAr": "المضائق والحدود والقارات والمواقع الجغرافية",
       "icon": "Map",
@@ -182,8 +197,8 @@
     },
     {
       "id": "landmarks-wonders",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "معالم شهيرة وعجائب العالم",
       "descriptionAr": "أشهر الصروح التاريخية وعجائب الدنيا القديمة والحديثة",
       "icon": "Globe",
@@ -198,8 +213,8 @@
     },
     {
       "id": "arab-geography",
-      "groupId": "history-geo",
-      "groupTitleAr": "تاريخ وجغرافيا وعالم",
+      "groupId": "geography",
+      "groupTitleAr": "دول وخرائط وتاريخ",
       "titleAr": "جغرافيا الوطن العربي",
       "descriptionAr": "أنهار وجبال ومضائق وصحارى العالم العربي",
       "icon": "Mountain",
@@ -215,7 +230,7 @@
     {
       "id": "world-cup",
       "groupId": "sports",
-      "groupTitleAr": "كرة القدم والرياضة",
+      "groupTitleAr": "كرة قدم ورياضة",
       "titleAr": "كأس العالم",
       "descriptionAr": "تاريخ المونديال وأرقامه ونسخة 2026 التاريخية",
       "icon": "Trophy",
@@ -231,7 +246,7 @@
     {
       "id": "champions-league",
       "groupId": "sports",
-      "groupTitleAr": "كرة القدم والرياضة",
+      "groupTitleAr": "كرة قدم ورياضة",
       "titleAr": "دوري أبطال أوروبا",
       "descriptionAr": "أبطال ذات الأذنين والهدافون والمباريات التاريخية",
       "icon": "Award",
@@ -247,7 +262,7 @@
     {
       "id": "major-leagues",
       "groupId": "sports",
-      "groupTitleAr": "كرة القدم والرياضة",
+      "groupTitleAr": "كرة قدم ورياضة",
       "titleAr": "الدوريات الكبرى",
       "descriptionAr": "الدوري الإنجليزي والإسباني والسعودي روشن وأرقامها",
       "icon": "Medal",
@@ -263,7 +278,7 @@
     {
       "id": "player-career",
       "groupId": "sports",
-      "groupTitleAr": "كرة القدم والرياضة",
+      "groupTitleAr": "كرة قدم ورياضة",
       "titleAr": "مسيرة لاعب",
       "descriptionAr": "خمّن النجم من محطات مسيرته وتدرّج التلميحات",
       "icon": "Footprints",
@@ -279,7 +294,7 @@
     {
       "id": "clubs-stadiums-legends",
       "groupId": "sports",
-      "groupTitleAr": "كرة القدم والرياضة",
+      "groupTitleAr": "كرة قدم ورياضة",
       "titleAr": "الأندية والملاعب والأساطير",
       "descriptionAr": "أشهر الأندية العالمية والعربية والملاعب والأساطير",
       "icon": "ShieldCheck",
@@ -294,8 +309,8 @@
     },
     {
       "id": "anime-general",
-      "groupId": "anime-gaming",
-      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
       "titleAr": "أنمي عام",
       "descriptionAr": "أشهر عوالم وشخصيات الأنمي الياباني المحبوبة",
       "icon": "Flame",
@@ -311,8 +326,8 @@
     },
     {
       "id": "one-piece",
-      "groupId": "anime-gaming",
-      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
       "titleAr": "ون بيس",
       "descriptionAr": "طاقم قبعة القش وفواكه الشيطان وأحداث البحر الكبير",
       "icon": "Anchor",
@@ -328,8 +343,8 @@
     },
     {
       "id": "spacetoon-classics",
-      "groupId": "anime-gaming",
-      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "groupId": "anime",
+      "groupTitleAr": "أنمي وكرتون",
       "titleAr": "كلاسيكيات سبيستون والجيل الذهبي",
       "descriptionAr": "ذكريات الكابتن ماجد والمحقق كونان والقناص وأبطال الديجيتال",
       "icon": "Tv",
@@ -344,8 +359,8 @@
     },
     {
       "id": "classic-gaming",
-      "groupId": "anime-gaming",
-      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
       "titleAr": "ألعاب الفيديو الكلاسيكية",
       "descriptionAr": "ماريو وسونيك وبوكيمون وأجهزة اللعب التاريخية",
       "icon": "Gamepad2",
@@ -361,8 +376,8 @@
     },
     {
       "id": "modern-gaming",
-      "groupId": "anime-gaming",
-      "groupTitleAr": "الأنمي وألعاب الفيديو",
+      "groupId": "gaming",
+      "groupTitleAr": "ألعاب فيديو",
       "titleAr": "ألعاب الجيل الحديث",
       "descriptionAr": "ماينكرافت وفورتنايت وزيلدا وألعاب الجيل المعاصر",
       "icon": "Joystick",
@@ -377,7 +392,7 @@
     },
     {
       "id": "science-medicine",
-      "groupId": "science-tech-cars",
+      "groupId": "science",
       "groupTitleAr": "علوم وتقنية وسيارات",
       "titleAr": "علوم عامة وطب وجسم الإنسان",
       "descriptionAr": "أسرار جسم الإنسان والكيمياء والفيزياء والطب",
@@ -393,7 +408,7 @@
     },
     {
       "id": "space-astronomy",
-      "groupId": "science-tech-cars",
+      "groupId": "science",
       "groupTitleAr": "علوم وتقنية وسيارات",
       "titleAr": "الفضاء والفلك والكون",
       "descriptionAr": "الكواكب والنجوم والمجرات ورحلات استكشاف الفضاء",
@@ -409,7 +424,7 @@
     },
     {
       "id": "tech-inventions",
-      "groupId": "science-tech-cars",
+      "groupId": "science",
       "groupTitleAr": "علوم وتقنية وسيارات",
       "titleAr": "تقنية وتطبيقات واختراعات",
       "descriptionAr": "تاريخ الاختراعات والبرمجة والذكاء الاصطناعي والتقنية",
@@ -425,7 +440,7 @@
     },
     {
       "id": "cars-world",
-      "groupId": "science-tech-cars",
+      "groupId": "science",
       "groupTitleAr": "علوم وتقنية وسيارات",
       "titleAr": "عالم السيارات",
       "descriptionAr": "شركات السيارات العالمية والمحركات وتاريخ الصناعة",
@@ -441,8 +456,8 @@
     },
     {
       "id": "proverbs-riddles",
-      "groupId": "family-challenges",
-      "groupTitleAr": "جلسات عائلية وتحديات",
+      "groupId": "general",
+      "groupTitleAr": "معلومات عامة وجلسات عائلية",
       "titleAr": "أمثال شعبية وألغاز ذكاء",
       "descriptionAr": "أمثال عربية أصيلة وألغاز ذكية تنشّط التفكير",
       "icon": "Brain",
@@ -457,8 +472,8 @@
     },
     {
       "id": "arab-world-cuisine",
-      "groupId": "family-challenges",
-      "groupTitleAr": "جلسات عائلية وتحديات",
+      "groupId": "general",
+      "groupTitleAr": "معلومات عامة وجلسات عائلية",
       "titleAr": "طعام ومطابخ عربية وعالمية",
       "descriptionAr": "أشهر الأطباق الخليجية والشامية والمغاربية والعالمية",
       "icon": "Utensils",
@@ -473,8 +488,8 @@
     },
     {
       "id": "animals-visual",
-      "groupId": "family-challenges",
-      "groupTitleAr": "جلسات عائلية وتحديات",
+      "groupId": "general",
+      "groupTitleAr": "معلومات عامة وجلسات عائلية",
       "titleAr": "عالم الحيوان وتحديات بصرية",
       "descriptionAr": "ظلال الحيوانات وعجائب الطبيعة وتحديات بصرية سريعة",
       "icon": "PawPrint",

@@ -1,5 +1,7 @@
 import type { CategoryMeta, Difficulty, Question } from '../schema/pack';
 
+export type CharadesQuestion = Extract<Question, { mode: 'charades' }>;
+
 export type TeamColorId = 'blue' | 'amber' | 'emerald' | 'rose';
 
 export type PowerUpId =

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "arab-islamic-history",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "التاريخ العربي والإسلامي",
     "descriptionAr": "الخلافات والدول والفتوحات والعلماء عبر التاريخ",
     "icon": "Landmark",

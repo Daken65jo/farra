@@ -3,6 +3,7 @@ import { Navigate } from 'react-router-dom';
 import {
   Check,
   Crown,
+  Home,
   Minus,
   Plus,
   ShieldCheck,
@@ -177,12 +178,23 @@ function Board({ state }: { state: GameState }) {
   );
 }
 
-export function GameScreen() {
+export function GameScreen({
+  onHome,
+  confirmingHome,
+}: {
+  onHome?: () => void;
+  confirmingHome?: boolean;
+}) {
   const { state, dispatch, muted, toggleMute } = useMatch();
   const [tv, setTv] = useState(false);
   const turn = state?.activeTurn;
   const timer = turn?.timer;
-  const running = state?.phase === 'question' && timer && !timer.isPaused && !timer.waitingForMedia;
+  const running =
+    !confirmingHome &&
+    state?.phase === 'question' &&
+    timer &&
+    !timer.isPaused &&
+    !timer.waitingForMedia;
   useEffect(() => {
     if (!running) return;
     const interval = window.setInterval(() => dispatch({ type: 'TICK_TIMER' }), 1000);
@@ -266,6 +278,12 @@ export function GameScreen() {
           ))}
         </div>
         <div className="row score-actions">
+          {onHome && (
+            <button className="btn game-home" onClick={onHome}>
+              <Home />
+              الرئيسية
+            </button>
+          )}
           <ScoreControls state={state} />
           <button
             className="btn tv-button"

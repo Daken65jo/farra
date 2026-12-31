@@ -1,6 +1,6 @@
 export const packs = [
   // =========================================================================
-  // GROUP 3: كرة القدم والرياضة (sports) — 5 Categories, 75 Questions
+  // GROUP 3: كرة قدم ورياضة (sports) — 5 Categories, 75 Questions
   // =========================================================================
 
   // 12. كأس العالم (world-cup)
@@ -8,7 +8,7 @@ export const packs = [
     category: {
       id: 'world-cup',
       groupId: 'sports',
-      groupTitleAr: 'كرة القدم والرياضة',
+      groupTitleAr: 'كرة قدم ورياضة',
       titleAr: 'كأس العالم',
       descriptionAr: 'تاريخ المونديال وأرقامه ونسخة 2026 التاريخية',
       icon: 'Trophy',
@@ -242,7 +242,7 @@ export const packs = [
     category: {
       id: 'champions-league',
       groupId: 'sports',
-      groupTitleAr: 'كرة القدم والرياضة',
+      groupTitleAr: 'كرة قدم ورياضة',
       titleAr: 'دوري أبطال أوروبا',
       descriptionAr: 'أبطال ذات الأذنين والهدافون والمباريات التاريخية',
       icon: 'Award',
@@ -472,7 +472,7 @@ export const packs = [
     category: {
       id: 'major-leagues',
       groupId: 'sports',
-      groupTitleAr: 'كرة القدم والرياضة',
+      groupTitleAr: 'كرة قدم ورياضة',
       titleAr: 'الدوريات الكبرى',
       descriptionAr: 'الدوري الإنجليزي والإسباني والسعودي روشن وأرقامها',
       icon: 'Medal',
@@ -702,7 +702,7 @@ export const packs = [
     category: {
       id: 'player-career',
       groupId: 'sports',
-      groupTitleAr: 'كرة القدم والرياضة',
+      groupTitleAr: 'كرة قدم ورياضة',
       titleAr: 'مسيرة لاعب',
       descriptionAr: 'خمّن النجم من محطات مسيرته وتدرّج التلميحات',
       icon: 'Footprints',
@@ -930,7 +930,7 @@ export const packs = [
     category: {
       id: 'clubs-stadiums-legends',
       groupId: 'sports',
-      groupTitleAr: 'كرة القدم والرياضة',
+      groupTitleAr: 'كرة قدم ورياضة',
       titleAr: 'الأندية والملاعب والأساطير',
       descriptionAr: 'أشهر الأندية العالمية والعربية والملاعب والأساطير',
       icon: 'ShieldCheck',
@@ -1154,15 +1154,15 @@ export const packs = [
   },
 
   // =========================================================================
-  // GROUP 4: الأنمي وألعاب الفيديو (anime-gaming) — 5 Categories, 75 Questions
+  // GROUP 4: الأنمي وألعاب الفيديو (anime, gaming) — 5 Categories, 75 Questions
   // =========================================================================
 
   // 17. أنمي عام (anime-general) — liveSource: 'anilist_anime', >= 3 PokéAPI silhouettes
   {
     category: {
       id: 'anime-general',
-      groupId: 'anime-gaming',
-      groupTitleAr: 'الأنمي وألعاب الفيديو',
+      groupId: 'anime',
+      groupTitleAr: 'أنمي وكرتون',
       titleAr: 'أنمي عام',
       descriptionAr: 'أشهر عوالم وشخصيات الأنمي الياباني المحبوبة',
       icon: 'Flame',
@@ -1411,8 +1411,8 @@ export const packs = [
   {
     category: {
       id: 'one-piece',
-      groupId: 'anime-gaming',
-      groupTitleAr: 'الأنمي وألعاب الفيديو',
+      groupId: 'anime',
+      groupTitleAr: 'أنمي وكرتون',
       titleAr: 'ون بيس',
       descriptionAr: 'طاقم قبعة القش وفواكه الشيطان وأحداث البحر الكبير',
       icon: 'Anchor',
@@ -1640,8 +1640,8 @@ export const packs = [
   {
     category: {
       id: 'spacetoon-classics',
-      groupId: 'anime-gaming',
-      groupTitleAr: 'الأنمي وألعاب الفيديو',
+      groupId: 'anime',
+      groupTitleAr: 'أنمي وكرتون',
       titleAr: 'كلاسيكيات سبيستون والجيل الذهبي',
       descriptionAr: 'ذكريات الكابتن ماجد والمحقق كونان والقناص وأبطال الديجيتال',
       icon: 'Tv',
@@ -1868,8 +1868,8 @@ export const packs = [
   {
     category: {
       id: 'classic-gaming',
-      groupId: 'anime-gaming',
-      groupTitleAr: 'الأنمي وألعاب الفيديو',
+      groupId: 'gaming',
+      groupTitleAr: 'ألعاب فيديو',
       titleAr: 'ألعاب الفيديو الكلاسيكية',
       descriptionAr: 'ماريو وسونيك وبوكيمون وأجهزة اللعب التاريخية',
       icon: 'Gamepad2',
@@ -2120,8 +2120,8 @@ export const packs = [
   {
     category: {
       id: 'modern-gaming',
-      groupId: 'anime-gaming',
-      groupTitleAr: 'الأنمي وألعاب الفيديو',
+      groupId: 'gaming',
+      groupTitleAr: 'ألعاب فيديو',
       titleAr: 'ألعاب الجيل الحديث',
       descriptionAr: 'ماينكرافت وفورتنايت وزيلدا وألعاب الجيل المعاصر',
       icon: 'Joystick',

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "classic-gaming",
-    "groupId": "anime-gaming",
-    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
     "titleAr": "ألعاب الفيديو الكلاسيكية",
     "descriptionAr": "ماريو وسونيك وبوكيمون وأجهزة اللعب التاريخية",
     "icon": "Gamepad2",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "maps-borders",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "خرائط وحدود الدول",
     "descriptionAr": "المضائق والحدود والقارات والمواقع الجغرافية",
     "icon": "Map",

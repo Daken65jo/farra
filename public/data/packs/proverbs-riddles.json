@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "proverbs-riddles",
-    "groupId": "family-challenges",
-    "groupTitleAr": "جلسات عائلية وتحديات",
+    "groupId": "general",
+    "groupTitleAr": "معلومات عامة وجلسات عائلية",
     "titleAr": "أمثال شعبية وألغاز ذكاء",
     "descriptionAr": "أمثال عربية أصيلة وألغاز ذكية تنشّط التفكير",
     "icon": "Brain",

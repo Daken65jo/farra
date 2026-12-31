@@ -15,7 +15,7 @@ import type { CategoryMeta, Difficulty, Question } from '../schema/pack';
 function makeQuestion(
   uid: number,
   difficulty: Difficulty,
-  overrides: Partial<Question> = {},
+  overrides: Partial<Exclude<Question, { mode: 'charades' }>> = {},
 ): Question {
   return {
     uid,

@@ -183,22 +183,27 @@ export function SetupScreen() {
     };
   });
   const selected = ids.map((id) => categories.find((c) => c.id === id)!);
+  const groups = (manifest?.groups ?? []).filter((g) => categories.some((c) => c.groupId === g.id));
+  const query = normalizeArabicForMatch(search);
   const filtered = categories.filter(
     (c) =>
       (!group || c.groupId === group) &&
-      normalizeArabicForMatch(c.titleAr + ' ' + c.descriptionAr).includes(
-        normalizeArabicForMatch(search),
+      normalizeArabicForMatch([c.titleAr, c.descriptionAr, c.groupTitleAr].join(' ')).includes(
+        query,
       ),
   );
   function randomize() {
-    setIds(
-      manifest!.groups.map((g) => {
-        const pool = categories.filter((c) => c.groupId === g.id);
-        const fresh = pool.filter((c) => c.fresh);
-        const candidates = fresh.length ? fresh : pool;
-        return candidates[Math.floor(Math.random() * candidates.length)].id;
-      }),
-    );
+    // Draw without replacement so future groups participate without expanding the board.
+    const remaining = [...groups];
+    const chosen: string[] = [];
+    while (remaining.length && chosen.length < 6) {
+      const [draw] = remaining.splice(Math.floor(Math.random() * remaining.length), 1);
+      const pool = categories.filter((c) => c.groupId === draw.id);
+      const fresh = pool.filter((c) => c.fresh);
+      const candidates = fresh.length ? fresh : pool;
+      chosen.push(candidates[Math.floor(Math.random() * candidates.length)].id);
+    }
+    setIds(chosen);
     setGroup('');
     setSearch('');
   }
@@ -212,13 +217,11 @@ export function SetupScreen() {
     setError('');
     setReplace(false);
     try {
-      const lineup = teams
-        .slice(0, count)
-        .map((t, i) => ({
-          color: t.color,
-          name: t.name.trim() || names[i],
-          selectedPowerUps: t.powers as TeamSetupInput['selectedPowerUps'],
-        }));
+      const lineup = teams.slice(0, count).map((t, i) => ({
+        color: t.color,
+        name: t.name.trim() || names[i],
+        selectedPowerUps: t.powers as TeamSetupInput['selectedPowerUps'],
+      }));
       await startMatch({
         teams: [...lineup.slice(first), ...lineup.slice(0, first)],
         categoryIds: ids,
@@ -295,7 +298,7 @@ export function SetupScreen() {
       </section>
       <Settings config={config} update={(patch) => setConfig({ ...config, ...patch })} />
       <div className="row flex-wrap mt-3">
-        <h2>اختر 6 فئات من أصل 28</h2>
+        <h2>اختر 6 فئات {manifest && 'من أصل ' + categories.length}</h2>
         <button className="btn ms-auto" disabled={!manifest} onClick={randomize}>
           <Shuffle />
           اختيار عشوائي ذكي (6 فئات)
@@ -312,7 +315,7 @@ export function SetupScreen() {
         />
       </label>
       <div className="row flex-wrap chips">
-        {[{ id: '', titleAr: 'الكل' }, ...(manifest?.groups ?? [])].map((g) => (
+        {[{ id: '', titleAr: 'الكل' }, ...groups].map((g) => (
           <button
             className="btn"
             key={g.id}
@@ -338,29 +341,55 @@ export function SetupScreen() {
           <p>جارٍ تحميل الفئات…</p>
         ))}
       {manifest && !filtered.length && <p>لا توجد فئة مطابقة. جرّب كلمة أخرى أو اختر «الكل».</p>}
-      <div className="catalog">
-        {filtered.map((c) => {
-          const on = ids.includes(c.id);
-          return (
-            <button
-              key={c.id}
-              className="panel category text-start"
-              style={accent(c.accentColor)}
-              disabled={!on && ids.length === 6}
-              aria-pressed={on}
-              onClick={() => toggle(c.id)}
-            >
-              <span className="row">
-                <CategoryIcon category={c} />
-                <span className="box ms-auto">{on && <Check />}</span>
+      {groups.map((g) => {
+        const items = filtered.filter((c) => c.groupId === g.id);
+        if (!items.length) return null;
+        const color = items[0].accentColor;
+        return (
+          <section
+            className="pack-section"
+            key={g.id}
+            data-group={g.id}
+            aria-labelledby={'group-' + g.id}
+            style={accent(color)}
+          >
+            <header className="row">
+              <CategoryIcon category={{ icon: g.icon, accentColor: color }} />
+              <h2 id={'group-' + g.id}>{g.titleAr}</h2>
+              <span className="pack-count">
+                {items.length === 1
+                  ? 'فئة واحدة'
+                  : items.length === 2
+                    ? 'فئتان'
+                    : items.length + ' فئات'}
               </span>
-              <h3>{c.titleAr}</h3>
-              <p>{c.descriptionAr}</p>
-              <small>الأسئلة المتبقية · {c.left}</small>
-            </button>
-          );
-        })}
-      </div>
+            </header>
+            <div className="catalog">
+              {items.map((c) => {
+                const on = ids.includes(c.id);
+                return (
+                  <button
+                    key={c.id}
+                    className="panel category text-start"
+                    style={accent(c.accentColor)}
+                    disabled={!on && ids.length === 6}
+                    aria-pressed={on}
+                    onClick={() => toggle(c.id)}
+                  >
+                    <span className="row">
+                      <CategoryIcon category={c} />
+                      <span className="box ms-auto">{on && <Check />}</span>
+                    </span>
+                    <h3>{c.titleAr}</h3>
+                    <p>{c.descriptionAr}</p>
+                    <small>الأسئلة المتبقية · {c.left}</small>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
       <div className="dock">
         {error && <p role="alert">{error}</p>}
         <div className="row wrap-width">

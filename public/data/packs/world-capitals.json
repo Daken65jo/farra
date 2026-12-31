@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "world-capitals",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "عواصم الدول",
     "descriptionAr": "اختبر معرفتك بعواصم دول القارات الخمس",
     "icon": "Building2",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "arab-geography",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "جغرافيا الوطن العربي",
     "descriptionAr": "أنهار وجبال ومضائق وصحارى العالم العربي",
     "icon": "Mountain",

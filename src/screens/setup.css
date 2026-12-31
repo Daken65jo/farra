@@ -73,8 +73,34 @@
     border-radius: 30px;
     padding-inline: 14px;
   }
+  .pack-section {
+    padding: clamp(12px, 2vw, 22px);
+    border-radius: 22px;
+    border: 1px solid color-mix(in srgb, var(--accent) 36%, var(--line));
+    background: linear-gradient(
+      115deg,
+      var(--deep),
+      color-mix(in srgb, var(--accent) 9%, var(--deep))
+    );
+    box-shadow: var(--shade);
+  }
+  .pack-section header {
+    margin-block-end: 16px;
+  }
+  .pack-section header h2 {
+    font-size: clamp(1.12rem, 2vw, 1.45rem);
+  }
+  .pack-count {
+    margin-inline-start: auto;
+    border-radius: 24px;
+    padding: 4px 14px;
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: 0.9rem;
+    background: color-mix(in srgb, var(--accent) 16%, var(--panel));
+  }
   .catalog {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
   }
   .category {
     display: flex;
@@ -82,7 +108,8 @@
     gap: 10px;
     align-items: stretch;
     padding: 18px;
-    border-inline-start: 4px solid var(--accent);
+    border-inline-start: 3px solid var(--accent);
+    box-shadow: none;
     border-radius: 16px;
   }
   .category[aria-pressed='true'] {
@@ -151,6 +178,14 @@
     border-radius: 8px;
     font-size: 1rem;
   }
+  @media (min-width: 768px) {
+    .catalog:has(> :nth-child(6):last-child) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .catalog:has(> :nth-child(2):last-child) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
   @media (max-width: 1050px) {
     .catalog {
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -164,8 +199,23 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
     }
+    .category:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+    .pack-section header {
+      margin-block-end: 12px;
+    }
+    .pack-section .symbol {
+      width: 36px;
+      height: 36px;
+      font-size: 1rem;
+    }
+    .pack-count {
+      padding: 4px 10px;
+      font-size: 0.85rem;
+    }
     .category {
-      padding: 12px;
+      padding: 11px;
       gap: 8px;
     }
     .category h3 {

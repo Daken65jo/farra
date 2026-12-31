@@ -1,5 +1,5 @@
 /**
- * Group 5 (science-tech-cars) & Group 6 (family-challenges)
+ * Group 5 (science) & Group 6 (general)
  * 7 Category Packs × 15 Questions = 105 verified, family-safe Arabic trivia questions.
  * Each pack has 5×200, 5×400, and 5×600 difficulty questions.
  */
@@ -11,7 +11,7 @@ export const packs = [
   {
     category: {
       id: 'science-medicine',
-      groupId: 'science-tech-cars',
+      groupId: 'science',
       groupTitleAr: 'علوم وتقنية وسيارات',
       titleAr: 'علوم عامة وطب وجسم الإنسان',
       descriptionAr: 'أسرار جسم الإنسان والكيمياء والفيزياء والطب',
@@ -265,7 +265,7 @@ export const packs = [
   {
     category: {
       id: 'space-astronomy',
-      groupId: 'science-tech-cars',
+      groupId: 'science',
       groupTitleAr: 'علوم وتقنية وسيارات',
       titleAr: 'الفضاء والفلك والكون',
       descriptionAr: 'الكواكب والنجوم والمجرات ورحلات استكشاف الفضاء',
@@ -511,7 +511,7 @@ export const packs = [
   {
     category: {
       id: 'tech-inventions',
-      groupId: 'science-tech-cars',
+      groupId: 'science',
       groupTitleAr: 'علوم وتقنية وسيارات',
       titleAr: 'تقنية وتطبيقات واختراعات',
       descriptionAr: 'تاريخ الاختراعات والبرمجة والذكاء الاصطناعي والتقنية',
@@ -751,7 +751,7 @@ export const packs = [
   {
     category: {
       id: 'cars-world',
-      groupId: 'science-tech-cars',
+      groupId: 'science',
       groupTitleAr: 'علوم وتقنية وسيارات',
       titleAr: 'عالم السيارات',
       descriptionAr: 'شركات السيارات العالمية والمحركات وتاريخ الصناعة',
@@ -997,8 +997,8 @@ export const packs = [
   {
     category: {
       id: 'proverbs-riddles',
-      groupId: 'family-challenges',
-      groupTitleAr: 'جلسات عائلية وتحديات',
+      groupId: 'general',
+      groupTitleAr: 'معلومات عامة وجلسات عائلية',
       titleAr: 'أمثال شعبية وألغاز ذكاء',
       descriptionAr: 'أمثال عربية أصيلة وألغاز ذكية تنشّط التفكير',
       icon: 'Brain',
@@ -1237,8 +1237,8 @@ export const packs = [
   {
     category: {
       id: 'arab-world-cuisine',
-      groupId: 'family-challenges',
-      groupTitleAr: 'جلسات عائلية وتحديات',
+      groupId: 'general',
+      groupTitleAr: 'معلومات عامة وجلسات عائلية',
       titleAr: 'طعام ومطابخ عربية وعالمية',
       descriptionAr: 'أشهر الأطباق الخليجية والشامية والمغاربية والعالمية',
       icon: 'Utensils',
@@ -1470,8 +1470,8 @@ export const packs = [
   {
     category: {
       id: 'animals-visual',
-      groupId: 'family-challenges',
-      groupTitleAr: 'جلسات عائلية وتحديات',
+      groupId: 'general',
+      groupTitleAr: 'معلومات عامة وجلسات عائلية',
       titleAr: 'عالم الحيوان وتحديات بصرية',
       descriptionAr: 'ظلال الحيوانات وعجائب الطبيعة وتحديات بصرية سريعة',
       icon: 'PawPrint',

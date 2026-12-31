@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "anime-general",
-    "groupId": "anime-gaming",
-    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "groupId": "anime",
+    "groupTitleAr": "أنمي وكرتون",
     "titleAr": "أنمي عام",
     "descriptionAr": "أشهر عوالم وشخصيات الأنمي الياباني المحبوبة",
     "icon": "Flame",

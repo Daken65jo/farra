@@ -1,5 +1,13 @@
 import { useEffect, useState } from 'react';
-import { HashRouter, Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import {
+  HashRouter,
+  Link,
+  Navigate,
+  Route,
+  Routes,
+  useLocation,
+  useNavigate,
+} from 'react-router-dom';
 import {
   CircleHelp,
   Copy,
@@ -13,6 +21,7 @@ import {
   X,
 } from 'lucide-react';
 import { MatchProvider, useMatch } from './context/MatchContext';
+import { RevealScreen } from './screens/RevealScreen';
 import { GameScreen } from './screens/GameScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { ResultsScreen } from './screens/ResultsScreen';
@@ -21,11 +30,7 @@ import { LiveVisualScreen } from './screens/LiveVisualScreen';
 import { Emblem, Modal } from './components/UI';
 import { useWakeLock } from './hooks/useWakeLock';
 import { sfx } from './audio/sfx';
-import {
-  dismissIosBanner,
-  isIosBannerDismissed,
-  isIosSafariNonStandalone,
-} from './utils/pwa';
+import { dismissIosBanner, isIosBannerDismissed, isIosSafariNonStandalone } from './utils/pwa';
 
 function HistorySync() {
   const { getSyncCode, applySyncCode, playedCount } = useMatch();
@@ -87,10 +92,11 @@ function HistorySync() {
 
 function Shell() {
   const { pathname } = useLocation();
+  const navigate = useNavigate();
   const playing = pathname === '/game' || pathname === '/live';
   const { muted, toggleMute, hydrated } = useMatch();
   const wake = useWakeLock(playing);
-  const [modal, setModal] = useState<'sync' | 'help' | null>(null);
+  const [modal, setModal] = useState<'sync' | 'help' | 'home' | null>(null);
   const [showIosBanner, setShowIosBanner] = useState(
     () => isIosSafariNonStandalone() && !isIosBannerDismissed(),
   );
@@ -137,7 +143,17 @@ function Shell() {
     >
       <header className="top">
         <div className="row wrap-width">
-          <Link to="/" className="brand row" aria-label="فرّة، الرئيسية">
+          <Link
+            to="/"
+            onClick={(event) => {
+              if (pathname === '/game') {
+                event.preventDefault();
+                setModal('home');
+              }
+            }}
+            className="brand row"
+            aria-label="فرّة، الرئيسية"
+          >
             <Emblem />
             فرّة
           </Link>
@@ -188,8 +204,8 @@ function Shell() {
           <div className="wrap-width row">
             <Share className="ios-itp-icon" aria-hidden="true" />
             <p className="grow">
-              لحفظ سجل الأسئلة التي لعبتها دون مسحه تلقائيًا بعد ٧ أيام في سفاري، أضف{' '}
-              <b>فرّة</b> إلى الشاشة الرئيسية عبر زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».
+              لحفظ سجل الأسئلة التي لعبتها دون مسحه تلقائيًا بعد ٧ أيام في سفاري، أضف <b>فرّة</b> إلى
+              الشاشة الرئيسية عبر زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».
             </p>
             <button
               type="button"
@@ -205,39 +221,62 @@ function Shell() {
           </div>
         </aside>
       )}
-      {modal && (
-        <Modal title={modal === 'help' ? 'كيف تلعب؟' : 'مزامنة السجل'} close={() => setModal(null)}>
-          {modal === 'sync' ? (
-            <HistorySync />
-          ) : (
-            <ol className="stack list-decimal ps-5">
-              <li>كوّنوا فريقين إلى أربعة فرق، واختاروا ست فئات وثلاث وسائل مساعدة لكل فريق.</li>
-              <li>
-                يختار صاحب الدور سؤالًا بقيمة 200 أو 400 أو 600 نقطة. استخدموا الدبل أو الحفرة قبل
-                كشف السؤال فقط.
-              </li>
-              <li>
-                لكل دور وسيلة مساعدة واحدة. التلميح الأول يُبقي 67٪ من النقاط والثاني يُبقي 33٪.
-                الخيارات الإضافية تخصم النصف خارج الوضع العائلي.
-              </li>
-              <li>
-                إذا تعثّر الفريق، امنحوا المنافسين فرصة السرقة. اكشفوا الإجابة ثم حدّدوا من يستحق
-                النقاط. ينتقل الدور إلى الفريق التالي دائمًا.
-              </li>
-              <li>بعد 36 سؤالًا يفوز صاحب أعلى رصيد. عند التعادل يحسم سؤال إضافي النتيجة.</li>
-              <li>
-                في وضع التلفاز، يوقف مفتاح المسافة المؤقت ويستأنفه، ويكشف مفتاح الإدخال الإجابة.
-              </li>
-            </ol>
-          )}
+      {modal === 'home' ? (
+        <Modal title="العودة للرئيسية؟" close={() => setModal(null)}>
+          <p>سيتم حفظ الجولة الحالية تلقائياً للاستئناف لاحقاً.</p>
+          <div className="row">
+            <button className="btn primary grow" onClick={() => navigate('/')}>
+              العودة للرئيسية
+            </button>
+            <button className="btn grow" onClick={() => setModal(null)}>
+              إلغاء
+            </button>
+          </div>
         </Modal>
+      ) : (
+        modal && (
+          <Modal
+            title={modal === 'help' ? 'كيف تلعب؟' : 'مزامنة السجل'}
+            close={() => setModal(null)}
+          >
+            {modal === 'sync' ? (
+              <HistorySync />
+            ) : (
+              <ol className="stack list-decimal ps-5">
+                <li>كوّنوا فريقين إلى أربعة فرق، واختاروا ست فئات وثلاث وسائل مساعدة لكل فريق.</li>
+                <li>
+                  يختار صاحب الدور سؤالًا بقيمة 200 أو 400 أو 600 نقطة. استخدموا الدبل أو الحفرة قبل
+                  كشف السؤال فقط.
+                </li>
+                <li>
+                  لكل دور وسيلة مساعدة واحدة. التلميح الأول يُبقي 67٪ من النقاط والثاني يُبقي 33٪.
+                  الخيارات الإضافية تخصم النصف خارج الوضع العائلي.
+                </li>
+                <li>
+                  إذا تعثّر الفريق، امنحوا المنافسين فرصة السرقة. اكشفوا الإجابة ثم حدّدوا من يستحق
+                  النقاط. ينتقل الدور إلى الفريق التالي دائمًا.
+                </li>
+                <li>بعد 36 سؤالًا يفوز صاحب أعلى رصيد. عند التعادل يحسم سؤال إضافي النتيجة.</li>
+                <li>
+                  في وضع التلفاز، يوقف مفتاح المسافة المؤقت ويستأنفه، ويكشف مفتاح الإدخال الإجابة.
+                </li>
+              </ol>
+            )}
+          </Modal>
+        )
       )}
       {hydrated ? (
         <Routes>
           <Route path="/" element={<HomeScreen />} />
           <Route path="/setup" element={<SetupScreen />} />
-          <Route path="/game" element={<GameScreen />} />
+          <Route
+            path="/game"
+            element={
+              <GameScreen onHome={() => setModal('home')} confirmingHome={modal === 'home'} />
+            }
+          />
           <Route path="/results" element={<ResultsScreen />} />
+          <Route path="/reveal" element={<RevealScreen />} />
           <Route path="/live" element={<LiveVisualScreen />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

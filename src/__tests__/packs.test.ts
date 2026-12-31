@@ -13,8 +13,8 @@ describe('28-Category Content Packs & Zod Schema Validation', () => {
     const manifestRaw = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
     const manifest = ManifestSchema.parse(manifestRaw);
 
-    expect(manifest.groups).toHaveLength(6);
-    expect(manifest.categories).toHaveLength(28);
+    expect(manifest.groups).toHaveLength(9);
+    expect(manifest.categories.length).toBeGreaterThanOrEqual(28);
 
     const seenUids = new Set<number>();
     const seenSlugs = new Set<string>();
@@ -42,6 +42,7 @@ describe('28-Category Content Packs & Zod Schema Validation', () => {
         expect(seenSlugs.has(q.slug), `Duplicate slug ${q.slug}`).toBe(false);
         seenSlugs.add(q.slug);
 
+        if (q.mode === 'charades') continue;
         const normChoices = q.choicesAr.map((c) => normalizeArabicForMatch(c));
         expect(new Set(normChoices).size, `Choices not distinct in ${q.slug}`).toBe(4);
         expect(

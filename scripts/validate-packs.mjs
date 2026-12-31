@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { z } from 'zod';
+import { CategoryPackSchema, ManifestSchema } from '../src/schema/pack.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -24,129 +24,6 @@ function normalizeArabic(input) {
     .trim()
     .toLowerCase();
 }
-
-const DifficultySchema = z.union([z.literal(200), z.literal(400), z.literal(600)]);
-const QuestionModeSchema = z.enum([
-  'direct',
-  'multiple_choice',
-  'visual',
-  'hint_ladder',
-  'closest_wins',
-]);
-const VisualEffectSchema = z.enum(['blur', 'zoom', 'pixelate', 'silhouette']);
-
-const QuestionMediaSchema = z.object({
-  type: z.literal('image'),
-  src: z.string().min(1),
-  fallbackSrc: z.string().min(1).optional(),
-  altAr: z.string().min(1),
-  effect: VisualEffectSchema,
-  isTransparent: z.boolean().default(false),
-  focusPoint: z
-    .object({
-      x: z.number().min(0).max(100),
-      y: z.number().min(0).max(100),
-    })
-    .optional(),
-});
-
-const QuestionSchema = z
-  .object({
-    uid: z.number().int().positive(),
-    slug: z
-      .string()
-      .min(2)
-      .regex(/^[a-z0-9-]+$/),
-    difficulty: DifficultySchema,
-    mode: QuestionModeSchema,
-    promptAr: z.string().min(3),
-    answerAr: z.string().min(1),
-    acceptedAnswers: z.array(z.string().min(1)).min(1),
-    choicesAr: z.tuple([
-      z.string().min(1),
-      z.string().min(1),
-      z.string().min(1),
-      z.string().min(1),
-    ]),
-    numericAnswer: z.number().finite().optional(),
-    numericUnitAr: z.string().min(1).optional(),
-    media: QuestionMediaSchema.optional(),
-    hintsAr: z.tuple([z.string().min(1), z.string().min(1)]),
-    source: z.string().min(2),
-  })
-  .superRefine((q, ctx) => {
-    if (q.mode === 'visual' && !q.media) {
-      ctx.addIssue({
-        code: z.ZodIssueCode.custom,
-        message: 'Visual question missing media object',
-        path: ['media'],
-      });
-    }
-    if (q.mode === 'closest_wins' && typeof q.numericAnswer !== 'number') {
-      ctx.addIssue({
-        code: z.ZodIssueCode.custom,
-        message: 'closest_wins question missing numericAnswer',
-        path: ['numericAnswer'],
-      });
-    }
-  });
-
-const CategoryGroupIdSchema = z.enum([
-  'islamic',
-  'history-geo',
-  'sports',
-  'anime-gaming',
-  'science-tech-cars',
-  'family-challenges',
-]);
-
-const CategoryMetaSchema = z.object({
-  id: z
-    .string()
-    .min(2)
-    .regex(/^[a-z0-9-]+$/),
-  groupId: CategoryGroupIdSchema,
-  groupTitleAr: z.string().min(2),
-  titleAr: z.string().min(2),
-  descriptionAr: z.string().min(2),
-  icon: z.string().min(1),
-  accentColor: z.string().min(4),
-  isVisual: z.boolean().optional(),
-  liveSource: z.enum(['anilist_anime', 'anilist_onepiece', 'flagcdn', 'pokeapi']).optional(),
-});
-
-const CategoryPackSchema = z.object({
-  schemaVersion: z.literal(1),
-  category: CategoryMetaSchema,
-  questions: z.array(QuestionSchema).min(12),
-});
-
-const ManifestSchema = z.object({
-  schemaVersion: z.literal(1),
-  generatedAt: z.string().min(1),
-  groups: z
-    .array(
-      z.object({
-        id: CategoryGroupIdSchema,
-        titleAr: z.string().min(2),
-        icon: z.string().min(1),
-      }),
-    )
-    .length(6),
-  categories: z
-    .array(
-      CategoryMetaSchema.extend({
-        packPath: z.string().min(1),
-        questionCount: z.number().int().min(12),
-        difficultyCounts: z.object({
-          '200': z.number().int().min(4),
-          '400': z.number().int().min(4),
-          '600': z.number().int().min(4),
-        }),
-      }),
-    )
-    .length(28),
-});
 
 const FORBIDDEN_MUSIC_REGEX = /(أغنية|أغاني|موسيقى|مطرب|مطربة|مغني|مغنية|ألحان|ملحن|ألبوم غنائي)/;
 
@@ -193,6 +70,7 @@ function main() {
     visual: 0,
     hint_ladder: 0,
     closest_wins: 0,
+    charades: 0,
   };
 
   for (const entry of manifest.categories) {
@@ -219,6 +97,15 @@ function main() {
       errors.push(`Category id mismatch in ${entry.id}: got ${pack.category.id}`);
     }
 
+    const group = manifest.groups.find((g) => g.id === entry.groupId);
+    if (
+      entry.groupId !== pack.category.groupId ||
+      group?.titleAr !== entry.groupTitleAr ||
+      group.titleAr !== pack.category.groupTitleAr
+    ) {
+      errors.push('Inconsistent group metadata in ' + entry.id);
+    }
+    if (pack.questions.length < 12) errors.push('Expected at least 12 questions in ' + entry.id);
     const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
     for (const q of pack.questions) {
@@ -236,22 +123,25 @@ function main() {
       }
       seenSlugs.add(q.slug);
 
-      // Choices must be 4 distinct normalized entries and contain the answer
-      const normChoices = q.choicesAr.map((c) => normalizeArabic(c));
-      if (new Set(normChoices).size !== 4) {
-        errors.push(`${entry.id}/${q.slug}: choicesAr does not have 4 distinct choices`);
-      }
+      if (q.mode !== 'charades') {
+        // Choices must be 4 distinct normalized entries and contain the answer
+        const normChoices = q.choicesAr.map((c) => normalizeArabic(c));
+        if (new Set(normChoices).size !== 4) {
+          errors.push(`${entry.id}/${q.slug}: choicesAr does not have 4 distinct choices`);
+        }
 
-      const normAnswer = normalizeArabic(q.answerAr);
-      if (!normChoices.includes(normAnswer)) {
-        errors.push(
-          `${entry.id}/${q.slug}: answerAr "${q.answerAr}" not found in choicesAr ${JSON.stringify(q.choicesAr)}`,
-        );
+        const normAnswer = normalizeArabic(q.answerAr);
+        if (!normChoices.includes(normAnswer)) {
+          errors.push(
+            `${entry.id}/${q.slug}: answerAr "${q.answerAr}" not found in choicesAr ${JSON.stringify(q.choicesAr)}`,
+          );
+        }
       }
 
       // Family-safe zero music guard
       const textToScan = `${q.promptAr} ${q.answerAr} ${q.hintsAr.join(' ')}`;
-      if (FORBIDDEN_MUSIC_REGEX.test(textToScan)) {
+      const extra = q.mode === 'charades' ? [q.hint, q.categoryLabel] : [];
+      if (FORBIDDEN_MUSIC_REGEX.test([textToScan, ...extra, ...q.choicesAr].join(' '))) {
         errors.push(`${entry.id}/${q.slug}: flagged forbidden music/song term`);
       }
 
@@ -275,6 +165,10 @@ function main() {
       );
     }
 
+    for (const tier of [200, 400, 600]) {
+      if (diffCounts[tier] !== entry.difficultyCounts[tier])
+        errors.push('Incorrect difficulty count in ' + entry.id);
+    }
     if (pack.questions.length !== entry.questionCount) {
       errors.push(
         `${entry.id}: manifest questionCount (${entry.questionCount}) != actual (${pack.questions.length})`,

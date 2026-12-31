@@ -327,7 +327,7 @@ export function generateLiveFlagQuestions(count = 6): Question[] {
   });
 }
 
-export function generateLiveCapitalQuestions(count = 6): Question[] {
+export function generateLiveCapitalQuestions(count = 6): Exclude<Question, { mode: 'charades' }>[] {
   const chosen = shuffle(COUNTRIES_DATASET).slice(0, count);
   const allCapitals = COUNTRIES_DATASET.map((c) => c.capitalAr);
 

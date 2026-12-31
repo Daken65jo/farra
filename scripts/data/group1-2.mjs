@@ -1143,14 +1143,14 @@ export const packs = [
   },
 
   // =========================================================================
-  // GROUP 2: تاريخ وجغرافيا وعالم (history-geo) — 6 Categories
+  // GROUP 2: دول وخرائط وتاريخ (geography) — 6 Categories
   // =========================================================================
   {
     schemaVersion: 1,
     category: {
       id: 'arab-islamic-history',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'التاريخ العربي والإسلامي',
       descriptionAr: 'الخلافات والدول والفتوحات والعلماء عبر التاريخ',
       icon: 'Landmark',
@@ -1377,8 +1377,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'world-flags',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'أعلام الدول',
       descriptionAr: 'تحدٍ بصري لأعلام دول العالم مع التمويه والتقريب',
       icon: 'Flag',
@@ -1727,8 +1727,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'world-capitals',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'عواصم الدول',
       descriptionAr: 'اختبر معرفتك بعواصم دول القارات الخمس',
       icon: 'Building2',
@@ -1955,8 +1955,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'maps-borders',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'خرائط وحدود الدول',
       descriptionAr: 'المضائق والحدود والقارات والمواقع الجغرافية',
       icon: 'Map',
@@ -2183,8 +2183,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'landmarks-wonders',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'معالم شهيرة وعجائب العالم',
       descriptionAr: 'أشهر الصروح التاريخية وعجائب الدنيا القديمة والحديثة',
       icon: 'Globe',
@@ -2415,8 +2415,8 @@ export const packs = [
     schemaVersion: 1,
     category: {
       id: 'arab-geography',
-      groupId: 'history-geo',
-      groupTitleAr: 'تاريخ وجغرافيا وعالم',
+      groupId: 'geography',
+      groupTitleAr: 'دول وخرائط وتاريخ',
       titleAr: 'جغرافيا الوطن العربي',
       descriptionAr: 'أنهار وجبال ومضائق وصحارى العالم العربي',
       icon: 'Mountain',

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "world-flags",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "أعلام الدول",
     "descriptionAr": "تحدٍ بصري لأعلام دول العالم مع التمويه والتقريب",
     "icon": "Flag",

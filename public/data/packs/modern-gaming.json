@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "modern-gaming",
-    "groupId": "anime-gaming",
-    "groupTitleAr": "الأنمي وألعاب الفيديو",
+    "groupId": "gaming",
+    "groupTitleAr": "ألعاب فيديو",
     "titleAr": "ألعاب الجيل الحديث",
     "descriptionAr": "ماينكرافت وفورتنايت وزيلدا وألعاب الجيل المعاصر",
     "icon": "Joystick",

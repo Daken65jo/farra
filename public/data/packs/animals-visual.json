@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "animals-visual",
-    "groupId": "family-challenges",
-    "groupTitleAr": "جلسات عائلية وتحديات",
+    "groupId": "general",
+    "groupTitleAr": "معلومات عامة وجلسات عائلية",
     "titleAr": "عالم الحيوان وتحديات بصرية",
     "descriptionAr": "ظلال الحيوانات وعجائب الطبيعة وتحديات بصرية سريعة",
     "icon": "PawPrint",

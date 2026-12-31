@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v1';
+const CACHE_NAME = 'farra-v2';
 
 const APP_SHELL_URLS = [
   './',
@@ -8,7 +8,8 @@ const APP_SHELL_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './data/manifest.json',
+  './data/manifest.json?groups=2',
+  /* VITE_SHELL_ASSETS */
 ];
 
 // External live APIs MUST bypass cache strictly (network-only)

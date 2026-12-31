@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "category": {
     "id": "landmarks-wonders",
-    "groupId": "history-geo",
-    "groupTitleAr": "تاريخ وجغرافيا وعالم",
+    "groupId": "geography",
+    "groupTitleAr": "دول وخرائط وتاريخ",
     "titleAr": "معالم شهيرة وعجائب العالم",
     "descriptionAr": "أشهر الصروح التاريخية وعجائب الدنيا القديمة والحديثة",
     "icon": "Globe",

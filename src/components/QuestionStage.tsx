@@ -27,11 +27,13 @@ import {
 } from '../engine';
 import { sfx } from '../audio/sfx';
 import { isArabicAnswerMatch, parseArabicNumber } from '../utils/arabic';
-import { CategoryIcon, Ladder, Modal } from './UI';
+import { CharadesCode } from './CharadesCode';
+import { CategoryIcon, Modal } from './UI';
 import { VisualTriviaStage } from './VisualTriviaStage';
 
 type Props = { state: GameState; turn: ActiveTurnState };
 const modes = {
+  charades: 'ولا كلمة',
   direct: 'سؤال مفتوح',
   multiple_choice: 'اختيار من متعدد',
   visual: 'تحدٍّ بصري',
@@ -43,6 +45,8 @@ function Powers({ state, turn }: Props) {
   const { dispatch } = useMatch();
   const [pending, setPending] = useState<PowerUpId | null>(null);
   const pre = !turn.isQuestionRevealed;
+  const timeOnly = turn.question.mode === 'charades';
+  const timeLabel = 'تمديد الوقت 30 ثانية';
   const team = state.teams.find((t) => t.id === turn.pickerTeamId)!;
   const target = state.teams.find(
     (t) => t.id === (turn.pitTargetTeamId || turn.benchedTeamId || turn.trapTargetTeamId),
@@ -65,7 +69,8 @@ function Powers({ state, turn }: Props) {
         <div className="row flex-wrap justify-center">
           <b className="tag">
             <Zap />
-            {POWER_UPS_BY_ID[power].nameAr} {target && ' · ' + target.name}
+            {timeOnly && power === 'hint_or_time' ? timeLabel : POWER_UPS_BY_ID[power].nameAr}{' '}
+            {target && ' · ' + target.name}
           </b>
           {power === 'two_shots' &&
             (turn.attemptsRemaining === 2 ? (
@@ -90,15 +95,24 @@ function Powers({ state, turn }: Props) {
                 onClick={() => setPending(p.id)}
               >
                 {locked ? <LockKeyhole /> : <Zap />}
-                {p.nameAr}
+                {p.id === 'hint_or_time' && timeOnly ? timeLabel : p.nameAr}
               </button>
             );
           })}
         </div>
       )}
       {pending && (
-        <Modal title={POWER_UPS_BY_ID[pending].nameAr} close={() => setPending(null)}>
-          <p>{POWER_UPS_BY_ID[pending].shortDescAr}</p>
+        <Modal
+          title={
+            timeOnly && pending === 'hint_or_time' ? timeLabel : POWER_UPS_BY_ID[pending].nameAr
+          }
+          close={() => setPending(null)}
+        >
+          <p>
+            {timeOnly && pending === 'hint_or_time'
+              ? 'أضف 30 ثانية إلى وقت التمثيل.'
+              : POWER_UPS_BY_ID[pending].shortDescAr}
+          </p>
           {pending === 'the_pit' && (
             <p>
               الخصم {state.config.pitMode === 'classic' ? '100٪' : '50٪'} من قيمة السؤال.
@@ -139,20 +153,22 @@ function Powers({ state, turn }: Props) {
               })
           ) : pending === 'hint_or_time' ? (
             <>
-              <button
-                className="btn"
-                disabled={turn.hintsRevealed >= 2}
-                onClick={() => {
-                  dispatch({
-                    type: 'ACTIVATE_POWER_UP',
-                    powerUpId: pending,
-                    hintOrTimeChoice: 'free_hint',
-                  });
-                  setPending(null);
-                }}
-              >
-                تلميح مجاني
-              </button>
+              {!timeOnly && (
+                <button
+                  className="btn"
+                  disabled={turn.hintsRevealed >= 2}
+                  onClick={() => {
+                    dispatch({
+                      type: 'ACTIVATE_POWER_UP',
+                      powerUpId: pending,
+                      hintOrTimeChoice: 'free_hint',
+                    });
+                    setPending(null);
+                  }}
+                >
+                  تلميح مجاني
+                </button>
+              )}
               <button
                 className="btn"
                 onClick={() => {
@@ -379,6 +395,7 @@ export function QuestionStage({ state, turn }: Props) {
     .sort((a, b) => Number(b.id === turn.answeringTeamId) - Number(a.id === turn.answeringTeamId));
   const team = teams.find((t) => t.id === turn.answeringTeamId)!;
   const q = turn.question;
+  const acting = q.mode === 'charades';
   const revealed = turn.isAnswerRevealed;
   const points = (isSteal: boolean) =>
     tile ? calculateAwardPoints({ tile, turn, config: state.config, isSteal }) : 100;
@@ -438,7 +455,21 @@ export function QuestionStage({ state, turn }: Props) {
         </b>
       </div>
       {!revealed && <Clock state={state} turn={turn} />}
-      <h1 className="prompt">{q.promptAr}</h1>
+      {acting ? (
+        !revealed && (
+          <div className="charades-stage">
+            <CharadesCode question={q} category={column?.category.titleAr ?? 'ولا كلمة'} />
+            <h1 className="prompt">
+              يمثّل اللاعب الكلمة بالإشارة بدون كلام — امسح رمز QR بجوالك لكشف الكلمة سراً
+            </h1>
+          </div>
+        )
+      ) : (
+        <h1 className="prompt">
+          {q.letter && <span className="letter-badge">حرف «{q.letter}»</span>}
+          {q.promptAr}
+        </h1>
+      )}
       <div className={q.media ? 'split' : ''}>
         {q.media && (
           <VisualTriviaStage
@@ -450,7 +481,7 @@ export function QuestionStage({ state, turn }: Props) {
         )}
         <div className="stack">
           {q.mode === 'closest_wins' && <Guesses teams={teams} turn={turn} />}
-          {(turn.choicesUnlocked || state.config.familyMode) && (
+          {!acting && (turn.choicesUnlocked || state.config.familyMode) && (
             <div className="options">
               {q.choicesAr.map((option, i) => (
                 <button
@@ -476,26 +507,13 @@ export function QuestionStage({ state, turn }: Props) {
             <Judgment turn={turn} teams={teams} points={points(false)} steal={points(true)} />
           ) : (
             <>
-              {q.hintsAr.slice(0, turn.hintsRevealed).map((hint, i) => (
-                <p key={i} className="hint enter">
-                  <Lightbulb />
-                  {hint}
-                </p>
-              ))}
-              {!turn.isTiebreaker && (
-                <div className="row flex-wrap justify-center">
-                  <Ladder
-                    count={turn.hintsRevealed}
-                    free={turn.freeHintsUsed}
-                    next={() => dispatch({ type: 'REVEAL_HINT' })}
-                  />
-                  {!turn.choicesUnlocked && !state.config.familyMode && (
-                    <button className="btn" onClick={() => dispatch({ type: 'UNLOCK_CHOICES' })}>
-                      إظهار الخيارات <bdi dir="ltr">−50%</bdi>
-                    </button>
-                  )}
-                </div>
-              )}
+              {!acting &&
+                q.hintsAr.slice(0, turn.hintsRevealed).map((hint, i) => (
+                  <p key={i} className="hint enter">
+                    <Lightbulb />
+                    {hint}
+                  </p>
+                ))}
               <button
                 className="btn primary reveal"
                 onClick={() => dispatch({ type: 'REVEAL_ANSWER' })}
@@ -503,6 +521,31 @@ export function QuestionStage({ state, turn }: Props) {
                 <Eye />
                 اكشف الإجابة
               </button>
+              {!acting && !turn.isTiebreaker && (
+                <div className="assists" role="group" aria-label="وسائل مساعدة السؤال">
+                  <button
+                    disabled={turn.hintsRevealed >= 2}
+                    onClick={() => dispatch({ type: 'REVEAL_HINT' })}
+                  >
+                    <Lightbulb />
+                    {turn.hintsRevealed >= 2 ? (
+                      'اكتملت التلميحات'
+                    ) : (
+                      <>
+                        {turn.hintsRevealed ? 'تلميح ثانٍ' : 'تلميح'}
+                        <bdi dir="ltr">
+                          {turn.hintsRevealed - turn.freeHintsUsed === 0 ? '67%' : '33%'}
+                        </bdi>
+                      </>
+                    )}
+                  </button>
+                  {!turn.choicesUnlocked && !state.config.familyMode && (
+                    <button onClick={() => dispatch({ type: 'UNLOCK_CHOICES' })}>
+                      إظهار الخيارات <bdi dir="ltr">−50%</bdi>
+                    </button>
+                  )}
+                </div>
+              )}
             </>
           )}
         </div>

@@ -1,10 +1,6 @@
 import { z } from 'zod';
 
-export const DifficultySchema = z.union([
-  z.literal(200),
-  z.literal(400),
-  z.literal(600),
-]);
+export const DifficultySchema = z.union([z.literal(200), z.literal(400), z.literal(600)]);
 export type Difficulty = z.infer<typeof DifficultySchema>;
 
 export const QuestionModeSchema = z.enum([
@@ -13,15 +9,11 @@ export const QuestionModeSchema = z.enum([
   'visual',
   'hint_ladder',
   'closest_wins',
+  'charades',
 ]);
 export type QuestionMode = z.infer<typeof QuestionModeSchema>;
 
-export const VisualEffectSchema = z.enum([
-  'blur',
-  'zoom',
-  'pixelate',
-  'silhouette',
-]);
+export const VisualEffectSchema = z.enum(['blur', 'zoom', 'pixelate', 'silhouette']);
 export type VisualEffect = z.infer<typeof VisualEffectSchema>;
 
 export const FocusPointSchema = z.object({
@@ -41,30 +33,45 @@ export const QuestionMediaSchema = z.object({
 });
 export type QuestionMedia = z.infer<typeof QuestionMediaSchema>;
 
+const StandardQuestion = z.object({
+  uid: z.number().int().positive(),
+  slug: z
+    .string()
+    .min(2)
+    .regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
+  difficulty: DifficultySchema,
+  mode: QuestionModeSchema.exclude(['charades']),
+  letter: z
+    .string()
+    .trim()
+    .regex(/^[ء-غف-يٱ]$/u)
+    .optional(),
+  promptAr: z.string().min(3),
+  answerAr: z.string().min(1),
+  acceptedAnswers: z.array(z.string().min(1)).min(1),
+  choicesAr: z.tuple([z.string().min(1), z.string().min(1), z.string().min(1), z.string().min(1)]),
+  numericAnswer: z.number().finite().optional(),
+  numericUnitAr: z.string().min(1).optional(),
+  media: QuestionMediaSchema.optional(),
+  hintsAr: z.tuple([z.string().min(1), z.string().min(1)]),
+  source: z.string().min(2),
+});
+
+const CharadesQuestion = StandardQuestion.extend({
+  mode: z.literal('charades'),
+  answerAr: z.string().trim().min(1).max(100),
+  hint: z.string().trim().min(1).max(180).optional(),
+  categoryLabel: z.string().trim().min(1).max(100).optional(),
+  promptAr: z.string().default('ولا كلمة'),
+  source: z.string().default('فرّة'),
+  choicesAr: z.array(z.string()).default([]),
+  acceptedAnswers: z.array(z.string()).default([]),
+  hintsAr: z.array(z.string().max(180)).default([]),
+  media: z.never().optional(),
+});
+
 export const QuestionSchema = z
-  .object({
-    uid: z.number().int().positive(),
-    slug: z
-      .string()
-      .min(2)
-      .regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
-    difficulty: DifficultySchema,
-    mode: QuestionModeSchema,
-    promptAr: z.string().min(3),
-    answerAr: z.string().min(1),
-    acceptedAnswers: z.array(z.string().min(1)).min(1),
-    choicesAr: z.tuple([
-      z.string().min(1),
-      z.string().min(1),
-      z.string().min(1),
-      z.string().min(1),
-    ]),
-    numericAnswer: z.number().finite().optional(),
-    numericUnitAr: z.string().min(1).optional(),
-    media: QuestionMediaSchema.optional(),
-    hintsAr: z.tuple([z.string().min(1), z.string().min(1)]),
-    source: z.string().min(2),
-  })
+  .discriminatedUnion('mode', [StandardQuestion, CharadesQuestion])
   .superRefine((q, ctx) => {
     if (q.mode === 'visual' && !q.media) {
       ctx.addIssue({
@@ -86,20 +93,18 @@ export type Question = z.infer<typeof QuestionSchema>;
 
 export const CategoryGroupIdSchema = z.enum([
   'islamic',
-  'history-geo',
+  'geography',
+  'anime',
+  'gaming',
   'sports',
-  'anime-gaming',
-  'science-tech-cars',
-  'family-challenges',
+  'science',
+  'general',
+  'letters',
+  'charades',
 ]);
 export type CategoryGroupId = z.infer<typeof CategoryGroupIdSchema>;
 
-export const LiveSourceSchema = z.enum([
-  'anilist_anime',
-  'anilist_onepiece',
-  'flagcdn',
-  'pokeapi',
-]);
+export const LiveSourceSchema = z.enum(['anilist_anime', 'anilist_onepiece', 'flagcdn', 'pokeapi']);
 export type LiveSource = z.infer<typeof LiveSourceSchema>;
 
 export const CategoryMetaSchema = z.object({
@@ -146,7 +151,10 @@ export type ManifestCategoryEntry = z.infer<typeof ManifestCategoryEntrySchema>;
 export const ManifestSchema = z.object({
   schemaVersion: z.literal(1),
   generatedAt: z.string().min(1),
-  groups: z.array(ManifestGroupSchema).length(6),
-  categories: z.array(ManifestCategoryEntrySchema).length(28),
+  groups: z
+    .array(ManifestGroupSchema)
+    .length(CategoryGroupIdSchema.options.length)
+    .refine((groups) => new Set(groups.map((g) => g.id)).size === groups.length),
+  categories: z.array(ManifestCategoryEntrySchema).min(28),
 });
 export type PackManifest = z.infer<typeof ManifestSchema>;
