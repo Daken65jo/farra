@@ -391,6 +391,454 @@
         "حصل على الجائزة في شهر مارس من العام الذي تلا عرضه في الولايات المتحدة (2002)."
       ],
       "source": "Academy Awards (75th Oscars, 2003)"
+    },
+    {
+      "uid": 1381,
+      "slug": "anime-general-c-visual-gojo",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «جوجوتسو كايسن» الظاهرة في الصورة؟",
+      "answerAr": "ساتورو غوجو",
+      "acceptedAnswers": [
+        "ساتورو غوجو",
+        "غوجو",
+        "غوجو ساتورو",
+        "Satoru Gojo",
+        "Gojo"
+      ],
+      "choicesAr": [
+        "ساتورو غوجو",
+        "سوغورو غيتو",
+        "كينتو نانامي",
+        "ميغومي فوشيغورو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
+        "altAr": "شخصية من أنمي جوجوتسو كايسن",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "يُعد أقوى ساحر جوجوتسو في العصر الحديث ويعمل معلّماً في ثانوية طوكيو للجوجوتسو.",
+        "يتميّز بشعره الأبيض وغطاء العين الأسود الذي يخفي عينيه الزرقاوين الساطعتين."
+      ],
+      "source": "AniList / Jujutsu Kaisen"
+    },
+    {
+      "uid": 1382,
+      "slug": "anime-general-c-visual-light",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «مذكرة الموت» (Death Note) الظاهرة في الصورة؟",
+      "answerAr": "لايت ياغامي",
+      "acceptedAnswers": [
+        "لايت ياغامي",
+        "لايت",
+        "ياغامي لايت",
+        "كيرا",
+        "Light Yagami"
+      ],
+      "choicesAr": [
+        "تيرو ميكامي",
+        "لايت ياغامي",
+        "نيير",
+        "ميلو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png",
+        "altAr": "شخصية من أنمي مذكرة الموت",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "طالب ثانوي متفوّق يعثر على دفتر غامض سقط في فناء مدرسته ويقرر تغيير العالم به.",
+        "خاض صراعاً فكرياً معقّداً ضد المحقق العبقري «إل» لإخفاء هويته الحقيقية."
+      ],
+      "source": "AniList / Death Note"
+    },
+    {
+      "uid": 1383,
+      "slug": "anime-general-c-opm-saitama",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في أنمي «ون بانش مان» (One-Punch Man)، ما اسم البطل الأصلع الذي يهزم جميع خصومه بلكمة واحدة فقط؟",
+      "answerAr": "سايتاما",
+      "acceptedAnswers": [
+        "سايتاما",
+        "Saitama"
+      ],
+      "choicesAr": [
+        "جينوس",
+        "غارو",
+        "سايتاما",
+        "كينغ"
+      ],
+      "hintsAr": [
+        "يرتدي بذلة صفراء مع عباءة بيضاء وقفازات حمراء ويعيش في المدينة Z.",
+        "يقول إن سر قوته الخارقة هو تمرين يومي بسيط يتضمن 100 ضغط و100 بطن و10 كيلومترات جرياً."
+      ],
+      "source": "One-Punch Man Official Guide"
+    },
+    {
+      "uid": 1384,
+      "slug": "anime-general-c-death-note-ryuk",
+      "difficulty": 200,
+      "mode": "multiple_choice",
+      "promptAr": "في أنمي «مذكرة الموت» (Death Note)، ما هي الفاكهة التي يعشقها الكائن الغامض «ريوك» ويكاد لا يتوقف عن أكلها؟",
+      "answerAr": "التفاح",
+      "acceptedAnswers": [
+        "التفاح",
+        "تفاح",
+        "التفاح الأحمر",
+        "Apples"
+      ],
+      "choicesAr": [
+        "البرتقال",
+        "الموز",
+        "العنب",
+        "التفاح"
+      ],
+      "hintsAr": [
+        "فاكهة حمراء شهيرة يشعر ريوك بأعراض انسحاب طريفة إذا انقطع عنها.",
+        "يستغلها بطل القصة أحياناً لإقناع ريوك بالبحث عن كاميرات المراقبة المخفية في غرفته."
+      ],
+      "source": "Death Note Manga Vol. 1"
+    },
+    {
+      "uid": 1385,
+      "slug": "anime-general-c-spyxfamily-anya",
+      "difficulty": 200,
+      "mode": "direct",
+      "promptAr": "في أنمي «سباي × فاميلي» (Spy x Family)، ما اسم الطفلة ذات الشعر الوردي القادرة على قراءة أفكار الآخرين والتي يتبناها الجاسوس «لويد»؟",
+      "answerAr": "أنيا فورجر",
+      "acceptedAnswers": [
+        "أنيا فورجر",
+        "أنيا",
+        "انيا فورجر",
+        "انيا",
+        "Anya Forger",
+        "Anya"
+      ],
+      "choicesAr": [
+        "أنيا فورجر",
+        "يور فورجر",
+        "بيكي بلاكبيل",
+        "فيونا فروست"
+      ],
+      "hintsAr": [
+        "تعشق الفول السوداني وتتابع بحماس كرتون الجواسيس «سباي وورز» وتتمنى مساعدة والدها سراً.",
+        "التحقت بأكاديمية «إيدن» المرموقة ضمن خطة عملية «ستريكس»."
+      ],
+      "source": "Spy x Family Official Guide"
+    },
+    {
+      "uid": 1386,
+      "slug": "anime-general-c-visual-edward",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «الخيميائي الفولاذي» (Fullmetal Alchemist) الظاهرة في الصورة؟",
+      "answerAr": "إدوارد إلريك",
+      "acceptedAnswers": [
+        "إدوارد إلريك",
+        "إدوارد",
+        "ادوارد الريك",
+        "Edward Elric",
+        "Edward"
+      ],
+      "choicesAr": [
+        "روي موستانغ",
+        "إدوارد إلريك",
+        "سكار",
+        "لينغ ياو"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
+        "altAr": "شخصية من أنمي الخيميائي الفولاذي",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "أصغر خيميائي دولة في تاريخ أمتريس ويبحث مع شقيقه عن حجر الفلاسفة لاستعادة جسديهما.",
+        "يرتدي معطفاً أحمر طويلاً ويمتلك أطرافاً آلية معدنية، ويغضب بشدة إذا سخر أحد من قِصر قامته."
+      ],
+      "source": "AniList / Fullmetal Alchemist: Brotherhood"
+    },
+    {
+      "uid": 1387,
+      "slug": "anime-general-c-visual-todoroki",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «أكاديمية بطلي» (My Hero Academia) الظاهرة في الصورة؟",
+      "answerAr": "شوتو تودوروكي",
+      "acceptedAnswers": [
+        "شوتو تودوروكي",
+        "تودوروكي",
+        "شوتو",
+        "Shoto Todoroki",
+        "Todoroki"
+      ],
+      "choicesAr": [
+        "إيزوكو ميدوريا",
+        "كاتسوكي باكوغو",
+        "شوتو تودوروكي",
+        "تينيا إيدا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
+        "altAr": "شخصية من أنمي أكاديمية بطلي",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "طالب موهوب في الفصل 1-A يمتلك قدرة مزدوجة تجمع بين الجليد والنار.",
+        "يتميّز بشعر مقسوم بلونين أبيض وأحمر وبندبة حول عينه اليسرى."
+      ],
+      "source": "AniList / My Hero Academia"
+    },
+    {
+      "uid": 1388,
+      "slug": "anime-general-c-jjk-sukuna-fingers",
+      "difficulty": 400,
+      "mode": "closest_wins",
+      "promptAr": "في أنمي «جوجوتسو كايسن» (Jujutsu Kaisen)، كم يبلغ إجمالي عدد أصابع «ريومين سوكونا» الملعونة التي يسعى أبطال القصة لجمعها؟",
+      "answerAr": "20",
+      "acceptedAnswers": [
+        "20",
+        "20 إصبعاً",
+        "20 اصبع",
+        "عشرون"
+      ],
+      "choicesAr": [
+        "10",
+        "12",
+        "16",
+        "20"
+      ],
+      "numericAnswer": 20,
+      "numericUnitAr": "إصبعاً",
+      "hintsAr": [
+        "تعود هذه الأصابع إلى «ملك اللعنات» الذي امتلك في هيئته الأصلية أربع أذرع.",
+        "ابتلع البطل يوجي إيتادوري أول إصبع منها في الحلقة الأولى لإنقاذ أصدقائه."
+      ],
+      "source": "Jujutsu Kaisen Manga Vol. 1"
+    },
+    {
+      "uid": 1389,
+      "slug": "anime-general-c-mha-ua-academy",
+      "difficulty": 400,
+      "mode": "direct",
+      "promptAr": "ما اسم الثانوية المرموقة لتدريب الأبطال في أنمي «أكاديمية بطلي» (My Hero Academia) التي يلتحق بها إيزوكو ميدوريا وزملاؤه؟",
+      "answerAr": "أكاديمية يو إيه",
+      "acceptedAnswers": [
+        "أكاديمية يو إيه",
+        "يو إيه",
+        "ثانوية يو إيه",
+        "U.A.",
+        "UA",
+        "UA High"
+      ],
+      "choicesAr": [
+        "أكاديمية يو إيه",
+        "ثانوية شيكيتسو",
+        "ثانوية كيتسوبوتسو",
+        "أكاديمية إيدن"
+      ],
+      "hintsAr": [
+        "تُعرف اختصاراً بحرفين إنجليزيين وتضم الفصل الشهير (1-A) بإشراف المعلم شوتا أيزاوا.",
+        "شعارها الشهير هو «بلاس ألترا» (Plus Ultra) وتخرّج منها البطل الأسطوري أول مايت."
+      ],
+      "source": "My Hero Academia Official Guide"
+    },
+    {
+      "uid": 1390,
+      "slug": "anime-general-c-ghibli-totoro-studio",
+      "difficulty": 400,
+      "mode": "multiple_choice",
+      "promptAr": "أي فيلم شهير من إنتاج «استوديو غيبلي» عام 1988 أصبحت شخصيته الودودة الضخمة شعاراً رسمياً للاستوديو؟",
+      "answerAr": "جاري توتورو",
+      "acceptedAnswers": [
+        "جاري توتورو",
+        "توتورو",
+        "My Neighbor Totoro"
+      ],
+      "choicesAr": [
+        "قلعة هاول المتحركة",
+        "جاري توتورو",
+        "الأميرة مونونوكي",
+        "بونيو"
+      ],
+      "hintsAr": [
+        "يروي قصة الشقيقتين «ساتسوكي» و«ماي» بعد انتقالهما مع والدهما إلى منزل ريفي قديم.",
+        "تضم أحداثه حافلة خيالية على هيئة قط ضخم ومشهداً شهيراً للانتظار تحت المطر بالمظلة."
+      ],
+      "source": "Studio Ghibli Official Archive"
+    },
+    {
+      "uid": 1391,
+      "slug": "anime-general-c-visual-lelouch",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «كود غياس» (Code Geass) الظاهرة في الصورة؟",
+      "answerAr": "لولوش لامبيروج",
+      "acceptedAnswers": [
+        "لولوش لامبيروج",
+        "لولوش",
+        "لولوش في بريطانيا",
+        "Lelouch Lamperouge",
+        "Lelouch"
+      ],
+      "choicesAr": [
+        "سوزاكو كوروروجي",
+        "شنايزل إل بريطانيا",
+        "لولوش لامبيروج",
+        "رولو لامبيروج"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png",
+        "altAr": "شخصية من أنمي كود غياس",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "أمير منفي وبارع في الشطرنج، يقود حركة التمرّد «الفرسان السود» متخفياً بقناع «زيرو».",
+        "تمنحه قدرة «الغياس» في عينه اليسرى إمكانية إصدار أمر مطلق لا يُعصى مرة واحدة لكل شخص."
+      ],
+      "source": "AniList / Code Geass"
+    },
+    {
+      "uid": 1392,
+      "slug": "anime-general-c-visual-okabe",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "من هي شخصية أنمي «شتاينز غيت» (Steins;Gate) الظاهرة في الصورة؟",
+      "answerAr": "رينتارو أوكابي",
+      "acceptedAnswers": [
+        "رينتارو أوكابي",
+        "أوكابي",
+        "أوكابي رينتارو",
+        "هوين كيوما",
+        "Rintarou Okabe"
+      ],
+      "choicesAr": [
+        "إيتارو هاشيدا",
+        "يوجو تينوجي",
+        "مايوري شينا",
+        "رينتارو أوكابي"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://s4.anilist.co/file/anilistcdn/character/large/b35252-DY9TW6pusqeh.png",
+        "altAr": "شخصية من أنمي شتاينز غيت",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 30
+        }
+      },
+      "hintsAr": [
+        "طالب جامعي يرتدي معطف مختبر أبيض ويصف نفسه بـ«العالم المجنون» ويتحدث كثيراً بهاتفه المغلق.",
+        "يؤسس مختبر الأدوات المستقبلية في حي أكيهابارا ويكتشف وسيلة لإرسال رسائل إلى الماضي."
+      ],
+      "source": "AniList / Steins;Gate"
+    },
+    {
+      "uid": 1393,
+      "slug": "anime-general-c-fma-equivalent-exchange",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما اسم القانون الأساسي الأهم في علم الخيمياء داخل عالم «الخيميائي الفولاذي»، والذي ينص على أنك لن تحصل على شيء إلا بتقديم ما يعادله قيمةً؟",
+      "answerAr": "التبادل المتكافئ",
+      "acceptedAnswers": [
+        "التبادل المتكافئ",
+        "قانون التبادل المتكافئ",
+        "Equivalent Exchange"
+      ],
+      "choicesAr": [
+        "التبادل المتكافئ",
+        "التحويل البشري",
+        "قانون الطاقة المطلقة",
+        "مبدأ الحجر الفلسفي"
+      ],
+      "hintsAr": [
+        "يتكرر هذا المبدأ في بداية معظم الحلقات كقاعدة ذهبية لا يجوز للخيميائي كسرها.",
+        "تهدف مادة «حجر الفلاسفة» الأسطورية إلى تجاوز قيود هذا القانون الخيميائي الصارم."
+      ],
+      "source": "Fullmetal Alchemist: Brotherhood"
+    },
+    {
+      "uid": 1394,
+      "slug": "anime-general-c-vinland-saga-thorfinn",
+      "difficulty": 600,
+      "mode": "multiple_choice",
+      "promptAr": "في أنمي «ملحمة فينلاند» (Vinland Saga)، ما اسم البطل الشاب ابن المحارب «ثورز» الذي يخوض رحلة طويلة من الانتقام نحو السلام؟",
+      "answerAr": "ثورفين",
+      "acceptedAnswers": [
+        "ثورفين",
+        "ثورفين كارلسيفني",
+        "Thorfinn"
+      ],
+      "choicesAr": [
+        "أسكيلاد",
+        "ثورفين",
+        "كانوت",
+        "ثوركيل"
+      ],
+      "hintsAr": [
+        "نشأ في أيسلندا ورافق فرقة «أسكيلاد» لسنوات طوال قبل أن تتبدل حياته كلياً في المزرعة.",
+        "يستلهم اسمه من المستكشف التاريخي الذي سعى للوصول إلى أرض «فينلاند» البعيدة."
+      ],
+      "source": "Vinland Saga Official Guide"
+    },
+    {
+      "uid": 1395,
+      "slug": "anime-general-c-mob-psycho-one",
+      "difficulty": 600,
+      "mode": "direct",
+      "promptAr": "ما الاسم المستعار لمؤلف مانغا «موب سايكو 100» (Mob Psycho 100)، وهو نفسه مبتكر القصة الأصلية لأنمي «ون بانش مان»؟",
+      "answerAr": "ون (ONE)",
+      "acceptedAnswers": [
+        "ون (ONE)",
+        "ون",
+        "ONE",
+        "وان"
+      ],
+      "choicesAr": [
+        "يوسوكي موراتا",
+        "غيجي أكوتامي",
+        "ون (ONE)",
+        "كوهي هوريكوشي"
+      ],
+      "hintsAr": [
+        "نشر أعماله الأولى كقصص ويب مرسومة بأسلوب بسيط قبل أن تحقق شهرة عالمية هائلة.",
+        "اسمه المستعار هو كلمة إنجليزية تعني الرقم «واحد»."
+      ],
+      "source": "Shogakukan / Ura Sunday"
     }
   ]
 }

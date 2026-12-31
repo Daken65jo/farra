@@ -106,8 +106,8 @@ function main() {
     ) {
       errors.push('Inconsistent group metadata in ' + entry.id);
     }
-    if (pack.questions.length < 15) {
-      errors.push(`Expected at least 15 questions in ${entry.id}, got ${pack.questions.length}`);
+    if (pack.questions.length !== 30) {
+      errors.push(`Expected exactly 30 questions in ${entry.id}, got ${pack.questions.length}`);
     }
     const diffCounts = { 200: 0, 400: 0, 600: 0 };
 
@@ -175,13 +175,9 @@ function main() {
       }
     }
 
-    if (
-      diffCounts[200] < 5 ||
-      diffCounts[200] !== diffCounts[400] ||
-      diffCounts[400] !== diffCounts[600]
-    ) {
+    if (diffCounts[200] !== 10 || diffCounts[400] !== 10 || diffCounts[600] !== 10) {
       errors.push(
-        `${entry.id}: unbalanced or under-sized difficulties (200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]}, require equal >= 5)`,
+        `${entry.id}: expected exact 10/10/10 difficulty balance (got 200=${diffCounts[200]}, 400=${diffCounts[400]}, 600=${diffCounts[600]})`,
       );
     }
 
@@ -194,6 +190,12 @@ function main() {
         `${entry.id}: manifest questionCount (${entry.questionCount}) != actual (${pack.questions.length})`,
       );
     }
+  }
+
+  if (manifest.categories.length !== 52 || totalQuestions !== 1560) {
+    errors.push(
+      `Expected 52 packs / 1,560 total questions, got ${manifest.categories.length} packs / ${totalQuestions} questions`,
+    );
   }
 
   if (errors.length > 0) {

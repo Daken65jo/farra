@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:18:45.958Z",
+  "generatedAt": "2026-12-31T16:42:48.281Z",
   "groups": [
     {
       "id": "islamic",
@@ -58,11 +58,11 @@
       "icon": "BookOpen",
       "accentColor": "#10B981",
       "packPath": "./data/packs/quran-juz.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -74,11 +74,11 @@
       "icon": "Sparkles",
       "accentColor": "#059669",
       "packPath": "./data/packs/prophets-stories.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -90,11 +90,11 @@
       "icon": "Compass",
       "accentColor": "#0D9488",
       "packPath": "./data/packs/seerah-battles.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -106,11 +106,11 @@
       "icon": "Shield",
       "accentColor": "#14B8A6",
       "packPath": "./data/packs/companions-tabiun.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -122,11 +122,11 @@
       "icon": "Scale",
       "accentColor": "#047857",
       "packPath": "./data/packs/fiqh-etiquette.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -138,11 +138,11 @@
       "icon": "Landmark",
       "accentColor": "#F59E0B",
       "packPath": "./data/packs/arab-islamic-history.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -156,11 +156,11 @@
       "isVisual": true,
       "liveSource": "flagcdn",
       "packPath": "./data/packs/world-flags.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -172,11 +172,11 @@
       "icon": "Building2",
       "accentColor": "#EA580C",
       "packPath": "./data/packs/world-capitals.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -188,11 +188,11 @@
       "icon": "Map",
       "accentColor": "#CA8A04",
       "packPath": "./data/packs/maps-borders.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -204,11 +204,11 @@
       "icon": "Globe",
       "accentColor": "#B45309",
       "packPath": "./data/packs/landmarks-wonders.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -220,11 +220,11 @@
       "icon": "Mountain",
       "accentColor": "#EAB308",
       "packPath": "./data/packs/arab-geography.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -236,11 +236,11 @@
       "icon": "Trophy",
       "accentColor": "#3B82F6",
       "packPath": "./data/packs/world-cup.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -252,11 +252,11 @@
       "icon": "Award",
       "accentColor": "#2563EB",
       "packPath": "./data/packs/champions-league.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -268,11 +268,11 @@
       "icon": "Medal",
       "accentColor": "#1D4ED8",
       "packPath": "./data/packs/major-leagues.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -284,11 +284,11 @@
       "icon": "Footprints",
       "accentColor": "#0284C7",
       "packPath": "./data/packs/player-career.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -300,11 +300,11 @@
       "icon": "ShieldCheck",
       "accentColor": "#0369A1",
       "packPath": "./data/packs/clubs-stadiums-legends.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -317,11 +317,11 @@
       "accentColor": "#8B5CF6",
       "liveSource": "anilist_anime",
       "packPath": "./data/packs/anime-general.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -334,11 +334,11 @@
       "accentColor": "#7C3AED",
       "liveSource": "anilist_onepiece",
       "packPath": "./data/packs/one-piece.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -350,11 +350,11 @@
       "icon": "Tv",
       "accentColor": "#A855F7",
       "packPath": "./data/packs/spacetoon-classics.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -367,11 +367,11 @@
       "accentColor": "#6366F1",
       "liveSource": "pokeapi",
       "packPath": "./data/packs/classic-gaming.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -383,11 +383,11 @@
       "icon": "Joystick",
       "accentColor": "#4F46E5",
       "packPath": "./data/packs/modern-gaming.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -399,11 +399,11 @@
       "icon": "Microscope",
       "accentColor": "#06B6D4",
       "packPath": "./data/packs/science-medicine.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -415,11 +415,11 @@
       "icon": "Rocket",
       "accentColor": "#0891B2",
       "packPath": "./data/packs/space-astronomy.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -431,11 +431,11 @@
       "icon": "Cpu",
       "accentColor": "#0EA5E9",
       "packPath": "./data/packs/tech-inventions.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -447,11 +447,11 @@
       "icon": "Car",
       "accentColor": "#0284C7",
       "packPath": "./data/packs/cars-world.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -463,11 +463,11 @@
       "icon": "Brain",
       "accentColor": "#F43F5E",
       "packPath": "./data/packs/proverbs-riddles.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -479,11 +479,11 @@
       "icon": "Utensils",
       "accentColor": "#E11D48",
       "packPath": "./data/packs/arab-world-cuisine.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {
@@ -496,11 +496,11 @@
       "accentColor": "#EC4899",
       "isVisual": true,
       "packPath": "./data/packs/animals-visual.json",
-      "questionCount": 15,
+      "questionCount": 30,
       "difficultyCounts": {
-        "200": 5,
-        "400": 5,
-        "600": 5
+        "200": 10,
+        "400": 10,
+        "600": 10
       }
     },
     {

@@ -515,6 +515,522 @@
         "ألوانه عكس ألوان علم النرويج: خلفية زرقاء وصليب أحمر محاط بإطار أبيض."
       ],
       "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1231,
+      "slug": "world-flags-c-01",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الخليجية صاحبة هذا العَلَم ذي الشريط العمودي الأحمر:",
+      "answerAr": "الإمارات",
+      "acceptedAnswers": [
+        "الإمارات",
+        "الإمارات العربية المتحدة",
+        "الامارات",
+        "دولة الإمارات"
+      ],
+      "choicesAr": [
+        "الإمارات",
+        "الكويت",
+        "الأردن",
+        "السودان"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ae.png",
+        "altAr": "علم الإمارات",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تتألف من سبع إمارات متحدة على ساحل الخليج العربي وعاصمتها أبوظبي.",
+        "يتكوّن من شريط عمودي أحمر عند السارية وثلاثة أشرطة أفقية بالأخضر والأبيض والأسود."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1232,
+      "slug": "world-flags-c-02",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الخليجية صاحبة هذا العَلَم العنّابي والأبيض:",
+      "answerAr": "قطر",
+      "acceptedAnswers": [
+        "قطر",
+        "دولة قطر"
+      ],
+      "choicesAr": [
+        "البحرين",
+        "قطر",
+        "عمان",
+        "الكويت"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/qa.png",
+        "altAr": "علم قطر",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "شبه جزيرة عربية تقع على الساحل الغربي للخليج العربي وعاصمتها الدوحة.",
+        "يتميز بلونه العنّابي (الأدعم) وبخط مسنّن من تسعة رؤوس تفصله عن الجزء الأبيض."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1233,
+      "slug": "world-flags-c-03",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة عربية في بلاد الشام يعود هذا العَلَم؟",
+      "answerAr": "الأردن",
+      "acceptedAnswers": [
+        "الأردن",
+        "الاردن",
+        "المملكة الأردنية الهاشمية"
+      ],
+      "choicesAr": [
+        "فلسطين",
+        "السودان",
+        "الأردن",
+        "الكويت"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/jo.png",
+        "altAr": "علم الأردن",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تضم مدينة البتراء الوردية والبحر الميت وعاصمتها عمّان.",
+        "يتوسط مثلثه الأحمر نجمة بيضاء سباعية الرؤوس تميزه عن الأعلام المشابهة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1234,
+      "slug": "world-flags-c-04",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة عربية في المشرق العربي يعود هذا العَلَم ذو المثلث الأحمر؟",
+      "answerAr": "فلسطين",
+      "acceptedAnswers": [
+        "فلسطين",
+        "دولة فلسطين"
+      ],
+      "choicesAr": [
+        "الأردن",
+        "السودان",
+        "الإمارات",
+        "فلسطين"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/ps.png",
+        "altAr": "علم فلسطين",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تقع في قلب بلاد الشام وتحتضن المسجد الأقصى المبارك في مدينة القدس.",
+        "يحمل الألوان العربية الأربعة بمثلث أحمر عند السارية دون نجمة داخله."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1235,
+      "slug": "world-flags-c-05",
+      "difficulty": 200,
+      "mode": "visual",
+      "promptAr": "لأي دولة في غرب أوروبا يعود هذا العَلَم الثلاثي الألوان؟",
+      "answerAr": "فرنسا",
+      "acceptedAnswers": [
+        "فرنسا",
+        "الجمهورية الفرنسية"
+      ],
+      "choicesAr": [
+        "فرنسا",
+        "هولندا",
+        "إيطاليا",
+        "بلجيكا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/fr.png",
+        "altAr": "علم فرنسا",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تشتهر ببرج إيفل ومتحف اللوفر وعاصمتها باريس.",
+        "يتألف من ثلاثة أشرطة عمودية متساوية: أزرق من جهة السارية ثم أبيض ثم أحمر."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1236,
+      "slug": "world-flags-c-06",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة أوروبية مطلّة على البحر المتوسط يعود هذا العَلَم؟",
+      "answerAr": "إيطاليا",
+      "acceptedAnswers": [
+        "إيطاليا",
+        "ايطاليا",
+        "الجمهورية الإيطالية"
+      ],
+      "choicesAr": [
+        "المكسيك",
+        "إيطاليا",
+        "أيرلندا",
+        "المجر"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/it.png",
+        "altAr": "علم إيطاليا",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تشبه خريطتها شكل الحذاء الطويل وتضم البندقية وروما.",
+        "يتكوّن من ثلاثة أشرطة عمودية خضراء وبيضاء وحمراء دون أي شعار في المنتصف."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1237,
+      "slug": "world-flags-c-07",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الأوروبية في شبه الجزيرة الأيبيرية صاحبة هذا العَلَم:",
+      "answerAr": "إسبانيا",
+      "acceptedAnswers": [
+        "إسبانيا",
+        "اسبانيا",
+        "مملكة إسبانيا"
+      ],
+      "choicesAr": [
+        "البرتغال",
+        "أندورا",
+        "إسبانيا",
+        "بلجيكا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/es.png",
+        "altAr": "علم إسبانيا",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تحتضن آثار الأندلس في غرناطة وقرطبة وإشبيلية وعاصمتها مدريد.",
+        "يتوسطه شريط أصفر عريض يحمل الشعار الملكي ويحده من الأعلى والأسفل شريطان أحمران."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1238,
+      "slug": "world-flags-c-08",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة في وسط أوروبا يعود هذا العَلَم؟",
+      "answerAr": "ألمانيا",
+      "acceptedAnswers": [
+        "ألمانيا",
+        "المانيا",
+        "جمهورية ألمانيا الاتحادية"
+      ],
+      "choicesAr": [
+        "بلجيكا",
+        "النمسا",
+        "هولندا",
+        "ألمانيا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/de.png",
+        "altAr": "علم ألمانيا",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "أكبر اقتصاد في الاتحاد الأوروبي وعاصمتها برلين.",
+        "يتكوّن من ثلاثة أشرطة أفقية بالترتيب: الأسود في الأعلى ثم الأحمر ثم الذهبي في الأسفل."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1239,
+      "slug": "world-flags-c-09",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة العربية الشامية صاحبة هذا العَلَم:",
+      "answerAr": "لبنان",
+      "acceptedAnswers": [
+        "لبنان",
+        "الجمهورية اللبنانية"
+      ],
+      "choicesAr": [
+        "لبنان",
+        "سوريا",
+        "النمسا",
+        "تونس"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/lb.png",
+        "altAr": "علم لبنان",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تطل على الساحل الشرقي للبحر الأبيض المتوسط وعاصمتها بيروت.",
+        "يتوسط شريطه الأبيض العريض رمز شجرة أرز خضراء شهيرة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1240,
+      "slug": "world-flags-c-10",
+      "difficulty": 400,
+      "mode": "visual",
+      "promptAr": "لأي دولة عربية مغاربية يعود هذا العَلَم؟",
+      "answerAr": "الجزائر",
+      "acceptedAnswers": [
+        "الجزائر",
+        "الجمهورية الجزائرية"
+      ],
+      "choicesAr": [
+        "تونس",
+        "الجزائر",
+        "ليبيا",
+        "موريتانيا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/dz.png",
+        "altAr": "علم الجزائر",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "هي أكبر دولة عربية وأفريقية من حيث المساحة وتُلقّب بـ«بلد المليون شهيد».",
+        "ينقسم عمودياً إلى نصفين أخضر وأبيض يتوسطهما هلال ونجمة باللون الأحمر."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1241,
+      "slug": "world-flags-c-11",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة أوروبية عريقة في جنوب شرق أوروبا يعود هذا العَلَم؟",
+      "answerAr": "اليونان",
+      "acceptedAnswers": [
+        "اليونان",
+        "الجمهورية الهيلينية"
+      ],
+      "choicesAr": [
+        "أوروغواي",
+        "فنلندا",
+        "اليونان",
+        "قبرص"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/gr.png",
+        "altAr": "علم اليونان",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "مهد الألعاب الأولمبية القديمة وتقع عاصمتها أثينا في جنوب شرق أوروبا.",
+        "يتكوّن من تسعة أشرطة أفقية زرقاء وبيضاء مع مربع أزرق في الزاوية العليا يحمل صليباً أبيض."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1242,
+      "slug": "world-flags-c-12",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة إسكندنافية في شمال أوروبا يعود هذا العَلَم؟",
+      "answerAr": "السويد",
+      "acceptedAnswers": [
+        "السويد",
+        "مملكة السويد"
+      ],
+      "choicesAr": [
+        "النرويج",
+        "فنلندا",
+        "الدنمارك",
+        "السويد"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/se.png",
+        "altAr": "علم السويد",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "أكبر الدول الإسكندنافية مساحةً وعاصمتها ستوكهولم وفيها تُمنح أغلب جوائز نوبل.",
+        "يحمل صليباً إسكندنافياً أصفر يمتد على خلفية زرقاء كاملة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1243,
+      "slug": "world-flags-c-13",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الواقعة في أقصى غرب أوروبا القارية صاحبة هذا العَلَم:",
+      "answerAr": "البرتغال",
+      "acceptedAnswers": [
+        "البرتغال",
+        "الجمهورية البرتغالية"
+      ],
+      "choicesAr": [
+        "البرتغال",
+        "إسبانيا",
+        "إيطاليا",
+        "المكسيك"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/pt.png",
+        "altAr": "علم البرتغال",
+        "effect": "blur",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تطل على المحيط الأطلسي غرب شبه الجزيرة الأيبيرية وعاصمتها لشبونة.",
+        "ينقسم عمودياً إلى أخضر من جهة السارية وأحمر أوسع، وعلى الحد بينهما شعار ذهبي يرمز للملاحة."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1244,
+      "slug": "world-flags-c-14",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "لأي دولة في جنوب شرق آسيا يعود هذا العَلَم؟",
+      "answerAr": "ماليزيا",
+      "acceptedAnswers": [
+        "ماليزيا",
+        "اتحاد ماليزيا"
+      ],
+      "choicesAr": [
+        "إندونيسيا",
+        "ماليزيا",
+        "الولايات المتحدة",
+        "ليبيريا"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/my.png",
+        "altAr": "علم ماليزيا",
+        "effect": "zoom",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تشتهر ببرجَي بتروناس التوأم في عاصمتها كوالالمبور.",
+        "يضم أربعة عشر شريطاً أحمر وأبيض ومربعاً أزرق فيه هلال ونجمة ذهبية ذات أربعة عشر شعاعاً."
+      ],
+      "source": "FlagCDN / ISO 3166"
+    },
+    {
+      "uid": 1245,
+      "slug": "world-flags-c-15",
+      "difficulty": 600,
+      "mode": "visual",
+      "promptAr": "تعرّف على الدولة الجزيرية في أوقيانوسيا صاحبة هذا العَلَم:",
+      "answerAr": "نيوزيلندا",
+      "acceptedAnswers": [
+        "نيوزيلندا",
+        "نيوزلندا"
+      ],
+      "choicesAr": [
+        "أستراليا",
+        "المملكة المتحدة",
+        "نيوزيلندا",
+        "فيجي"
+      ],
+      "media": {
+        "type": "image",
+        "src": "https://flagcdn.com/w640/nz.png",
+        "altAr": "علم نيوزيلندا",
+        "effect": "pixelate",
+        "isTransparent": false,
+        "focusPoint": {
+          "x": 50,
+          "y": 50
+        }
+      },
+      "hintsAr": [
+        "تتكون من جزيرتين رئيسيتين جنوب شرق أستراليا وعاصمتها ويلينغتون.",
+        "يتميز عن علم أستراليا بوجود أربع نجوم حمراء محددة بالأبيض فقط تمثل الصليب الجنوبي."
+      ],
+      "source": "FlagCDN / ISO 3166"
     }
   ]
 }

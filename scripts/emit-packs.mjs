@@ -20,8 +20,20 @@ const GROUPS = [
 ];
 
 async function main() {
-  // Keep original 28 packs first so existing UIDs 1..420 remain 100% stable
-  const [g12, g34, g56, bAnime1, bAnime2, bGaming, bLetters, bCharadesExtra] = await Promise.all([
+  const [
+    g12,
+    g34,
+    g56,
+    bAnime1,
+    bAnime2,
+    bGaming,
+    bLetters,
+    bCharadesExtra,
+    cExp1,
+    cExp2,
+    cExp3,
+    cExp4,
+  ] = await Promise.all([
     import('./data/group1-2.mjs'),
     import('./data/group3-4.mjs'),
     import('./data/group5-6.mjs'),
@@ -30,48 +42,79 @@ async function main() {
     import('./data/batch-b-gaming.mjs'),
     import('./data/batch-b-letters.mjs'),
     import('./data/batch-b-charades-extra.mjs'),
+    import('./data/batch-c-exp-1.mjs'),
+    import('./data/batch-c-exp-2.mjs'),
+    import('./data/batch-c-exp-3.mjs'),
+    import('./data/batch-c-exp-4.mjs'),
   ]);
 
-  const allPacks = [
-    ...g12.packs,
-    ...g34.packs,
-    ...g56.packs,
+  const original28 = [...g12.packs, ...g34.packs, ...g56.packs];
+  const batchB24 = [
     ...bAnime1.packs,
     ...bAnime2.packs,
     ...bGaming.packs,
     ...bLetters.packs,
     ...bCharadesExtra.packs,
   ];
+  const expansionMap = {
+    ...cExp1.expansions,
+    ...cExp2.expansions,
+    ...cExp3.expansions,
+    ...cExp4.expansions,
+  };
+
+  // Strict UID preservation so saved player Bitset history NEVER shifts:
+  // - Pass 1: Original 28 packs' first 15 questions keep exact UIDs 1..420
+  // - Pass 2: Batch B's 24 packs' 30 questions keep exact UIDs 421..1140
+  // - Pass 3: Batch C's 420 expansion questions receive UIDs 1141..1560 and append to original 28 packs
+  let nextUid = 1;
+
+  const builtOriginal28 = original28.map((rawPack) => ({
+    category: rawPack.category,
+    questions: rawPack.questions.map((q) => ({ uid: nextUid++, ...q })),
+  }));
+
+  const builtBatchB24 = batchB24.map((rawPack) => ({
+    category: rawPack.category,
+    questions: rawPack.questions.map((q) => ({ uid: nextUid++, ...q })),
+  }));
+
+  for (const pack of builtOriginal28) {
+    const extra = expansionMap[pack.category.id];
+    if (!Array.isArray(extra) || extra.length !== 15) {
+      throw new Error(
+        `Missing or invalid Batch C 15-question expansion for original pack "${pack.category.id}" (got ${extra?.length ?? 0})`,
+      );
+    }
+    const extraWithUids = extra.map((q) => ({ uid: nextUid++, ...q }));
+    pack.questions.push(...extraWithUids);
+  }
+
+  const allPacks = [...builtOriginal28, ...builtBatchB24];
   fs.mkdirSync(packsOutDir, { recursive: true });
 
-  let nextUid = 1;
   const manifestCategories = [];
 
-  for (const rawPack of allPacks) {
-    const questionsWithUids = rawPack.questions.map((q) => ({
-      uid: nextUid++,
-      ...q,
-    }));
-
+  for (const pack of allPacks) {
     const packJson = {
       schemaVersion: 1,
-      category: rawPack.category,
-      questions: questionsWithUids,
+      category: pack.category,
+      questions: pack.questions,
     };
 
-    const fileName = `${rawPack.category.id}.json`;
+    const fileName = `${pack.category.id}.json`;
     const filePath = path.join(packsOutDir, fileName);
     fs.writeFileSync(filePath, `${JSON.stringify(packJson, null, 2)}\n`, 'utf8');
 
     const counts = { '200': 0, '400': 0, '600': 0 };
-    for (const q of questionsWithUids) {
+    for (const q of pack.questions) {
       counts[String(q.difficulty)] += 1;
     }
 
     manifestCategories.push({
-      ...rawPack.category,
+      ...pack.category,
       packPath: `./data/packs/${fileName}`,
-      questionCount: questionsWithUids.length,
+      questionCount: pack.questions.length,
       difficultyCounts: counts,
     });
   }
