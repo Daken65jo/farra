@@ -477,23 +477,50 @@ export function QuestionStage({ state, turn }: Props) {
     tile ? calculateAwardPoints({ tile, turn, config: state.config, isSteal }) : 100;
 
   const buzzWinner = hub?.state.buzzerState.winner ?? null;
+  const buzzReactionMs = hub?.state.buzzerState.reactionMs ?? undefined;
   const buzzTeam = buzzWinner ? state.teams[buzzWinner.teamIndex] : null;
   const buzzPoints = buzzTeam
     ? points(!turn.isTiebreaker && buzzTeam.id !== turn.answeringTeamId)
     : points(false);
 
   function awardBuzzerWinner() {
-    if (!buzzTeam) return;
+    if (!buzzTeam || !buzzWinner) return;
     sfx.playCorrect();
     if (turn.isTiebreaker) {
-      dispatch({ type: 'RESOLVE_TIEBREAKER', winnerTeamId: buzzTeam.id });
+      dispatch({
+        type: 'RESOLVE_TIEBREAKER',
+        winnerTeamId: buzzTeam.id,
+        viaBuzzer: true,
+        playerId: buzzWinner.id,
+        playerName: buzzWinner.name,
+        buzzerReactionMs: buzzReactionMs,
+      });
     } else {
       dispatch({
         type: 'JUDGE_QUESTION',
         awardType: buzzTeam.id === turn.answeringTeamId ? 'active' : 'steal',
         winnerTeamId: buzzTeam.id,
+        viaBuzzer: true,
+        playerId: buzzWinner.id,
+        playerName: buzzWinner.name,
+        buzzerReactionMs: buzzReactionMs,
       });
     }
+  }
+
+  function reopenBuzzerAfterMiss() {
+    if (!hub) return;
+    if (buzzWinner && buzzTeam) {
+      sfx.playWrong();
+      dispatch({
+        type: 'RECORD_WRONG_BUZZ',
+        teamId: buzzTeam.id,
+        playerId: buzzWinner.id,
+        playerName: buzzWinner.name,
+        buzzerReactionMs: buzzReactionMs,
+      });
+    }
+    hub.setBuzzer(true);
   }
   if (!turn.isQuestionRevealed)
     return (
@@ -564,7 +591,7 @@ export function QuestionStage({ state, turn }: Props) {
           state={hub.state}
           points={buzzPoints}
           onCorrect={buzzTeam ? awardBuzzerWinner : undefined}
-          reopen={() => hub.setBuzzer(true)}
+          reopen={reopenBuzzerAfterMiss}
         />
       )}
       {!revealed && <Clock state={state} turn={turn} />}

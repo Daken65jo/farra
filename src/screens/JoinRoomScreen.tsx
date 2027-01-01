@@ -1,13 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
+  Award,
   Bell,
   Check,
   ChevronDown,
+  Crown,
+  Flame,
   LayoutGrid,
   Lightbulb,
   Pause,
   Radio,
+  Sparkles,
   Timer,
 } from 'lucide-react';
 import { joinPeer, roomLabels, type RoomStatus } from '../services/roomTransport';
@@ -17,6 +21,7 @@ import {
   type LiveQuestionSnapshot,
   type LobbySnapshot,
   type Player,
+  type ResultsSnapshot,
   type Snapshot,
 } from '../services/hostRoom';
 import { BuzzResult } from '../components/RoomControls';
@@ -238,6 +243,78 @@ function QuestionMirror({ question }: { question: LiveQuestionSnapshot }) {
   );
 }
 
+function ResultsMirror({ results }: { results: ResultsSnapshot }) {
+  return (
+    <section className="stack phone-results enter" aria-label="نجم المباراة وألقاب الجولة">
+      <div className="panel stack">
+        <div className="row flex-wrap">
+          <Award />
+          <b>نجم المباراة الأساسي</b>
+        </div>
+        {results.championName && (
+          <div className={'phone-result-row row ' + (results.championColor ?? '')}>
+            <Crown />
+            <span>الفريق البطل:</span>
+            <b className="ms-auto">{results.championName}</b>
+          </div>
+        )}
+        {results.topCorrectTeam && (
+          <div className={'phone-result-row row ' + results.topCorrectTeam.teamColor}>
+            <i className="dot" />
+            <span>الأكثر صوابًا:</span>
+            <b className="ms-auto">
+              {results.topCorrectTeam.teamName} ({results.topCorrectTeam.correctCount} ·{' '}
+              {results.topCorrectTeam.accuracyPct}%)
+            </b>
+          </div>
+        )}
+        {results.playerMvp && (
+          <div className={'phone-result-row row ' + results.playerMvp.teamColor}>
+            <Sparkles />
+            <span>نجم المباراة:</span>
+            <b className="ms-auto">
+              <bdi>{results.playerMvp.playerName}</bdi> ({results.playerMvp.correctCount} صح)
+            </b>
+          </div>
+        )}
+        {results.fastestBuzzer && (
+          <div className={'phone-result-row row ' + results.fastestBuzzer.teamColor}>
+            <Timer />
+            <span>أسرع يد بالجرس:</span>
+            <b className="ms-auto">
+              <bdi>{results.fastestBuzzer.playerName}</bdi> ·{' '}
+              <bdi dir="ltr">{results.fastestBuzzer.formattedAr}</bdi>
+            </b>
+          </div>
+        )}
+      </div>
+
+      {results.dynamicAwards.length > 0 && (
+        <div className="panel stack">
+          <div className="row flex-wrap">
+            <Flame />
+            <b>ألقاب الجيم الديناميكية</b>
+          </div>
+          {results.dynamicAwards.map((award) => (
+            <div
+              key={award.id}
+              className={'phone-award-item stack ' + (award.teamColor ?? '')}
+            >
+              <div className="row flex-wrap">
+                <b>{award.titleAr}</b>
+                <span className="tag ms-auto" dir="auto">
+                  {award.holderName}
+                </span>
+              </div>
+              <small>{award.detailAr}</small>
+            </div>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function PlayerRoom({ code }: { code: string }) {
   const connection = useRef<ReturnType<typeof joinPeer> | null>(null);
   const [status, setStatus] = useState<RoomStatus>('connecting');
@@ -383,6 +460,11 @@ function PlayerRoom({ code }: { code: string }) {
             {/* Live Board Mirror (Read-Only) */}
             {(view.phase === 'board' || view.phase === 'pre_reveal') && view.board && (
               <BoardMirror board={view.board} preparing={view.phase === 'pre_reveal'} />
+            )}
+
+            {/* Post-Match MVP & Dynamic Awards Mirror */}
+            {(view.phase === 'finished' || view.phase === 'tiebreaker') && view.results && (
+              <ResultsMirror results={view.results} />
             )}
 
             {/* Charades Private Actor-Only Delivery */}

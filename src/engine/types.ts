@@ -134,12 +134,34 @@ export interface TurnOutcome {
   summaryAr: string;
 }
 
+export type MatchEventOutcome = 'correct' | 'wrong' | 'skipped';
+
+export interface MatchEvent {
+  questionUid: number;
+  packId: string;
+  packTitle: string;
+  points: Difficulty;
+  awardedPoints?: number;
+  turnIndex: number;
+  outcome: MatchEventOutcome;
+  teamId: string | null;
+  teamName: string | null;
+  missedTeamId?: string | null;
+  isSteal: boolean;
+  viaBuzzer: boolean;
+  playerId?: string;
+  playerName?: string;
+  buzzerReactionMs?: number;
+  scoreSnapshot: Record<string, number>;
+}
+
 export interface UndoSnapshot {
   teams: TeamState[];
   board: BoardCategoryColumn[];
   activeTeamIndex: number;
   turnNumber: number;
   playedUidsInMatch: number[];
+  matchEvents: MatchEvent[];
 }
 
 export type MatchPhase =
@@ -165,6 +187,7 @@ export interface GameState {
   tiedTeamIds: string[];
   winnerTeamId: string | null;
   playedUidsInMatch: number[];
+  matchEvents: MatchEvent[];
   undoStack: UndoSnapshot[];
 }
 
@@ -196,9 +219,27 @@ export type GameAction =
       type: 'JUDGE_QUESTION';
       awardType: JudgeAwardType;
       winnerTeamId?: string;
+      viaBuzzer?: boolean;
+      playerId?: string;
+      playerName?: string;
+      buzzerReactionMs?: number;
+    }
+  | {
+      type: 'RECORD_WRONG_BUZZ';
+      teamId: string;
+      playerId: string;
+      playerName: string;
+      buzzerReactionMs?: number;
     }
   | { type: 'START_TIEBREAKER_QUESTION'; question: Question }
-  | { type: 'RESOLVE_TIEBREAKER'; winnerTeamId: string | null }
+  | {
+      type: 'RESOLVE_TIEBREAKER';
+      winnerTeamId: string | null;
+      viaBuzzer?: boolean;
+      playerId?: string;
+      playerName?: string;
+      buzzerReactionMs?: number;
+    }
   | { type: 'ADJUST_SCORE'; teamId: string; delta: number }
   | { type: 'UNDO_LAST_TURN' }
   | { type: 'CLEAR_ERROR' };

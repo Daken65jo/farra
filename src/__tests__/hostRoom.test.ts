@@ -364,3 +364,73 @@ it('syncs visual effect "none", videoClip, and audioDialogue snapshots with Peer
     ).success,
   ).toBe(true);
 });
+
+it('tracks buzzer reactionMs and syncs post-match MVP & dynamic awards snapshot to players', () => {
+  const { hub, a } = setup();
+  hub.setBuzzer(true);
+  const game = open('quran-juz');
+  hub.sync(game);
+
+  hub.receive(a.send, { type: 'buzz', round: hub.state.buzzerState.round });
+  expect(hub.state.buzzerState.reactionMs).toBeGreaterThanOrEqual(1);
+
+  const finished = {
+    ...game,
+    phase: 'finished' as const,
+    activeTurn: null,
+    winnerTeamId: game.teams[0].id,
+    teams: [
+      { ...game.teams[0], score: 1200 },
+      { ...game.teams[1], score: 400 },
+    ],
+    matchEvents: [
+      {
+        questionUid: 1,
+        packId: 'quran-juz',
+        packTitle: 'القرآن الكريم وجزء عم وتبارك',
+        points: 600 as const,
+        awardedPoints: 600,
+        turnIndex: 1,
+        outcome: 'correct' as const,
+        teamId: game.teams[0].id,
+        teamName: game.teams[0].name,
+        isSteal: true,
+        viaBuzzer: true,
+        playerId: '1',
+        playerName: 'لاعب 0',
+        buzzerReactionMs: 740,
+        scoreSnapshot: { [game.teams[0].id]: 600, [game.teams[1].id]: 0 },
+      },
+      {
+        questionUid: 2,
+        packId: 'quran-juz',
+        packTitle: 'القرآن الكريم وجزء عم وتبارك',
+        points: 600 as const,
+        awardedPoints: 600,
+        turnIndex: 2,
+        outcome: 'correct' as const,
+        teamId: game.teams[0].id,
+        teamName: game.teams[0].name,
+        isSteal: false,
+        viaBuzzer: true,
+        playerId: '1',
+        playerName: 'لاعب 0',
+        buzzerReactionMs: 900,
+        scoreSnapshot: { [game.teams[0].id]: 1200, [game.teams[1].id]: 400 },
+      },
+    ],
+  };
+
+  hub.sync(finished);
+  expect(hub.state.results).toBeTruthy();
+  expect(hub.state.results?.championName).toBe(game.teams[0].name);
+  expect(hub.state.results?.playerMvp?.playerName).toBe('لاعب 0');
+  expect(hub.state.results?.fastestBuzzer?.formattedAr).toBe('0.74 ث');
+  expect(hub.state.results?.dynamicAwards.length).toBeGreaterThanOrEqual(2);
+  // PeerJS BinaryPack null-safety check
+  expect(
+    hostMessage.safeParse(
+      JSON.parse(JSON.stringify(a.log.at(-1), (_, v) => (v === undefined ? null : v))),
+    ).success,
+  ).toBe(true);
+});

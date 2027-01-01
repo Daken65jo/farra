@@ -3,3 +3,4 @@ export * from './constants';
 export * from './scoring';
 export * from './rules';
 export * from './reducer';
+export * from './matchStats';

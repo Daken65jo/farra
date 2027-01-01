@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { calculateAwardPoints, type GameState } from '../engine';
+import { calculateAwardPoints, computeMatchStats, type GameState } from '../engine';
 import { payloadSchema, type CharadesPayload } from '../utils/charades';
 
 export const BUZZER_ANSWER_SECONDS = 5;
@@ -95,6 +95,55 @@ const liveQuestionSnapshot = z.object({
   revealedAnswer: z.string().nullish(),
 });
 
+const resultsSnapshot = z.object({
+  isHostPlayerMode: z.boolean(),
+  isTie: z.boolean(),
+  championName: z.string().nullish(),
+  championColor: teamColor.nullish(),
+  topCorrectTeam: z
+    .object({
+      teamName: z.string(),
+      teamColor: teamColor,
+      correctCount: z.number().int().min(0),
+      accuracyPct: z.number().int().min(0).max(100),
+    })
+    .nullish(),
+  playerMvp: z
+    .object({
+      playerName: z.string(),
+      teamName: z.string(),
+      teamColor: teamColor,
+      correctCount: z.number().int().min(0),
+      points: z.number().int().min(0),
+    })
+    .nullish(),
+  fastestBuzzer: z
+    .object({
+      playerName: z.string(),
+      teamName: z.string(),
+      teamColor: teamColor,
+      formattedAr: z.string(),
+    })
+    .nullish(),
+  strongestByTeam: z.array(
+    z.object({
+      teamName: z.string(),
+      teamColor: teamColor,
+      packTitle: z.string(),
+      correctCount: z.number().int().min(0),
+    }),
+  ),
+  dynamicAwards: z.array(
+    z.object({
+      id: z.string(),
+      titleAr: z.string(),
+      holderName: z.string(),
+      teamColor: teamColor.nullish(),
+      detailAr: z.string(),
+    }),
+  ),
+});
+
 const snapshot = z.object({
   // Reject oversized remote rosters before parsing any of their elements.
   teams: z
@@ -119,10 +168,12 @@ const snapshot = z.object({
     round: z.number(),
     winner: player.nullable(),
     countdownSec: z.number().int().min(0).max(BUZZER_ANSWER_SECONDS).nullable(),
+    reactionMs: z.number().int().min(0).nullish(),
   }),
   lobby: lobbySnapshot.nullable().optional(),
   board: boardSnapshot.nullable().optional(),
   question: liveQuestionSnapshot.nullable().optional(),
+  results: resultsSnapshot.nullish(),
 });
 
 export const hostMessage = z
@@ -148,6 +199,7 @@ export type Player = z.infer<typeof player>;
 export type LobbySnapshot = z.infer<typeof lobbySnapshot>;
 export type BoardSnapshot = z.infer<typeof boardSnapshot>;
 export type LiveQuestionSnapshot = z.infer<typeof liveQuestionSnapshot>;
+export type ResultsSnapshot = z.infer<typeof resultsSnapshot>;
 export type Snapshot = z.infer<typeof snapshot>;
 export type HostMessage = z.infer<typeof hostMessage>;
 export type ClientMessage = z.infer<typeof clientMessage>;
@@ -172,10 +224,18 @@ function waiting(teams: RoomTeam[], lobby: LobbySnapshot | null = null): Snapsho
     questionStatus: 'waiting',
     seconds: null,
     actor: null,
-    buzzerState: { enabled: false, open: false, round: 0, winner: null, countdownSec: null },
+    buzzerState: {
+      enabled: false,
+      open: false,
+      round: 0,
+      winner: null,
+      countdownSec: null,
+      reactionMs: null,
+    },
     lobby,
     board: null,
     question: null,
+    results: null,
   };
 }
 
@@ -295,6 +355,59 @@ function buildQuestionSnapshot(game: GameState): LiveQuestionSnapshot | null {
   };
 }
 
+function buildResultsSnapshot(game: GameState): ResultsSnapshot | null {
+  if (game.phase !== 'finished' && game.phase !== 'tiebreaker') {
+    return null;
+  }
+  const report = computeMatchStats(game);
+  return {
+    isHostPlayerMode: report.isHostPlayerMode,
+    isTie: report.core.isTie,
+    championName: report.core.champion?.teamName ?? null,
+    championColor: report.core.champion?.teamColor ?? null,
+    topCorrectTeam: report.core.topCorrectTeam
+      ? {
+          teamName: report.core.topCorrectTeam.teamName,
+          teamColor: report.core.topCorrectTeam.teamColor,
+          correctCount: report.core.topCorrectTeam.correctCount,
+          accuracyPct: report.core.topCorrectTeam.accuracyPct,
+        }
+      : null,
+    playerMvp: report.core.playerMvp
+      ? {
+          playerName: report.core.playerMvp.playerName,
+          teamName: report.core.playerMvp.teamName,
+          teamColor: report.core.playerMvp.teamColor,
+          correctCount: report.core.playerMvp.correctCount,
+          points: report.core.playerMvp.points,
+        }
+      : null,
+    fastestBuzzer: report.core.fastestBuzzer
+      ? {
+          playerName: report.core.fastestBuzzer.playerName,
+          teamName: report.core.fastestBuzzer.teamName,
+          teamColor: report.core.fastestBuzzer.teamColor,
+          formattedAr: report.core.fastestBuzzer.formattedAr,
+        }
+      : null,
+    strongestByTeam: report.core.teams
+      .filter((t) => t.strongestCategory !== null)
+      .map((t) => ({
+        teamName: t.teamName,
+        teamColor: t.teamColor,
+        packTitle: t.strongestCategory!.packTitle,
+        correctCount: t.strongestCategory!.correctCount,
+      })),
+    dynamicAwards: report.dynamicAwards.map((a) => ({
+      id: a.id,
+      titleAr: a.titleAr,
+      holderName: a.holderName,
+      teamColor: a.teamColor ?? null,
+      detailAr: a.detailAr,
+    })),
+  };
+}
+
 // Only explicitly public fields ever cross the wire. Unrevealed answers NEVER leave the Host.
 export function gameView(game: GameState) {
   const turn = game.activeTurn;
@@ -322,6 +435,7 @@ export function gameView(game: GameState) {
     lobby: null,
     board: includeBoard ? buildBoardSnapshot(game) : null,
     question: buildQuestionSnapshot(game),
+    results: buildResultsSnapshot(game),
   };
 }
 
@@ -332,6 +446,7 @@ export class RoomHub {
   private removed = new Set<string>();
   private serial = 0;
   private key = '';
+  private buzzerOpenedAtMs: number | null = null;
   private data: Snapshot;
   private changed: () => void;
   private onBuzz: () => void;
@@ -409,6 +524,11 @@ export class RoomHub {
     const buzzer = this.data.buzzerState;
     const member = this.find(send);
     if (!member || !buzzer.open || buzzer.round !== msg.round) return;
+    const reactionMs =
+      this.buzzerOpenedAtMs !== null
+        ? Math.max(1, Math.round(Date.now() - this.buzzerOpenedAtMs))
+        : null;
+    this.buzzerOpenedAtMs = null;
     this.data = {
       ...this.data,
       buzzerState: {
@@ -416,6 +536,7 @@ export class RoomHub {
         open: false,
         winner: member.player,
         countdownSec: BUZZER_ANSWER_SECONDS,
+        reactionMs,
       },
     };
     this.publish();
@@ -461,6 +582,7 @@ export class RoomHub {
 
   private resetBuzzer(enabled: boolean) {
     const open = enabled && this.data.questionStatus === 'open';
+    this.buzzerOpenedAtMs = open ? Date.now() : null;
     this.data = {
       ...this.data,
       buzzerState: {
@@ -469,6 +591,7 @@ export class RoomHub {
         round: this.data.buzzerState.round + 1,
         winner: null,
         countdownSec: null,
+        reactionMs: null,
       },
     };
   }

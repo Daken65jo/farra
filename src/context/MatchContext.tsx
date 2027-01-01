@@ -70,7 +70,11 @@ type InternalAction =
   | { type: '__CLEAR__' };
 
 function rootReducer(state: GameState | null, action: InternalAction): GameState | null {
-  if (action.type === '__HYDRATE__') return action.payload;
+  if (action.type === '__HYDRATE__') {
+    return action.payload
+      ? { ...action.payload, matchEvents: action.payload.matchEvents ?? [] }
+      : null;
+  }
   if (action.type === '__START__') return action.payload;
   if (action.type === '__CLEAR__') return null;
   if (!state) return null;

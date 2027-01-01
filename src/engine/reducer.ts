@@ -23,6 +23,7 @@ import type {
   GameAction,
   GameConfig,
   GameState,
+  MatchEvent,
   TeamSetupInput,
   TeamState,
   TurnOutcome,
@@ -67,6 +68,31 @@ function findTile(board: readonly BoardCategoryColumn[], tileId: string): BoardT
     }
   }
   return null;
+}
+
+function buildScoreSnapshot(teams: readonly TeamState[]): Record<string, number> {
+  const snapshot: Record<string, number> = {};
+  for (const team of teams) {
+    snapshot[team.id] = team.score;
+  }
+  return snapshot;
+}
+
+function findColumn(
+  board: readonly BoardCategoryColumn[],
+  categoryId: string,
+): BoardCategoryColumn | null {
+  for (const col of board) {
+    if (col.category.id === categoryId) return col;
+  }
+  return null;
+}
+
+function cloneEvents(events: readonly MatchEvent[] | undefined): MatchEvent[] {
+  return (events ?? []).map((ev) => ({
+    ...ev,
+    scoreSnapshot: { ...ev.scoreSnapshot },
+  }));
 }
 
 function computeLeaders(teams: readonly TeamState[]): {
@@ -175,6 +201,7 @@ export function createMatchState(params: CreateMatchParams): GameState {
     tiedTeamIds: [],
     winnerTeamId: null,
     playedUidsInMatch: [],
+    matchEvents: [],
     undoStack: [],
   };
 }
@@ -609,6 +636,39 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       };
     }
 
+    case 'RECORD_WRONG_BUZZ': {
+      if (!state.activeTurn || (state.phase !== 'question' && state.phase !== 'answer_revealed')) {
+        return state;
+      }
+      const turn = state.activeTurn;
+      const team = state.teams.find((t) => t.id === action.teamId);
+      if (!team) return state;
+      const col = findColumn(state.board, turn.categoryId);
+      const wrongEvent: MatchEvent = {
+        questionUid: turn.question.uid,
+        packId: col?.category.id ?? turn.categoryId,
+        packTitle: col?.category.titleAr ?? (turn.isTiebreaker ? 'كسر التعادل' : turn.categoryId),
+        points: turn.question.difficulty,
+        awardedPoints: 0,
+        turnIndex: state.turnNumber,
+        outcome: 'wrong',
+        teamId: team.id,
+        teamName: team.name,
+        isSteal: Boolean(turn.rapidTeamId && turn.rapidTeamId !== turn.answeringTeamId),
+        viaBuzzer: true,
+        playerId: action.playerId,
+        playerName: action.playerName,
+        ...(typeof action.buzzerReactionMs === 'number' && Number.isFinite(action.buzzerReactionMs)
+          ? { buzzerReactionMs: Math.max(0, Math.round(action.buzzerReactionMs)) }
+          : {}),
+        scoreSnapshot: buildScoreSnapshot(state.teams),
+      };
+      return {
+        ...state,
+        matchEvents: [...(state.matchEvents ?? []), wrongEvent],
+      };
+    }
+
     case 'JUDGE_QUESTION': {
       if (!state.activeTurn || (state.phase !== 'question' && state.phase !== 'answer_revealed')) {
         return state;
@@ -620,7 +680,14 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       if (turn.isTiebreaker) {
         const winnerId =
           action.awardType === 'nobody' ? null : (action.winnerTeamId ?? turn.answeringTeamId);
-        return gameReducer(state, { type: 'RESOLVE_TIEBREAKER', winnerTeamId: winnerId });
+        return gameReducer(state, {
+          type: 'RESOLVE_TIEBREAKER',
+          winnerTeamId: winnerId,
+          viaBuzzer: action.viaBuzzer,
+          playerId: action.playerId,
+          playerName: action.playerName,
+          buzzerReactionMs: action.buzzerReactionMs,
+        });
       }
 
       // Save full Undo snapshot before closing tile (note: if power-up was activated this turn,
@@ -650,6 +717,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         activeTeamIndex: state.activeTeamIndex,
         turnNumber: state.turnNumber,
         playedUidsInMatch: [...state.playedUidsInMatch],
+        matchEvents: cloneEvents(state.matchEvents),
       };
 
       const nextBoard = cloneBoard(state.board);
@@ -833,6 +901,29 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         summaryAr: summaryParts.join(' • '),
       };
 
+      const col = findColumn(nextBoard, tile.categoryId);
+      const isStealEvent = action.awardType === 'steal';
+      const resolvedEvent: MatchEvent = {
+        questionUid: tile.question.uid,
+        packId: col?.category.id ?? tile.categoryId,
+        packTitle: col?.category.titleAr ?? tile.categoryId,
+        points: tile.difficulty,
+        awardedPoints: pointsAwarded,
+        turnIndex: state.turnNumber,
+        outcome: winnerTeam ? 'correct' : 'wrong',
+        teamId: winnerTeam ? winnerTeam.id : answeringTeam.id,
+        teamName: winnerTeam ? winnerTeam.name : answeringTeam.name,
+        ...(isStealEvent ? { missedTeamId: answeringTeam.id } : {}),
+        isSteal: isStealEvent,
+        viaBuzzer: Boolean(action.viaBuzzer),
+        ...(action.playerId ? { playerId: action.playerId } : {}),
+        ...(action.playerName ? { playerName: action.playerName } : {}),
+        ...(typeof action.buzzerReactionMs === 'number' && Number.isFinite(action.buzzerReactionMs)
+          ? { buzzerReactionMs: Math.max(0, Math.round(action.buzzerReactionMs)) }
+          : {}),
+        scoreSnapshot: buildScoreSnapshot(nextTeams),
+      };
+
       return {
         ...state,
         phase: nextPhase,
@@ -846,6 +937,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         tiedTeamIds,
         winnerTeamId,
         playedUidsInMatch,
+        matchEvents: [...(state.matchEvents ?? []), resolvedEvent],
         undoStack: [...state.undoStack, undoSnapshot],
       };
     }
@@ -880,13 +972,36 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     case 'RESOLVE_TIEBREAKER': {
       if (state.phase !== 'tiebreaker' && !state.activeTurn?.isTiebreaker) return state;
       const nextTeams = cloneTeams(state.teams);
-      if (action.winnerTeamId) {
-        const winner = nextTeams.find((t) => t.id === action.winnerTeamId);
-        if (winner) {
-          winner.score += 100;
-          winner.stats.correctCount += 1;
-        }
+      const winner = action.winnerTeamId
+        ? nextTeams.find((t) => t.id === action.winnerTeamId) ?? null
+        : null;
+      if (winner) {
+        winner.score += 100;
+        winner.stats.correctCount += 1;
       }
+
+      const tieEvent: MatchEvent | null = state.activeTurn
+        ? {
+            questionUid: state.activeTurn.question.uid,
+            packId: 'tiebreaker',
+            packTitle: 'كسر التعادل',
+            points: state.activeTurn.question.difficulty,
+            awardedPoints: winner ? 100 : 0,
+            turnIndex: state.turnNumber,
+            outcome: winner ? 'correct' : 'skipped',
+            teamId: winner?.id ?? null,
+            teamName: winner?.name ?? null,
+            isSteal: false,
+            viaBuzzer: Boolean(action.viaBuzzer),
+            ...(action.playerId ? { playerId: action.playerId } : {}),
+            ...(action.playerName ? { playerName: action.playerName } : {}),
+            ...(typeof action.buzzerReactionMs === 'number' &&
+            Number.isFinite(action.buzzerReactionMs)
+              ? { buzzerReactionMs: Math.max(0, Math.round(action.buzzerReactionMs)) }
+              : {}),
+            scoreSnapshot: buildScoreSnapshot(nextTeams),
+          }
+        : null;
 
       return {
         ...state,
@@ -894,6 +1009,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         teams: nextTeams,
         activeTurn: null,
         winnerTeamId: action.winnerTeamId,
+        matchEvents: tieEvent
+          ? [...(state.matchEvents ?? []), tieEvent]
+          : cloneEvents(state.matchEvents),
         lastOutcome: {
           tileId: state.activeTurn?.tileId ?? 'tiebreaker',
           questionUid: state.activeTurn?.question.uid ?? 0,
@@ -905,8 +1023,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
           pitPenaltyApplied: 0,
           pitAttackerRiskPenalty: 0,
           pitImmunityGrantedToTeamId: null,
-          summaryAr: action.winnerTeamId
-            ? `حسم فريق «${nextTeams.find((t) => t.id === action.winnerTeamId)?.name ?? ''}» سؤال كسر التعادل!`
+          summaryAr: winner
+            ? `حسم فريق «${winner.name}» سؤال كسر التعادل!`
             : 'انتهت المباراة بالتعادل.',
         },
         lastErrorAr: null,
@@ -953,6 +1071,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         activeTeamIndex: snap.activeTeamIndex,
         turnNumber: snap.turnNumber,
         playedUidsInMatch: [...snap.playedUidsInMatch],
+        matchEvents: cloneEvents(snap.matchEvents),
         activeTurn: null,
         lastOutcome: null,
         tiedTeamIds: [],

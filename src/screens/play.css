@@ -756,6 +756,148 @@
     display: block;
     color: var(--fg);
   }
+  .awards-section {
+    width: 100%;
+    text-align: start;
+    gap: 16px;
+  }
+  .awards-head {
+    gap: 10px;
+  }
+  .awards-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--gold) 15%, var(--deep));
+    color: var(--gold);
+    border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--line));
+    flex: none;
+  }
+  .core-mvp-grid,
+  .dynamic-awards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .mvp-card,
+  .award-card {
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--accent, var(--gold));
+    gap: 8px;
+  }
+  .mvp-label {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--gold);
+    gap: 6px;
+  }
+  .mvp-card h3 {
+    font-size: 1.2rem;
+    color: var(--fg);
+  }
+  .mvp-card p,
+  .award-card p {
+    margin: 0;
+    font-size: 0.94rem;
+    color: var(--muted);
+  }
+  .mvp-card p strong {
+    font-size: 1.12rem;
+    color: var(--fg);
+  }
+  .strongest-wrap {
+    gap: 10px;
+    padding-block-start: 10px;
+    border-block-start: 1px solid var(--line);
+  }
+  .strongest-title {
+    font-size: 0.98rem;
+    color: var(--muted);
+  }
+  .strongest-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 8px;
+  }
+  .strongest-item {
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    font-size: 0.9rem;
+    gap: 8px;
+  }
+  .strongest-item span {
+    color: var(--muted);
+    font-size: 0.86rem;
+    text-align: end;
+  }
+  .award-card-head {
+    gap: 8px;
+  }
+  .award-card-icon {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--accent, var(--gold)) 16%, var(--panel));
+    color: var(--gold);
+    flex: none;
+  }
+  .award-card h3 {
+    font-size: 1.04rem;
+    color: var(--gold);
+  }
+  .award-holder {
+    gap: 6px;
+  }
+  .award-holder strong {
+    font-size: 1.2rem;
+    color: var(--fg);
+  }
+  .award-holder small {
+    color: var(--muted);
+    font-size: 0.86rem;
+  }
+  .awards-empty-note {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--deep);
+    border: 1px dashed var(--line);
+    color: var(--muted);
+    font-size: 0.94rem;
+    text-align: center;
+  }
+  .results-actions {
+    gap: 10px;
+  }
+  .phone-results {
+    width: 100%;
+    text-align: start;
+  }
+  .phone-result-row {
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    font-size: 0.92rem;
+    gap: 6px;
+  }
+  .phone-award-item {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: var(--deep);
+    border: 1px solid var(--line);
+    border-inline-start: 3px solid var(--accent, var(--gold));
+    gap: 4px;
+  }
   .host-answer-bar {
     padding: 10px 14px;
     border-radius: 14px;
@@ -1142,6 +1284,17 @@
     }
     .podium p {
       font-size: 0.88rem;
+    }
+    .core-mvp-grid,
+    .dynamic-awards-grid {
+      grid-template-columns: 1fr;
+    }
+    .mvp-card,
+    .award-card {
+      padding: 13px;
+    }
+    .results-actions .btn {
+      width: 100%;
     }
   }
 }

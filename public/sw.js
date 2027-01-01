@@ -1,4 +1,4 @@
-const CACHE_NAME = 'farra-v8';
+const CACHE_NAME = 'farra-v9';
 
 const APP_SHELL_URLS = [
   './',
